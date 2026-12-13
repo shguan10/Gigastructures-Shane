@@ -10,6 +10,8 @@ Stellaris 4.0.23. Its commits come in two kinds: changes to `tools/backport/`, a
 git fetch upstream
 git merge -X theirs upstream/Live-Branch           # take upstream's side of every regenerated file
 git checkout upstream/Live-Branch -- common events interface   # back to upstream's text exactly
+git diff --name-only --diff-filter=A upstream/Live-Branch -- common events interface | xargs -r git rm -q
+                                                   # drop files an earlier run of the script added
 python3 -I tools/backport/convert.py .             # needs the 4.0.23 install; checks its version
 git add -A common events interface && git commit -m "Regenerate: run tools/backport/convert.py on upstream <sha>"
 ```
