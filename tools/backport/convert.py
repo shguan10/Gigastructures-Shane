@@ -185,7 +185,60 @@ def strategic_resources(d):
     return names
 
 
+def block_end(text, start):
+    """Index just past the block whose `{` is the first one at or after `start`."""
+    i, depth = text.index("{", start), 0
+    while True:
+        c = text[i]
+        if c == "#":
+            i = text.index("\n", i)
+            continue
+        depth += (c == "{") - (c == "}")
+        i += 1
+        if depth == 0:
+            return i
+
+
+def named_block(text, kind, name):
+    """(start, end) of the `kind = { name = "<name>" ...}` block; start is the line's start."""
+    m = re.search(rf'^[ \t]*{kind}\s*=\s*\{{\s*name\s*=\s*"{re.escape(name)}"', text, re.M)
+    if not m:
+        sys.exit(f'no {kind} named "{name}"')
+    return m.start(), block_end(text, m.start())
+
+
+def rebuild_bottom_bar(vanilla, upstream):
+    # Giga's own copy of vanilla's maingui_bottombar (interface/main_bottom.gui), with its speed dial,
+    # EHOF and system buttons. 4.6 moved the map-mode toggles into a new map_filters_window container;
+    # 4.0.23's CMainGuiBottomBarToolBar::SetWindow looks them up directly under the toolbar and
+    # UpdateIsMultiplayer dereferences the missing one (SIGSEGV after a few in-game days). Put 4.0.23
+    # vanilla's toggles back in place of the container; that also drops 4.6's ideologies map mode.
+    s, e = named_block(upstream, "containerWindowType", "map_filters_window")
+    first = re.search(r'^[ \t]*\w+\s*=\s*\{\s*name\s*=\s*"toggle_mapmode_sectors"', vanilla, re.M).start()
+    _, last = named_block(vanilla, r"\w+", "mapmode_divider")
+    return upstream[:s] + vanilla[first:last] + upstream[e:]
+
+
+# Giga GUI files whose upstream version needs 4.6 engine code, taken whole from the last 4.0-era
+# upstream commit instead (6e49a007, 2025-08-18, which ran on 4.0).
+# - z_overwrite_megastructure_view.gui: upstream's 2026 rework drops elements 4.0.23 dereferences
+#   unchecked, e.g. CMegaStructureView::SMainTab::Show -> GetInstantTextBoxRecursive("effects_header").
+ERA_4_0 = "6e49a007"
+FROM_4_0_ERA = ["interface/z_overwrite_megastructure_view.gui"]
+
+
+def restore_4_0_era_files():
+    import subprocess
+    for rel in FROM_4_0_ERA:
+        old = subprocess.run(["git", "-C", ROOT, "show", f"{ERA_4_0}:{rel}"], check=True,
+                             capture_output=True).stdout
+        with open(os.path.join(ROOT, rel), "wb") as fh:
+            fh.write(old)
+        print(f"  {rel} taken from {ERA_4_0}")
+
+
 VANILLA_COPIES = {
+    "interface/zzz_giga_gui_ehof_bottom.gui": ("interface/main_bottom.gui", rebuild_bottom_bar),
     "interface/planet_view.gui": rebuild_planet_view,
     "common/espionage_operation_types/pre_ftl_operations.txt": rebuild_pre_ftl_operations,
     "common/inline_scripts/pop_categories/social_classes_triggered_modifiers.txt": rebuild_social_classes,
@@ -196,7 +249,8 @@ VANILLA_COPIES = {
 
 def rebuild_vanilla_copies():
     for rel, build in VANILLA_COPIES.items():
-        vanilla, _ = read(os.path.join(GAME, rel))
+        source, build = build if isinstance(build, tuple) else (rel, build)
+        vanilla, _ = read(os.path.join(GAME, source))
         upstream, bom = read(os.path.join(ROOT, rel))
         write(os.path.join(ROOT, rel), build(vanilla, upstream), bom)
         print(f"  rebuilt {rel} from 4.0.23 vanilla")
@@ -247,6 +301,7 @@ def main():
     if version != "v4.0.23":
         sys.exit(f"{GAME} is Stellaris {version}, not v4.0.23")
     rebuild_vanilla_copies()
+    restore_4_0_era_files()
     rename_re = re.compile(r"\b(" + "|".join(map(re.escape, RENAMES)) + r")\b")
     hits = {k: 0 for k in RENAMES}
     lit_hits = [0] * len(LITERALS)
