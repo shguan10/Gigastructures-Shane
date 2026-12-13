@@ -292,7 +292,7 @@ planet_event = {
 	is_triggered_only = yes
 
 	trigger = {
-		owner? = { has_country_flag = flusion_primitives } #Flusion still exists
+		owner = { has_country_flag = flusion_primitives } #Flusion still exists
 		solar_system = {
 			count_ship_in_system = { limit = { is_ship_size = giga_war_moon_flusion }	count >= 1 } #Mondkanone is still a thing
 		}
@@ -3212,7 +3212,7 @@ country_event = { #hello
 					is_capital_system = no
 					OR = {
 						any_neighbor_system = {
-							owner? = { is_country_type = katzenartig_imperium }
+							owner = { is_country_type = katzenartig_imperium }
 						}
 						has_star_flag = paluush_system
 					}
@@ -3223,7 +3223,7 @@ country_event = { #hello
 				any_system_within_border = {
 					OR = {
 						any_neighbor_system = {
-							owner? = { is_country_type = katzenartig_imperium }
+							owner = { is_country_type = katzenartig_imperium }
 						}
 						has_star_flag = paluush_system
 					}
@@ -3253,14 +3253,14 @@ country_event = { #hello
 						is_capital_system = yes
 						has_star_flag = paluush_system
 					}
-					any_neighbor_system = { owner? = { is_country_type = katzenartig_imperium } }
+					any_neighbor_system = { owner = { is_country_type = katzenartig_imperium } }
 				}
 				set_star_flag = kaiser_sell_1
 				save_global_event_target_as = kaiser_sell_1
 			}
 			random_system_within_border = {
 				limit = {
-					any_neighbor_system = { owner? = { is_country_type = katzenartig_imperium } }
+					any_neighbor_system = { owner = { is_country_type = katzenartig_imperium } }
 					NOR = {
 						has_star_flag = kaiser_sell_1
 						is_capital_system = yes
@@ -3272,7 +3272,7 @@ country_event = { #hello
 			}
 			random_system_within_border = {
 				limit = {
-					any_neighbor_system = { owner? = { is_country_type = katzenartig_imperium } }
+					any_neighbor_system = { owner = { is_country_type = katzenartig_imperium } }
 					NOR = {
 						has_star_flag = kaiser_sell_1
 						has_star_flag = kaiser_sell_2
@@ -3285,7 +3285,7 @@ country_event = { #hello
 			}
 			random_system_within_border = {
 				limit = {
-					any_neighbor_system = { owner? = { is_country_type = katzenartig_imperium } }
+					any_neighbor_system = { owner = { is_country_type = katzenartig_imperium } }
 					NOR = {
 						has_star_flag = kaiser_sell_1
 						has_star_flag = kaiser_sell_2
@@ -3305,8 +3305,8 @@ country_event = { #hello
 		name = "giga_katzen.020.trade_arkship"
 		custom_tooltip = "giga_katzen.020.trade_arkship.tooltip"
 		trigger = { #has any arkships, rather than is_nomadic, mostly for carks compat
-			any_owned_colony = {
-				carrier_is_type = ship
+			any_owned_planet = {
+				always = no
 			}
 		}
 		allow = {
@@ -3316,7 +3316,7 @@ country_event = { #hello
 			}
 			custom_tooltip = {
 				fail_text = cant_trade_katzen_capital
-				any_owned_colony = {
+				any_owned_planet = {
 					is_capital = no
 				}
 			}
@@ -3332,54 +3332,54 @@ country_event = { #hello
 					value = 0
 				}
 			}
-			every_owned_colony = {
-				remove_carrier_flag = kaiser_sell_1
-				remove_carrier_flag = kaiser_sell_2
-				remove_carrier_flag = kaiser_sell_3
-				remove_carrier_flag = kaiser_sell_4
+			every_owned_planet = {
+				remove_planet_flag = kaiser_sell_1
+				remove_planet_flag = kaiser_sell_2
+				remove_planet_flag = kaiser_sell_3
+				remove_planet_flag = kaiser_sell_4
 			}
-			random_owned_colony = {
+			random_owned_planet = {
 				limit = {
 					is_capital = no
-					carrier_is_type = ship
+					always = no
 				}
-				set_carrier_flag = kaiser_sell_1
+				set_planet_flag = kaiser_sell_1
 				save_global_event_target_as = kaiser_sell_1
 			}
-			random_owned_colony = {
+			random_owned_planet = {
 				limit = {
 					is_capital = no
-					carrier_is_type = ship
+					always = no
 					NOT = {
-						has_carrier_flag = kaiser_sell_1
+						has_planet_flag = kaiser_sell_1
 					}
 				}
-				set_carrier_flag = kaiser_sell_2
+				set_planet_flag = kaiser_sell_2
 				save_global_event_target_as = kaiser_sell_2
 			}
-			random_owned_colony = {
+			random_owned_planet = {
 				limit = {
 					is_capital = no
-					carrier_is_type = ship
+					always = no
 					NOR = {
-						has_carrier_flag = kaiser_sell_1
-						has_carrier_flag = kaiser_sell_2
+						has_planet_flag = kaiser_sell_1
+						has_planet_flag = kaiser_sell_2
 					}
 				}
-				set_carrier_flag = kaiser_sell_3
+				set_planet_flag = kaiser_sell_3
 				save_global_event_target_as = kaiser_sell_3
 			}
-			random_owned_colony = {
+			random_owned_planet = {
 				limit = {
 					is_capital = no
-					carrier_is_type = ship
+					always = no
 					NOR = {
-						has_carrier_flag = kaiser_sell_1
-						has_carrier_flag = kaiser_sell_2
-						has_carrier_flag = kaiser_sell_3
+						has_planet_flag = kaiser_sell_1
+						has_planet_flag = kaiser_sell_2
+						has_planet_flag = kaiser_sell_3
 					}
 				}
-				set_carrier_flag = kaiser_sell_4
+				set_planet_flag = kaiser_sell_4
 				save_global_event_target_as = kaiser_sell_4
 			}
 			country_event = { id = giga_katzen.0221 }
@@ -4990,7 +4990,7 @@ country_event = { #Trading with Kaiser
 			while = { count = 2 increase_kaiser_opinion = yes }
 			event_target:paluushia.solar_system = {
 				transfer_system_to_kaiser = yes
-				event_target:katzenland = { carrier_event = { id = giga_katzen.110 } } #colonise
+				event_target:katzenland = { planet_event = { id = giga_katzen.110 } } #colonise
 			}
 		}
 	}
@@ -5346,7 +5346,7 @@ country_event = { #Trading with Kaiser
 		name = "giga_katzen.0221.a"
 		custom_tooltip = "giga_katzen.0221.tooltip"
 		trigger = {
-			any_owned_colony = { has_carrier_flag = kaiser_sell_1 }
+			any_owned_planet = { has_planet_flag = kaiser_sell_1 }
 		}
 		hidden_effect = {
 			country_event = { id = giga_katzen.0222 }
@@ -5362,7 +5362,7 @@ country_event = { #Trading with Kaiser
 		name = "giga_katzen.0221.b"
 		custom_tooltip = "giga_katzen.0221.tooltip"
 		trigger = {
-			any_owned_colony = { has_carrier_flag = kaiser_sell_2 }
+			any_owned_planet = { has_planet_flag = kaiser_sell_2 }
 		}
 		hidden_effect = {
 			country_event = { id = giga_katzen.0222 }
@@ -5378,7 +5378,7 @@ country_event = { #Trading with Kaiser
 		name = "giga_katzen.0221.c"
 		custom_tooltip = "giga_katzen.0221.tooltip"
 		trigger = {
-			any_owned_colony = { has_carrier_flag = kaiser_sell_3 }
+			any_owned_planet = { has_planet_flag = kaiser_sell_3 }
 		}
 		hidden_effect = {
 			country_event = { id = giga_katzen.0222 }
@@ -5394,7 +5394,7 @@ country_event = { #Trading with Kaiser
 		name = "giga_katzen.0221.d"
 		custom_tooltip = "giga_katzen.0221.tooltip"
 		trigger = {
-			any_owned_colony = { has_carrier_flag = kaiser_sell_4 }
+			any_owned_planet = { has_planet_flag = kaiser_sell_4 }
 		}
 		hidden_effect = {
 			country_event = { id = giga_katzen.0222 }
@@ -5531,11 +5531,11 @@ country_event = { #Trading with Kaiser
 			event_target:kaiser_sell_yes = {
 				transfer_arkship_to_kaiser = yes
 			}
-			every_owned_colony = {
-				remove_carrier_flag = kaiser_sell_1
-				remove_carrier_flag = kaiser_sell_2
-				remove_carrier_flag = kaiser_sell_3
-				remove_carrier_flag = kaiser_sell_4
+			every_owned_planet = {
+				remove_planet_flag = kaiser_sell_1
+				remove_planet_flag = kaiser_sell_2
+				remove_planet_flag = kaiser_sell_3
+				remove_planet_flag = kaiser_sell_4
 			}
 		}
 	}
@@ -5606,11 +5606,11 @@ country_event = { #Trading with Kaiser
 			event_target:kaiser_sell_yes = {
 				transfer_arkship_to_kaiser = yes
 			}
-			every_owned_colony = {
-				remove_carrier_flag = kaiser_sell_1
-				remove_carrier_flag = kaiser_sell_2
-				remove_carrier_flag = kaiser_sell_3
-				remove_carrier_flag = kaiser_sell_4
+			every_owned_planet = {
+				remove_planet_flag = kaiser_sell_1
+				remove_planet_flag = kaiser_sell_2
+				remove_planet_flag = kaiser_sell_3
+				remove_planet_flag = kaiser_sell_4
 			}
 		}
 	}
@@ -5675,11 +5675,11 @@ country_event = { #Trading with Kaiser
 			event_target:kaiser_sell_yes = {
 				transfer_arkship_to_kaiser = yes
 			}
-			every_owned_colony = {
-				remove_carrier_flag = kaiser_sell_1
-				remove_carrier_flag = kaiser_sell_2
-				remove_carrier_flag = kaiser_sell_3
-				remove_carrier_flag = kaiser_sell_4
+			every_owned_planet = {
+				remove_planet_flag = kaiser_sell_1
+				remove_planet_flag = kaiser_sell_2
+				remove_planet_flag = kaiser_sell_3
+				remove_planet_flag = kaiser_sell_4
 			}
 		}
 	}
@@ -5800,7 +5800,7 @@ country_event = {
 # 				is_colony = no
 # 				is_planet_habitable = yes
 # 				planet_size > 12
-# 				NOT = { has_carrier_flag = has_megastructure }
+# 				NOT = { has_planet_flag = has_megastructure }
 # 			}
 # 			event_target:flusion_primitives_country = {
 # 				change_variable = {
@@ -5856,8 +5856,8 @@ country_event = {
 # 						has_modifier = terraforming_candidate
 # 						planet_size > 16
 # 						is_moon = no
-# 						NOT = { has_carrier_flag = megastructure }
-# 						NOT = { has_carrier_flag = has_megastructure }
+# 						NOT = { has_planet_flag = megastructure }
+# 						NOT = { has_planet_flag = has_megastructure }
 # 					}
 # 					check_variable = {
 # 						which = kaiser_resource_stockpile
@@ -5869,8 +5869,8 @@ country_event = {
 # 						has_modifier = terraforming_candidate
 # 						planet_size > 16
 # 						is_moon = no
-# 						NOT = { has_carrier_flag = megastructure }
-# 						NOT = { has_carrier_flag = has_megastructure }
+# 						NOT = { has_planet_flag = megastructure }
+# 						NOT = { has_planet_flag = has_megastructure }
 # 					}
 # 					start_terraform_process = pc_continental
 # 					event_target:flusion_primitives_country = {
@@ -5900,8 +5900,8 @@ country_event = {
 # 						}
 # 						planet_size > 16
 # 						is_moon = no
-# 						NOT = { has_carrier_flag = megastructure }
-# 						NOT = { has_carrier_flag = has_megastructure }
+# 						NOT = { has_planet_flag = megastructure }
+# 						NOT = { has_planet_flag = has_megastructure }
 # 					}
 # 					check_variable = {
 # 						which = kaiser_resource_stockpile
@@ -5924,8 +5924,8 @@ country_event = {
 # 								}
 # 								planet_size > 16
 # 								is_moon = no
-# 								NOT = { has_carrier_flag = megastructure }
-# 								NOT = { has_carrier_flag = has_megastructure }
+# 								NOT = { has_planet_flag = megastructure }
+# 								NOT = { has_planet_flag = has_megastructure }
 # 							}
 # 							save_global_event_target_as = giga_kaiser_terraform_target
 # 						}
@@ -5951,15 +5951,15 @@ country_event = { #Manage war forges and the Kaiser's eco
 	}
 
 	immediate = {
-		every_owned_colony = {
+		every_owned_planet = {
 			limit = {
 				NOR = {
-					has_carrier_flag = katzen_planet_set_up
-					has_carrier_flag = katzen_world_predeveloped #see explanation where this flag is set
-					has_carrier_flag = gigaflusion
+					has_planet_flag = katzen_planet_set_up
+					has_planet_flag = katzen_world_predeveloped #see explanation where this flag is set
+					has_planet_flag = gigaflusion
 				}
 			}
-			carrier_event = { id = giga_katzen.110 random = 30 } #katzenize all non katzen planets
+			planet_event = { id = giga_katzen.110 random = 30 } #katzenize all non katzen planets
 		}
 		every_planet_within_border = {
 			limit = {
@@ -7209,7 +7209,7 @@ country_event = { #every 8-12 years, Kaiser randomly declares war on an AI and r
 										category = fleet
 										value <= inferior
 									}
-									federation? = {
+									federation = {
 										NOR = {
 											any_member = {
 												relative_power = {
@@ -7256,7 +7256,7 @@ country_event = { #every 8-12 years, Kaiser randomly declares war on an AI and r
 								category = fleet
 								value <= inferior
 							}
-							federation? = {
+							federation = {
 								NOR = {
 									any_member = {
 										relative_power = {
@@ -7831,8 +7831,8 @@ country_event = { #Flusion is INVADED
 	trigger = {
 		has_country_flag = solakia_seizing_flusion
 		fromfrom = {
-			has_carrier_flag = gigaflusion
-			has_carrier_flag = seizing_solakia
+			has_planet_flag = gigaflusion
+			has_planet_flag = seizing_solakia
 		}
 	}
 
@@ -7902,7 +7902,7 @@ country_event = { #Flusion is INVADED
 			}
 		}
 		fromfrom = {
-			remove_carrier_flag = seizing_solakia
+			remove_planet_flag = seizing_solakia
 			remove_modifier = solakia_free_state
 			set_controller = event_target:solakia
 			set_owner = event_target:solakia
@@ -7955,8 +7955,8 @@ country_event = { #solakia acquired
 
 	trigger = {
 		fromfrom = {
-			has_carrier_flag = gigaflusion
-			has_carrier_flag = seizing_solakia
+			has_planet_flag = gigaflusion
+			has_planet_flag = seizing_solakia
 		}
 		from = { is_country = event_target:solakia }
 	}
@@ -7971,7 +7971,7 @@ country_event = { #solakia acquired
 			}
 		}
 		hidden_effect = {
-			event_target:gigaflusion = { remove_carrier_flag = seizing_solakia }
+			event_target:gigaflusion = { remove_planet_flag = seizing_solakia }
 		}
 	}
 }
@@ -7985,7 +7985,7 @@ country_event = {
 	trigger = {
 		has_country_flag = solakia
 		any_owned_planet = {
-			has_carrier_flag = gigaflusion
+			has_planet_flag = gigaflusion
 		}
 		NOT = { has_country_flag = solakia_formed_ufs }
 	}
@@ -8345,8 +8345,8 @@ country_event = { #Katzen expansion: Every year, all nearby unclaimed systems ar
 					has_modifier = terraforming_candidate
 					planet_size > 14
 					NOR = {
-						has_carrier_flag = megastructure
-						has_carrier_flag = has_megastructure
+						has_planet_flag = megastructure
+						has_planet_flag = has_megastructure
 					}
 				}
 				check_variable = {
@@ -8359,8 +8359,8 @@ country_event = { #Katzen expansion: Every year, all nearby unclaimed systems ar
 					has_modifier = terraforming_candidate
 					planet_size > 14
 					NOR = {
-						has_carrier_flag = megastructure
-						has_carrier_flag = has_megastructure
+						has_planet_flag = megastructure
+						has_planet_flag = has_megastructure
 					}
 				}
 				start_terraform_process = pc_continental
@@ -8388,8 +8388,8 @@ country_event = { #Katzen expansion: Every year, all nearby unclaimed systems ar
 					planet_size > 14
 					is_colony = no
 					NOR = {
-						has_carrier_flag = megastructure
-						has_carrier_flag = has_megastructure
+						has_planet_flag = megastructure
+						has_planet_flag = has_megastructure
 					}
 				}
 				check_variable = {
@@ -8407,8 +8407,8 @@ country_event = { #Katzen expansion: Every year, all nearby unclaimed systems ar
 					planet_size > 14
 					is_colony = no
 					NOR = {
-						has_carrier_flag = megastructure
-						has_carrier_flag = has_megastructure
+						has_planet_flag = megastructure
+						has_planet_flag = has_megastructure
 					}
 				}
 				start_terraform_process = pc_continental
@@ -8526,8 +8526,8 @@ country_event = { #Katzen expansion: Every year, all nearby unclaimed systems ar
 							giga_is_molten = yes
 						}
 						NOR = {
-							has_carrier_flag = has_megastructure
-							has_carrier_flag = megastructure
+							has_planet_flag = has_megastructure
+							has_planet_flag = megastructure
 							solar_system = { has_star_flag = flusion_system }
 						}
 					}
@@ -8615,8 +8615,8 @@ country_event = { #Katzen expansion: Every year, all nearby unclaimed systems ar
 						}
 					}
 					NOR = {
-						has_carrier_flag = has_megastructure
-						has_carrier_flag = megastructure
+						has_planet_flag = has_megastructure
+						has_planet_flag = megastructure
 						solar_system = { has_star_flag = flusion_system }
 						AND = { #don't ignite Jupitwo before the Corronians are out of the way
 							solar_system = { has_star_flag = jupitwo_system }
@@ -8677,8 +8677,8 @@ country_event = { #Katzen expansion: Every year, all nearby unclaimed systems ar
 					create_colony = {
 						owner = event_target:flusion_primitives_country
 					}
-					set_carrier_flag = katzen_planet_colonized
-					carrier_event = { id = giga_katzen.110 } #handle newly-colonised planet
+					set_planet_flag = katzen_planet_colonized
+					planet_event = { id = giga_katzen.110 } #handle newly-colonised planet
 				}
 			}
 		}
@@ -8922,7 +8922,7 @@ planet_event = { #Expand the Jublio System
 		else_if = {
 			limit = {
 				giga_is_molten = yes
-				NOT = { has_carrier_flag = nesar } #we need this for the Kaiser Planetcraft
+				NOT = { has_planet_flag = nesar } #we need this for the Kaiser Planetcraft
 			}
 			solar_system = {
 				spawn_megastructure = {
@@ -8952,8 +8952,8 @@ planet_event = { #Expand the Jublio System
 			limit = {
 				is_colonizable = yes
 			}
-			set_carrier_flag = katzen_planet_colonized
-			carrier_event = { id = giga_katzen.110 }
+			set_planet_flag = katzen_planet_colonized
+			planet_event = { id = giga_katzen.110 }
 		}
 	}
 }
@@ -8998,7 +8998,7 @@ country_event = {
 				random_neighbor_system = {
 					limit = {
 						is_capital_system = no #Can't demand if its a capital
-						owner? = { #can't demand unowned systems from you
+						owner = { #can't demand unowned systems from you
 							giga_is_standard_country_type = yes #Only demand from regular empires (kaiser isn't suicidal)
 							NOR = {
 								is_at_war_with = event_target:flusion_primitives_country #Not at war
@@ -9065,7 +9065,7 @@ country_event = {
 					random_neighbor_system = {
 						limit = {
 							is_capital_system = no #Can't demand if its a capital
-							owner? = { #can't demand unowned systems from you
+							owner = { #can't demand unowned systems from you
 								giga_is_standard_country_type = yes #Only demand from regular empires (kaiser isn't suicidal)
 								NOR = {
 									is_at_war_with = event_target:flusion_primitives_country #Not at war
@@ -9111,7 +9111,7 @@ country_event = {
 						any_neighbor_system = {
 							NOT = { has_star_flag = kaiser_demands_system} #Not already demanded
 							is_capital_system = no #Can't demand if its a capital
-							owner? = { #can't demand unowned systems from you
+							owner = { #can't demand unowned systems from you
 								giga_is_standard_country_type = yes #Only demand from regular empires (kaiser isn't suicidal)
 								NOR = {
 									is_at_war_with = event_target:flusion_primitives_country #Not at war
@@ -9129,7 +9129,7 @@ country_event = {
 						limit = {
 							NOT = { has_star_flag = kaiser_demands_system} #Not already demanded
 							is_capital_system = no #Can't demand if its a capital
-							owner? = { #can't demand unowned systems from you
+							owner = { #can't demand unowned systems from you
 								giga_is_standard_country_type = yes #Only demand from regular empires (kaiser isn't suicidal)
 								NOR = {
 									is_at_war_with = event_target:flusion_primitives_country #Not at war
@@ -9239,7 +9239,7 @@ country_event = {
 									any_neighbor_system = {
 										NOT = { has_star_flag = kaiser_demands_system} #Not already demanded
 										is_capital_system = no #Can't demand if its a capital
-										owner? = { #can't demand unowned systems from you
+										owner = { #can't demand unowned systems from you
 											giga_is_standard_country_type = yes #Only demand from regular empires (kaiser isn't suicidal)
 											NOR = {
 												is_at_war_with = event_target:flusion_primitives_country #Not at war
@@ -9257,7 +9257,7 @@ country_event = {
 									limit = {
 										NOT = { has_star_flag = kaiser_demands_system } #Not already demanded
 										is_capital_system = no  #Can't demand if its a capital
-										owner? = { #can't demand unowned systems from you
+										owner = { #can't demand unowned systems from you
 											giga_is_standard_country_type = yes #Only demand from regular empires (kaiser isn't suicidal)
 											NOR = {
 												is_at_war_with = event_target:flusion_primitives_country #Not at war
@@ -9365,7 +9365,7 @@ country_event = {
 									any_neighbor_system = {
 										NOT = { has_star_flag = kaiser_demands_system } #Not already demanded
 										is_capital_system = no  #Can't demand if its a capital
-										owner? = { #can't demand unowned systems from you
+										owner = { #can't demand unowned systems from you
 											giga_is_standard_country_type = yes #Only demand from regular empires (kaiser isn't suicidal)
 											NOR = {
 												is_at_war_with = event_target:flusion_primitives_country #Not at war
@@ -9383,7 +9383,7 @@ country_event = {
 									limit = {
 										NOT = { has_star_flag = kaiser_demands_system } #Not already demanded
 										is_capital_system = no  #Can't demand if its a capital
-										owner? = { #can't demand unowned systems from you
+										owner = { #can't demand unowned systems from you
 											giga_is_standard_country_type = yes #Only demand from regular empires (kaiser isn't suicidal)
 											NOR = {
 												is_at_war_with = event_target:flusion_primitives_country #Not at war
@@ -9885,7 +9885,7 @@ country_event = {
 				has_federation = no
 				NOR = {
 					any_subject = { is_same_value = root }
-					overlord? = { is_same_value = root }
+					overlord = { is_same_value = root }
 				}
 			}
 		}
@@ -9989,7 +9989,7 @@ country_event = {
 			NOT = { is_at_war_with = event_target:flusion_primitives_country }
 			event_target:kaiser_attack_target = {
 				is_fallen_empire = no #niche circumstances (mostly modded) allow FE subjects but we don't account for that yet
-				overlord? = { is_same_value = root }
+				overlord = { is_same_value = root }
 			}
 		}
 		text = "giga_katzen.051.subjectofplayer.desc"
@@ -10000,7 +10000,7 @@ country_event = {
 			is_at_war_with = event_target:flusion_primitives_country
 			event_target:kaiser_attack_target = {
 				is_fallen_empire = no
-				overlord? = { is_same_value = root }
+				overlord = { is_same_value = root }
 			}
 		}
 		text = "giga_katzen.051.subjectofplayer.alreadyatwar.desc"
@@ -10017,7 +10017,7 @@ country_event = {
 			event_target:kaiser_attack_target = {
 				NOR = {
 					any_subject = { is_same_value = root }
-					overlord? = { is_same_value = root }
+					overlord = { is_same_value = root }
 				}
 			}
 		}
@@ -10031,7 +10031,7 @@ country_event = {
 			event_target:kaiser_attack_target = {
 				OR = {
 					any_subject = { is_same_value = root }
-					overlord? = { is_same_value = root }
+					overlord = { is_same_value = root }
 				}
 			}
 		}
@@ -10045,7 +10045,7 @@ country_event = {
 			event_target:kaiser_attack_target = {
 				OR = {
 					any_subject = { is_same_value = root }
-					overlord? = { is_same_value = root }
+					overlord = { is_same_value = root }
 				}
 			}
 		}
@@ -10058,7 +10058,7 @@ country_event = {
 			event_target:kaiser_attack_target = {
 				OR = {
 					any_subject = { is_same_value = root }
-					overlord? = { is_same_value = root }
+					overlord = { is_same_value = root }
 				}
 			}
 		}
@@ -10577,7 +10577,7 @@ country_event = {
 								set_fleet_flag = katzen_planet_platform
 							}
 						}
-						set_carrier_flag = kaiser_built_flusion_defenses_1
+						set_planet_flag = kaiser_built_flusion_defenses_1
 						modifier = {
 							add = years_since_kaiser_spawned
 						}
@@ -10586,13 +10586,13 @@ country_event = {
 						}
 						modifier = {
 							factor = 0
-							has_carrier_flag = kaiser_built_flusion_defenses_1
+							has_planet_flag = kaiser_built_flusion_defenses_1
 						}
 						modifier = {
 							factor = 0
 							solar_system = {
 								NOT = {
-									starbase? = {
+									starbase = {
 										owner = { is_country_type = katzenartig_imperium }
 									}
 								}
@@ -10620,7 +10620,7 @@ country_event = {
 								set_fleet_flag = katzen_planet_platform
 							}
 						}
-						set_carrier_flag = kaiser_built_flusion_defenses_2
+						set_planet_flag = kaiser_built_flusion_defenses_2
 						modifier = {
 							add = years_since_kaiser_spawned
 						}
@@ -10629,13 +10629,13 @@ country_event = {
 						}
 						modifier = {
 							factor = 0
-							has_carrier_flag = kaiser_built_flusion_defenses_2
+							has_planet_flag = kaiser_built_flusion_defenses_2
 						}
 						modifier = {
 							factor = 0
 							solar_system = {
 								NOT = {
-									starbase? = {
+									starbase = {
 										owner = { is_country_type = katzenartig_imperium }
 									}
 								}
@@ -10779,7 +10779,7 @@ country_event = {
 							free_jobs <= 1000
 						}
 						solar_system = {
-							starbase? = {
+							starbase = {
 								owner = { is_country_type = katzenartig_imperium }
 							}
 						}
@@ -10810,7 +10810,7 @@ country_event = {
 							}
 						}
 						solar_system = {
-							starbase? = {
+							starbase = {
 								owner = { is_country_type = katzenartig_imperium }
 							}
 						}
@@ -10822,16 +10822,16 @@ country_event = {
 									# check planet
 									exists = planet
 									planet = {
-										has_carrier_flag = gigaflusion
+										has_planet_flag = gigaflusion
 									}
 								}
 							}
 						}
-						NOT = { has_carrier_flag = flusion_has_orbital_ring_1 }
+						NOT = { has_planet_flag = flusion_has_orbital_ring_1 }
 						has_overlord_dlc = yes
 					}
 					giga_set_has_mega_flag = yes
-					set_carrier_flag = flusion_has_orbital_ring_1
+					set_planet_flag = flusion_has_orbital_ring_1
 					create_starbase = {
 						size = orbital_ring_tier_1
 						owner = event_target:flusion_primitives_country
@@ -10851,14 +10851,14 @@ country_event = {
 							}
 						}
 						solar_system = {
-							starbase? = {
+							starbase = {
 								owner = { is_country_type = katzenartig_imperium }
 							}
 						}
-						has_carrier_flag = flusion_has_orbital_ring_1
-						NOT = { has_carrier_flag = flusion_has_orbital_ring_2 }
+						has_planet_flag = flusion_has_orbital_ring_1
+						NOT = { has_planet_flag = flusion_has_orbital_ring_2 }
 					}
-					set_carrier_flag = flusion_has_orbital_ring_2
+					set_planet_flag = flusion_has_orbital_ring_2
 					orbital_defence = { #remove old orbital ring
 						starbase = {
 							fleet = {
@@ -10902,14 +10902,14 @@ country_event = {
 							}
 						}
 						solar_system = {
-							starbase? = {
+							starbase = {
 								owner = { is_country_type = katzenartig_imperium }
 							}
 						}
-						has_carrier_flag = flusion_has_orbital_ring_2
-						NOT = { has_carrier_flag = flusion_has_orbital_ring_3 }
+						has_planet_flag = flusion_has_orbital_ring_2
+						NOT = { has_planet_flag = flusion_has_orbital_ring_3 }
 					}
-					set_carrier_flag = flusion_has_orbital_ring_3
+					set_planet_flag = flusion_has_orbital_ring_3
 					orbital_defence = { #remove old orbital ring
 						starbase = {
 							fleet = {
@@ -10954,7 +10954,7 @@ country_event = {
 							free_housing <= 1000
 							free_jobs <= 1000
 						}
-						NOT = { has_carrier_flag = megacity_program_begun }
+						NOT = { has_planet_flag = megacity_program_begun }
 					}
 					set_planet_flag = megacity_program_begun
 					add_deposit = d_flusion_katown_central
@@ -10970,7 +10970,7 @@ country_event = {
 							free_housing <= 1000
 							free_jobs <= 1000
 						}
-						NOT = { has_carrier_flag = megacity_program_complete }
+						NOT = { has_planet_flag = megacity_program_complete }
 					}
 					if = { #Central Katown again just to be safe in case it gets removed.
 						limit = { NOT = { has_deposit = d_flusion_katown_central } }
@@ -11003,7 +11003,7 @@ country_event = {
 					else_if = {
 						limit = { NOT = { has_deposit = d_flusion_katown_outer } }
 						giga_make_flusio_arcology = yes #includes adding d_flusion_katown_outer
-						set_carrier_flag = megacity_program_complete
+						set_planet_flag = megacity_program_complete
 						every_country = {
 							limit = { is_ai = no }
 							country_event = { id = giga_katzen.6001 } #inform that megacity program is complete
@@ -11554,7 +11554,7 @@ country_event = { #IF MOON IS GONE
 				every_owned_fleet = {
 					limit = {
 						solar_system = {
-							space_owner? = { is_country = ROOT }
+							space_owner = { is_country = ROOT }
 						}
 					}
 					set_location = event_target:gigaflusion
@@ -11621,7 +11621,7 @@ country_event = { #Flusion is INVADED
 	trigger = {
 		has_global_flag = katzenartig_imperium_happened
 		NOT = { has_global_flag = katzenartig_imperium_defeated }
-		fromfrom = { has_carrier_flag = gigaflusion }
+		fromfrom = { has_planet_flag = gigaflusion }
 		NOT = { has_global_flag = giga_storming_pyramid }
 	}
 
@@ -11658,10 +11658,10 @@ country_event = { #Flusion is INVADED
 				add_deposit = d_flusio_arcology_administration
 			}
 			solar_system = {
-				every_system_planet_colony = {
+				every_system_colony = {
 					limit = {
 						NOT = {
-							has_carrier_flag = gigaflusion
+							has_planet_flag = gigaflusion
 						}
 					}
 					set_owner = event_target:flusion_conqueror
@@ -11754,7 +11754,7 @@ planet_event = { #Flusion is COLOSSUS'D (nanobots)
 		any_country = { is_country_type = katzenartig_imperium }
 		has_global_flag = katzenartig_imperium_happened
 		NOT = { has_global_flag = katzenartig_imperium_defeated }
-		has_carrier_flag = gigaflusion
+		has_planet_flag = gigaflusion
 	}
 
 	immediate = {
@@ -11777,10 +11777,10 @@ planet_event = { #Flusion is COLOSSUS'D (nanobots)
 		event_target:gigaflusion = {
 			set_owner = event_target:flusion_conqueror
 			solar_system = {
-				every_system_planet_colony = {
+				every_system_colony = {
 					limit = {
 						NOT = {
-							has_carrier_flag = gigaflusion
+							has_planet_flag = gigaflusion
 						}
 					}
 					set_owner = event_target:flusion_conqueror
@@ -11837,7 +11837,7 @@ event = { #Flusion is GONE (destroyed, checks monthly)
 					}
 				}
 				event_target:giga_jublio_system = { #Flusion has been completely obliterated
-					NOT = { any_system_planet = { has_carrier_flag = gigaflusion } }
+					NOT = { any_system_planet = { has_planet_flag = gigaflusion } }
 				}
 				NOT = { exists = event_target:gigaflusion }
 			}
@@ -13669,7 +13669,7 @@ country_event = { #Message about collapse
 #If it is a planet the Katzens just colonized, do nothing.
 #If it is a planet the Katzens conquered, determine its purpose.
 #If it is a planet the Katzens REconquered, set it back to what it was.
-carrier_event = {
+planet_event = {
 	id = giga_katzen.110
 
 	hide_window = yes
@@ -13682,7 +13682,7 @@ carrier_event = {
 				#could also be something like a birch so don't piss off the player by wiping it. Leave it to be recaptured.
 				count_owned_pop_amount = { count > 5000 }
 				NOR = {
-					has_carrier_flag = katzen_world_predeveloped
+					has_planet_flag = katzen_world_predeveloped
 					uses_district_set = habitat
 					uses_district_set = ring_world
 					uses_district_set = city_world
@@ -13691,14 +13691,14 @@ carrier_event = {
 					uses_district_set = giga_gas_giant_habitat
 				}
 			}
-			set_carrier_flag = katzen_world_predeveloped
+			set_planet_flag = katzen_world_predeveloped
 		}
 		if = { #otherwise, if it's a planet the Kaiser cannot use, abandon it
 			limit = {
 				OR = {
 					has_modifier = beacon_shrouded_habitable_structure
 					NOR = {
-						has_carrier_flag = katzen_world_predeveloped
+						has_planet_flag = katzen_world_predeveloped
 						uses_district_set = habitat
 						uses_district_set = ring_world
 						uses_district_set = city_world
@@ -13722,7 +13722,7 @@ carrier_event = {
 			if = {
 				limit = {
 					NOT = {
-						has_carrier_flag = katzen_world_predeveloped
+						has_planet_flag = katzen_world_predeveloped
 					}
 				}
 				remove_all_buildings = yes #clean slate for Katzen development. May cause initial chaos.
@@ -13732,9 +13732,9 @@ carrier_event = {
 			set_owner =	event_target:flusion_primitives_country
 			katzen_clear_capitals = yes
 			add_building = building_giga_katzen_capital
-			set_carrier_flag = katzen_planet_set_up
+			set_planet_flag = katzen_planet_set_up
 			if = {
-				limit = { has_carrier_flag = katzen_planet_colonized } #AKA if it was not conquered
+				limit = { has_planet_flag = katzen_planet_colonized } #AKA if it was not conquered
 
 				while = { count = 1	create_army = { name = NAME_katzencolonial_army	owner = event_target:flusion_primitives_country species = event_target:flusion_katzens type = "flusion_army" } }
 			}
@@ -13804,31 +13804,31 @@ carrier_event = {
 			#NOTE: if any new worlds get Katzen development support, add them to the giga_katzen.040 colonisation whitelist
 			switch = {
 				trigger = uses_district_set
-				habitat = { set_carrier_flag = katzen_habitat }
-				ring_world = { set_carrier_flag = katzen_ring_world }
-				city_world = { set_carrier_flag = katzen_city_world }
-				standard = { set_carrier_flag = katzen_standard }
-				volcanic_world = { set_carrier_flag = katzen_volcanic }
-				giga_gas_giant_habitat = { set_carrier_flag = katzen_gas_giant }
+				habitat = { set_planet_flag = katzen_habitat }
+				ring_world = { set_planet_flag = katzen_ring_world }
+				city_world = { set_planet_flag = katzen_city_world }
+				standard = { set_planet_flag = katzen_standard }
+				volcanic_world = { set_planet_flag = katzen_volcanic }
+				giga_gas_giant_habitat = { set_planet_flag = katzen_gas_giant }
 				# giga_planetary_computer = {
-				# 	set_carrier_flag = katzen_planetary_computer
-				# 	set_carrier_flag = katzen_world_research
+				# 	set_planet_flag = katzen_planetary_computer
+				# 	set_planet_flag = katzen_world_research
 				# }
 			}
 			if = {
 				limit = {
 					NOR = {
-						has_carrier_flag = katzen_world_forge
-						has_carrier_flag = katzen_world_research
-						has_carrier_flag = katzen_world_fortress
+						has_planet_flag = katzen_world_forge
+						has_planet_flag = katzen_world_research
+						has_planet_flag = katzen_world_fortress
 					}
 				}
 				random_list = {
 					50 = {
-						set_carrier_flag = katzen_world_forge
+						set_planet_flag = katzen_world_forge
 
 						#each alloy-boosting feature has a much higher weight than research ones since there are so few of them
-						modifier = { add = 50 has_carrier_flag = katzen_volcanic }
+						modifier = { add = 50 has_planet_flag = katzen_volcanic }
 						modifier = { add = 50 has_deposit = d_nano_corpses }
 						modifier = { add = 50 has_deposit = d_bluelotus }
 						modifier = { add = 50 has_deposit = d_bluelotus2 }
@@ -13843,7 +13843,7 @@ carrier_event = {
 						modifier = { add = 50 has_modifier = pm_catalytic_excrement }
 					}
 					50 = {
-						set_carrier_flag = katzen_world_research
+						set_planet_flag = katzen_world_research
 
 						modifier = { add = 10 has_deposit = d_metal_boneyard }
 						modifier = { add = 10 has_deposit = d_migrating_forest_reserve }
@@ -13967,18 +13967,18 @@ carrier_event = {
 							factor = 0.5
 							OR = {
 								AND = {
-									has_carrier_flag = katzen_habitat
+									has_planet_flag = katzen_habitat
 									num_free_districts = { type = district_hab_science value <= 5 }
 								}
 								AND = {
-									has_carrier_flag = katzen_volcanic
+									has_planet_flag = katzen_volcanic
 									num_free_districts = { type = district_polytechnic value <= 5 }
 								}
 							}
 						}
 					}
 					0 = { #Siegfried World. High chance of one in each system near Jublio, and terraformed planets themselves have a moderate chance of becoming one.
-						set_carrier_flag = katzen_world_fortress
+						set_planet_flag = katzen_world_fortress
 
 						#these work on factors instead of adds due to the base of 0
 						modifier = { factor = 1.5 has_deposit = d_black_needle_base }
@@ -13991,11 +13991,11 @@ carrier_event = {
 
 						modifier = {
 							add = 50 #TODO CHANGE
-							has_carrier_flag = katzen_planet_colonized
+							has_planet_flag = katzen_planet_colonized
 						}
 						modifier = {
 							add = 200
-							has_carrier_flag = katzen_planet_colonized
+							has_planet_flag = katzen_planet_colonized
 							solar_system = {
 								OR = {
 									has_star_flag = flusion_system
@@ -14013,11 +14013,11 @@ carrier_event = {
 						}
 						modifier = {
 							factor = 0
-							solar_system = { any_system_planet = { has_carrier_flag = katzen_world_fortress } }
+							solar_system = { any_system_planet = { has_planet_flag = katzen_world_fortress } }
 						}
 						modifier = {
 							factor = 0
-							NOT = { has_carrier_flag = katzen_standard } #only normal planets
+							NOT = { has_planet_flag = katzen_standard } #only normal planets
 						}
 					}
 				}
@@ -14038,7 +14038,7 @@ carrier_event = {
 
 		#set colony designation manually because conquered worlds with force-set designations won't autoswap
 		switch = {
-			trigger = has_carrier_flag
+			trigger = has_planet_flag
 			katzen_world_forge = {
 				set_colony_type = col_katzen_foundry
 			}
@@ -14098,12 +14098,12 @@ planet_event = {
 				random_list = {
 					15 = {
 						switch = {
-							trigger = has_carrier_flag
+							trigger = has_planet_flag
 							katzen_habitat = {
 								add_district = district_hab_housing
 								if = {
 									limit = {
-										has_carrier_flag = katzen_world_forge
+										has_planet_flag = katzen_world_forge
 										num_zones = { type = zone_foundry value < 2 }
 									}
 									add_zone = { district = district_hab_housing zone_slot = 1 zone = zone_foundry replace = yes }
@@ -14111,7 +14111,7 @@ planet_event = {
 								}
 								else_if = {
 									limit = {
-										has_carrier_flag = katzen_world_research
+										has_planet_flag = katzen_world_research
 										num_zones = { type = zone_habitat_research value < 2 }
 									}
 									add_zone = { district = district_hab_housing zone_slot = 1 zone = zone_habitat_research replace = yes }
@@ -14122,7 +14122,7 @@ planet_event = {
 								add_district = district_rw_city
 								if = {
 									limit = {
-										has_carrier_flag = katzen_world_forge
+										has_planet_flag = katzen_world_forge
 										num_zones = { type = zone_foundry_ring_world value < 2 }
 									}
 									add_zone = { district = district_rw_city zone_slot = 1 zone = zone_foundry replace = yes }
@@ -14130,7 +14130,7 @@ planet_event = {
 								}
 								else_if = {
 									limit = {
-										has_carrier_flag = katzen_world_research
+										has_planet_flag = katzen_world_research
 										num_zones = { type = zone_research_ring_world value < 2 }
 									}
 									add_zone = { district = district_rw_city zone_slot = 1 zone = zone_research replace = yes }
@@ -14141,7 +14141,7 @@ planet_event = {
 								add_district = district_arcology_housing
 								if = {
 									limit = {
-										has_carrier_flag = katzen_world_forge
+										has_planet_flag = katzen_world_forge
 										num_zones = { type = zone_foundry_arcology value < 2 }
 									}
 									add_zone = { district = district_arcology_housing zone_slot = 1 zone = zone_foundry replace = yes }
@@ -14149,7 +14149,7 @@ planet_event = {
 								}
 								else_if = {
 									limit = {
-										has_carrier_flag = katzen_world_research
+										has_planet_flag = katzen_world_research
 										num_zones = { type = zone_research_arcology value < 2 }
 									}
 									add_zone = { district = district_arcology_housing zone_slot = 1 zone = zone_research replace = yes }
@@ -14160,7 +14160,7 @@ planet_event = {
 								add_district = district_city
 								if = {
 									limit = {
-										has_carrier_flag = katzen_world_forge
+										has_planet_flag = katzen_world_forge
 										num_zones = { type = zone_foundry value < 2 }
 									}
 									add_zone = { district = district_city zone_slot = 1 zone = zone_foundry replace = yes }
@@ -14168,7 +14168,7 @@ planet_event = {
 								}
 								else_if = {
 									limit = {
-										has_carrier_flag = katzen_world_research
+										has_planet_flag = katzen_world_research
 										num_zones = { type = zone_research value < 2 }
 									}
 									add_zone = { district = district_city zone_slot = 1 zone = zone_research replace = yes }
@@ -14176,7 +14176,7 @@ planet_event = {
 								}
 								else_if = {
 									limit = {
-										has_carrier_flag = katzen_world_fortress
+										has_planet_flag = katzen_world_fortress
 										num_zones = { type = zone_fortress value < 2 }
 									}
 									add_zone = { district = district_city zone_slot = 1 zone = zone_fortress replace = yes }
@@ -14187,7 +14187,7 @@ planet_event = {
 								add_district = district_city
 								if = {
 									limit = {
-										has_carrier_flag = katzen_world_forge
+										has_planet_flag = katzen_world_forge
 										num_zones = { type = zone_foundry value < 2 }
 									}
 									add_zone = { district = district_city zone_slot = 1 zone = zone_foundry replace = yes }
@@ -14195,7 +14195,7 @@ planet_event = {
 								}
 								else_if = {
 									limit = {
-										has_carrier_flag = katzen_world_research
+										has_planet_flag = katzen_world_research
 										num_zones = { type = zone_research value < 2 }
 									}
 									add_zone = { district = district_city zone_slot = 1 zone = zone_research replace = yes }
@@ -14206,7 +14206,7 @@ planet_event = {
 								add_district = district_giga_planet_city
 								if = {
 									limit = {
-										has_carrier_flag = katzen_world_forge
+										has_planet_flag = katzen_world_forge
 										num_zones = { type = zone_foundry value < 2 }
 									}
 									add_zone = { district = district_giga_planet_city zone_slot = 1 zone = zone_foundry replace = yes }
@@ -14214,7 +14214,7 @@ planet_event = {
 								}
 								else_if = {
 									limit = {
-										has_carrier_flag = katzen_world_research
+										has_planet_flag = katzen_world_research
 										num_zones = { type = zone_research value < 2 }
 									}
 									add_zone = { district = district_giga_planet_city zone_slot = 1 zone = zone_research replace = yes }
@@ -14229,7 +14229,7 @@ planet_event = {
 					}
 					5 = {
 						switch = {
-							trigger = has_carrier_flag
+							trigger = has_planet_flag
 							katzen_habitat = {
 								add_district = district_hab_energy
 								if = {
@@ -14241,14 +14241,14 @@ planet_event = {
 								add_district = district_rw_urban_1
 								if = {
 									limit = {
-										has_carrier_flag = katzen_world_forge
+										has_planet_flag = katzen_world_forge
 										num_zones = { type = zone_foundry_ring_world value < 1 }
 									}
 									add_zone = { district = district_rw_urban_1 zone = zone_foundry_ring_world replace = yes }
 								}
 								else_if = {
 									limit = {
-										has_carrier_flag = katzen_world_research
+										has_planet_flag = katzen_world_research
 										num_zones = { type = zone_research_ring_world value < 1 }
 									}
 									add_zone = { district = district_rw_urban_1 zone = zone_research_ring_world replace = yes }
@@ -14258,14 +14258,14 @@ planet_event = {
 								add_district = district_arcology_urban_1
 								if = {
 									limit = {
-										has_carrier_flag = katzen_world_forge
+										has_planet_flag = katzen_world_forge
 										num_zones = { type = zone_foundry_arcology value < 1 }
 									}
 									add_zone = { district = district_arcology_urban_1 zone = zone_foundry_arcology replace = yes }
 								}
 								else_if = {
 									limit = {
-										has_carrier_flag = katzen_world_research
+										has_planet_flag = katzen_world_research
 										num_zones = { type = zone_research_arcology value < 1 }
 									}
 									add_zone = { district = district_arcology_urban_1 zone = zone_research_arcology replace = yes }
@@ -14303,11 +14303,11 @@ planet_event = {
 							factor = 0
 							OR = {
 								AND = {
-									has_carrier_flag = katzen_habitat
+									has_planet_flag = katzen_habitat
 									num_free_districts = { type = district_hab_energy value <= 0 }
 								}
 								AND = {
-									has_carrier_flag = katzen_standard
+									has_planet_flag = katzen_standard
 									num_free_districts = { type = district_generator value <= 0 }
 								}
 							}
@@ -14315,7 +14315,7 @@ planet_event = {
 					}
 					5 = {
 						switch = {
-							trigger = has_carrier_flag
+							trigger = has_planet_flag
 							katzen_habitat = {
 								add_district = district_hab_mining
 								if = {
@@ -14327,14 +14327,14 @@ planet_event = {
 								add_district = district_rw_urban_2
 								if = {
 									limit = {
-										has_carrier_flag = katzen_world_forge
+										has_planet_flag = katzen_world_forge
 										num_zones = { type = zone_foundry_ring_world value < 1 }
 									}
 									add_zone = { district = district_rw_urban_2 zone = zone_foundry_ring_world replace = yes }
 								}
 								else_if = {
 									limit = {
-										has_carrier_flag = katzen_world_research
+										has_planet_flag = katzen_world_research
 										num_zones = { type = zone_research_ring_world value < 1 }
 									}
 									add_zone = { district = district_rw_urban_2 zone = zone_research_ring_world replace = yes }
@@ -14344,14 +14344,14 @@ planet_event = {
 								add_district = district_arcology_urban_2
 								if = {
 									limit = {
-										has_carrier_flag = katzen_world_forge
+										has_planet_flag = katzen_world_forge
 										num_zones = { type = zone_foundry_arcology value < 1 }
 									}
 									add_zone = { district = district_arcology_urban_2 zone = zone_foundry_arcology replace = yes }
 								}
 								else_if = {
 									limit = {
-										has_carrier_flag = katzen_world_research
+										has_planet_flag = katzen_world_research
 										num_zones = { type = zone_research_arcology value < 1 }
 									}
 									add_zone = { district = district_arcology_urban_2 zone = zone_research_arcology replace = yes }
@@ -14388,23 +14388,23 @@ planet_event = {
 						modifier = { #get more thermoforgers on foundry worlds
 							factor = 2
 							AND = {
-								has_carrier_flag = katzen_world_forge
-								has_carrier_flag = katzen_volcanic
+								has_planet_flag = katzen_world_forge
+								has_planet_flag = katzen_volcanic
 							}
 						}
 						modifier = { #don't waste the development cycle if capped on that district type
 							factor = 0
 							OR = {
 								AND = {
-									has_carrier_flag = katzen_habitat
+									has_planet_flag = katzen_habitat
 									num_free_districts = { type = district_hab_mining value <= 0 }
 								}
 								AND = {
-									has_carrier_flag = katzen_standard
+									has_planet_flag = katzen_standard
 									num_free_districts = { type = district_mining value <= 0 }
 								}
 								AND = {
-									has_carrier_flag = katzen_volcanic
+									has_planet_flag = katzen_volcanic
 									num_free_districts = { type = district_melting value <= 0 }
 								}
 							}
@@ -14412,7 +14412,7 @@ planet_event = {
 					}
 					5 = {
 						switch = {
-							trigger = has_carrier_flag
+							trigger = has_planet_flag
 							katzen_habitat = {
 								add_district = district_hab_science
 								if = {
@@ -14424,14 +14424,14 @@ planet_event = {
 								add_district = district_rw_urban_3
 								if = {
 									limit = {
-										has_carrier_flag = katzen_world_forge
+										has_planet_flag = katzen_world_forge
 										num_zones = { type = zone_foundry_ring_world value < 1 }
 									}
 									add_zone = { district = district_rw_urban_3 zone = zone_foundry_ring_world replace = yes }
 								}
 								else_if = {
 									limit = {
-										has_carrier_flag = katzen_world_research
+										has_planet_flag = katzen_world_research
 										num_zones = { type = zone_research_ring_world value < 1 }
 									}
 									add_zone = { district = district_rw_urban_3 zone = zone_research_ring_world replace = yes }
@@ -14441,14 +14441,14 @@ planet_event = {
 								add_district = district_arcology_urban_3
 								if = {
 									limit = {
-										has_carrier_flag = katzen_world_forge
+										has_planet_flag = katzen_world_forge
 										num_zones = { type = zone_foundry_arcology value < 1 }
 									}
 									add_zone = { district = district_arcology_urban_3 zone = zone_foundry_arcology replace = yes }
 								}
 								else_if = {
 									limit = {
-										has_carrier_flag = katzen_world_research
+										has_planet_flag = katzen_world_research
 										num_zones = { type = zone_research_arcology value < 1 }
 									}
 									add_zone = { district = district_arcology_urban_3 zone = zone_research_arcology replace = yes }
@@ -14476,14 +14476,14 @@ planet_event = {
 								add_district = district_giga_gas_giant_habitat_exotic
 								if = {
 									limit = {
-										has_carrier_flag = katzen_world_forge
+										has_planet_flag = katzen_world_forge
 										num_zones = { type = zone_foundry value < 1 }
 									}
 									add_zone = { district = district_giga_gas_giant_habitat_exotic zone = zone_foundry replace = yes }
 								}
 								else_if = {
 									limit = {
-										has_carrier_flag = katzen_world_research
+										has_planet_flag = katzen_world_research
 										num_zones = { type = zone_research value < 1 }
 									}
 									add_zone = { district = district_giga_gas_giant_habitat_exotic zone = zone_research replace = yes }
@@ -14493,20 +14493,20 @@ planet_event = {
 						modifier = { #fewer science districts as non-research world
 							factor = 0.5
 							AND = {
-								NOT = { has_carrier_flag = katzen_world_research }
+								NOT = { has_planet_flag = katzen_world_research }
 								OR = {
-									has_carrier_flag = katzen_habitat
-									has_carrier_flag = katzen_volcanic
+									has_planet_flag = katzen_habitat
+									has_planet_flag = katzen_volcanic
 								}
 							}
 						}
 						modifier = { #more science districts as research world
 							factor = 2
 							AND = {
-								has_carrier_flag = katzen_world_research
+								has_planet_flag = katzen_world_research
 								OR = {
-									has_carrier_flag = katzen_habitat
-									has_carrier_flag = katzen_volcanic
+									has_planet_flag = katzen_habitat
+									has_planet_flag = katzen_volcanic
 								}
 							}
 						}
@@ -14514,15 +14514,15 @@ planet_event = {
 							factor = 0
 							OR = {
 								AND = {
-									has_carrier_flag = katzen_habitat
+									has_planet_flag = katzen_habitat
 									num_free_districts = { type = district_hab_science value <= 0 }
 								}
 								AND = {
-									has_carrier_flag = katzen_standard
+									has_planet_flag = katzen_standard
 									num_free_districts = { type = district_farming value <= 0 }
 								}
 								AND = {
-									has_carrier_flag = katzen_volcanic
+									has_planet_flag = katzen_volcanic
 									num_free_districts = { type = district_polytechnic value <= 0 }
 								}
 							}
@@ -14559,7 +14559,7 @@ planet_event = {
 				limit = {
 					free_building_slots > 0 #TODO triggers even if buildings are wrong type for zones, blocking later elses from triggering and clogging error log
 					NOT = { has_building = building_planetary_shield_generator }
-					has_carrier_flag = katzen_world_fortress
+					has_planet_flag = katzen_world_fortress
 					check_variable = { which = years_of_kaiser_rule value > 4 }
 				}
 				add_building = building_planetary_shield_generator
@@ -14569,30 +14569,30 @@ planet_event = {
 				limit = {
 					check_variable = { which = years_of_kaiser_rule value > 15 }
 					NOR = {
-						has_carrier_flag = katzen_world_fortress
-						has_carrier_flag = katzen_nonfortress_army_1
+						has_planet_flag = katzen_world_fortress
+						has_planet_flag = katzen_nonfortress_army_1
 					}
 				}
 				while = { count = 1	create_army = { name = NAME_katzencolonial_army	owner = event_target:flusion_primitives_country species = event_target:flusion_katzens type = "flusion_army" } }
-				set_carrier_flag = katzen_nonfortress_army_1
+				set_planet_flag = katzen_nonfortress_army_1
 			}
 
 			else_if = { #non-Siegfried army development 2
 				limit = {
 					check_variable = { which = years_of_kaiser_rule value > 30 }
 					NOR = {
-						has_carrier_flag = katzen_world_fortress
-						has_carrier_flag = katzen_nonfortress_army_2
+						has_planet_flag = katzen_world_fortress
+						has_planet_flag = katzen_nonfortress_army_2
 					}
 				}
 				while = { count = 1	create_army = { name = NAME_katzencolonial_army	owner = event_target:flusion_primitives_country species = event_target:flusion_katzens type = "flusion_army" } }
-				set_carrier_flag = katzen_nonfortress_army_2
+				set_planet_flag = katzen_nonfortress_army_2
 			}
 
 			else_if = { #starbase upgrade from Siegfrieds
 				limit = {
-					has_carrier_flag = katzen_world_fortress
-					NOT = { has_carrier_flag = siegfried_starbase_upgrade_1 }
+					has_planet_flag = katzen_world_fortress
+					NOT = { has_planet_flag = siegfried_starbase_upgrade_1 }
 					solar_system.starbase = { #don't upgrade an occupied starbase
 						owner = { is_country_type = katzenartig_imperium }
 						fleet = { is_disabled = no }
@@ -14609,12 +14609,12 @@ planet_event = {
 						remove_modifier = warforge_detection
 					}
 				}
-				set_carrier_flag = siegfried_starbase_upgrade_1
+				set_planet_flag = siegfried_starbase_upgrade_1
 			}
 
 			else_if = { #become a proper siegfried world
 				limit = {
-					has_carrier_flag = katzen_world_fortress
+					has_planet_flag = katzen_world_fortress
 					NOT = { is_planet_class = pc_giga_siegfried_world }
 					solar_system.starbase = { #don't build orbital defences in an occupied system
 						owner = { is_country_type = katzenartig_imperium }
@@ -14658,9 +14658,9 @@ planet_event = {
 
 			else_if = { #starbase upgrade 2 from Siegfrieds
 				limit = {
-					has_carrier_flag = katzen_world_fortress
-					has_carrier_flag = siegfried_starbase_upgrade_1
-					NOT = { has_carrier_flag = siegfried_starbase_upgrade_2 }
+					has_planet_flag = katzen_world_fortress
+					has_planet_flag = siegfried_starbase_upgrade_1
+					NOT = { has_planet_flag = siegfried_starbase_upgrade_2 }
 					solar_system.starbase = { #don't upgrade an occupied starbase
 						owner = { is_country_type = katzenartig_imperium }
 						fleet = { is_disabled = no }
@@ -14680,14 +14680,14 @@ planet_event = {
 						remove_modifier = warforge_detection
 					}
 				}
-				set_carrier_flag = siegfried_starbase_upgrade_2
+				set_planet_flag = siegfried_starbase_upgrade_2
 			}
 
 			else_if = { #Siegfried defences 2
 				limit = {
-					has_carrier_flag = katzen_world_fortress
+					has_planet_flag = katzen_world_fortress
 					is_planet_class = pc_giga_siegfried_world #also effectively a check for siegfried_platform_upgrade_1
-					NOT = { has_carrier_flag = siegfried_platform_upgrade_2 }
+					NOT = { has_planet_flag = siegfried_platform_upgrade_2 }
 					solar_system.starbase = { #don't build orbital defences in an occupied system
 						owner = { is_country_type = katzenartig_imperium }
 						fleet = { is_disabled = no }
@@ -14714,14 +14714,14 @@ planet_event = {
 					}
 				}
 				create_army = { name = NAME_katzen_garrison	owner = event_target:flusion_primitives_country species = event_target:flusion_katzens type = "flusion_army" }
-				set_carrier_flag = siegfried_platform_upgrade_2
+				set_planet_flag = siegfried_platform_upgrade_2
 			}
 
 			else_if = { #starbase upgrade 3 from Siegfrieds
 				limit = {
-					has_carrier_flag = katzen_world_fortress
-					has_carrier_flag = siegfried_starbase_upgrade_2
-					NOT = { has_carrier_flag = siegfried_starbase_upgrade_3 }
+					has_planet_flag = katzen_world_fortress
+					has_planet_flag = siegfried_starbase_upgrade_2
+					NOT = { has_planet_flag = siegfried_starbase_upgrade_3 }
 					solar_system.starbase = { #don't upgrade an occupied starbase
 						owner = { is_country_type = katzenartig_imperium }
 						fleet = { is_disabled = no }
@@ -14744,14 +14744,14 @@ planet_event = {
 						remove_modifier = warforge_detection
 					}
 				}
-				set_carrier_flag = siegfried_starbase_upgrade_3
+				set_planet_flag = siegfried_starbase_upgrade_3
 			}
 
 			else_if = { #Siegfried defences 3
 				limit = {
-					has_carrier_flag = katzen_world_fortress
-					has_carrier_flag = siegfried_platform_upgrade_2
-					NOT = { has_carrier_flag = siegfried_platform_upgrade_3 }
+					has_planet_flag = katzen_world_fortress
+					has_planet_flag = siegfried_platform_upgrade_2
+					NOT = { has_planet_flag = siegfried_platform_upgrade_3 }
 					solar_system.starbase = { #don't build orbital defences in an occupied system
 						owner = { is_country_type = katzenartig_imperium }
 						fleet = { is_disabled = no }
@@ -14778,14 +14778,14 @@ planet_event = {
 					}
 				}
 				create_army = { name = NAME_katzen_garrison	owner = event_target:flusion_primitives_country species = event_target:flusion_katzens type = "flusion_army" }
-				set_carrier_flag = siegfried_platform_upgrade_3
+				set_planet_flag = siegfried_platform_upgrade_3
 			}
 
 			else_if = { #starbase upgrade 4 from Siegfrieds
 				limit = {
-					has_carrier_flag = katzen_world_fortress
-					has_carrier_flag = siegfried_starbase_upgrade_3
-					NOT = { has_carrier_flag = siegfried_starbase_upgrade_4 }
+					has_planet_flag = katzen_world_fortress
+					has_planet_flag = siegfried_starbase_upgrade_3
+					NOT = { has_planet_flag = siegfried_starbase_upgrade_4 }
 					solar_system.starbase = { #don't upgrade an occupied starbase
 						owner = { is_country_type = katzenartig_imperium }
 						fleet = { is_disabled = no }
@@ -14809,14 +14809,14 @@ planet_event = {
 						remove_modifier = warforge_detection
 					}
 				}
-				set_carrier_flag = siegfried_starbase_upgrade_4
+				set_planet_flag = siegfried_starbase_upgrade_4
 			}
 
 			else_if = { #Siegfried defences 4
 				limit = {
-					has_carrier_flag = katzen_world_fortress
-					has_carrier_flag = siegfried_platform_upgrade_3
-					NOT = { has_carrier_flag = siegfried_platform_upgrade_4 }
+					has_planet_flag = katzen_world_fortress
+					has_planet_flag = siegfried_platform_upgrade_3
+					NOT = { has_planet_flag = siegfried_platform_upgrade_4 }
 					solar_system.starbase = { #don't build orbital defences in an occupied system
 						owner = { is_country_type = katzenartig_imperium }
 						fleet = { is_disabled = no }
@@ -14843,7 +14843,7 @@ planet_event = {
 					}
 				}
 				create_army = { name = NAME_katzen_garrison	owner = event_target:flusion_primitives_country species = event_target:flusion_katzens type = "flusion_army" }
-				set_carrier_flag = siegfried_platform_upgrade_4
+				set_planet_flag = siegfried_platform_upgrade_4
 			}
 
 			#TODO orbital rings/arcologies?
@@ -14854,7 +14854,7 @@ planet_event = {
 					free_jobs < 500 #higher threshold than to make districts so that buildings actually spawn before districts cap out
 				}
 				switch = {
-					trigger = has_carrier_flag
+					trigger = has_planet_flag
 					katzen_world_forge = {
 						add_building = building_katzen_foundry
 					}
@@ -15058,7 +15058,7 @@ planet_event = {
 #
 # 		#Now that amenities are solved, we just fill the rest with enough foundries/labs to accodomate the population.
 # 		if = {
-# 			limit = { has_carrier_flag = katzen_world_forge }
+# 			limit = { has_planet_flag = katzen_world_forge }
 # 			export_trigger_value_to_variable = {
 # 				trigger = free_building_slots
 # 				variable = giga_katzen_building_slots
@@ -15090,7 +15090,7 @@ planet_event = {
 # 			}
 # 		}
 # 		else_if = {
-# 			limit = { has_carrier_flag = katzen_world_research }
+# 			limit = { has_planet_flag = katzen_world_research }
 # 			export_trigger_value_to_variable = {
 # 				trigger = free_building_slots
 # 				variable = giga_katzen_building_slots
@@ -16194,7 +16194,7 @@ fleet_event = {
 				NOT = { any_system_planet = { is_colony = yes } }
 				is_viable_system_for_submarine = no
 			}
-			starbase? = { space_owner = { is_at_war_with = event_target:flusion_primitives_country } }
+			starbase = { space_owner = { is_at_war_with = event_target:flusion_primitives_country } }
 		}
 	}
 
@@ -16399,7 +16399,7 @@ fleet_event = {
 					find_closest_system = {
 						trigger = {
 							id = giga_blokkat.8507.trigger.1
-							any_system_planet = { has_carrier_flag = gigaflusion }
+							any_system_planet = { has_planet_flag = gigaflusion }
 						}
 						found_system = {
 							move_to = this
@@ -19487,7 +19487,7 @@ country_event = {
 		hidden_effect = {
 			random_list = {
 				50 = {
-					random_owned_colony = {
+					random_owned_planet = {
 						limit = {
 							pop_amount > 100
 						}
@@ -19932,7 +19932,7 @@ planet_event = {
 	hide_window = yes
 
 	trigger = {
-		has_carrier_flag = gigaflusion
+		has_planet_flag = gigaflusion
 	}
 
 	immediate = {
@@ -19947,7 +19947,7 @@ planet_event = {
 	hide_window = yes
 
 	trigger = {
-		has_carrier_flag = gigaflusion
+		has_planet_flag = gigaflusion
 	}
 
 	immediate = {

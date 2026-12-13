@@ -275,7 +275,7 @@ giga_eawaf_shroud_seal = {
 					NOT = {
 						any_fleet_in_system = {
 							is_ship_class = shipclass_military
-							controller? = { is_hostile = from }
+							controller = { is_hostile = from }
 						}
 					}
 				}

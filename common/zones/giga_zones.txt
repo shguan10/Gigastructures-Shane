@@ -773,7 +773,7 @@ zone_giga_flusion_fort = {
     potential = {
         uses_district_set = city_world
         is_planet_class = pc_flusion_gaia_ecu
-		owner? = {
+		owner = {
 			is_wilderness_empire = no
 		}
     }
@@ -810,7 +810,7 @@ zone_giga_flusion_fort = {
 
 	triggered_district_planet_modifier = {
 		potential = {
-			owner? = { katzen_country_type = yes }
+			owner = { katzen_country_type = yes }
 		}
 		job_entertainer_add = 150 #this lets their amenities and thus happiness and crime scale as Flusion develops. They become duelists but still this is ugly - the consequences of Flusioarc using ecu districts now
 		job_enforcer_add = 100 #similar here. They need to keep crime down
@@ -852,7 +852,7 @@ zone_giga_flusion_fort_wilderness = {
     potential = {
         uses_district_set = city_world
         is_planet_class = pc_flusion_gaia_ecu
-		owner? = {
+		owner = {
 			is_wilderness_empire = yes
 		}
     }
@@ -924,7 +924,7 @@ zone_giga_flusion_energy = {
     potential = { # planet scope
         is_planet_class = pc_flusion_gaia_ecu
 		exists = owner
-		owner? = {
+		owner = {
 			is_wilderness_empire = no
 		}
     }
@@ -991,7 +991,7 @@ zone_giga_flusion_energy_wilderness = {
 
     potential = { # planet scope
         is_planet_class = pc_flusion_gaia_ecu
-		owner? = {
+		owner = {
 			is_wilderness_empire = yes
 		}
     }
@@ -1051,7 +1051,7 @@ zone_giga_flusion_mining = {
 
     potential = { # planet scope
         is_planet_class = pc_flusion_gaia_ecu
-		owner? = {
+		owner = {
 			is_wilderness_empire = no
 		}
     }
@@ -1116,7 +1116,7 @@ zone_giga_flusion_mining_wilderness = {
 
     potential = { # planet scope
         is_planet_class = pc_flusion_gaia_ecu
-		owner? = {
+		owner = {
 			is_wilderness_empire = yes
 		}
     }
@@ -1174,7 +1174,7 @@ zone_giga_flusion_farming = {
 
     potential = { # planet scope
         is_planet_class = pc_flusion_gaia_ecu
-		owner? = {
+		owner = {
 			is_wilderness_empire = no
 		}
     }
@@ -1241,7 +1241,7 @@ zone_giga_flusion_farming_wilderness = {
 
     potential = { # planet scope
         is_planet_class = pc_flusion_gaia_ecu
-		owner? = {
+		owner = {
 			is_wilderness_empire = yes
 		}
     }
@@ -1631,7 +1631,7 @@ zone_giga_iodizium = {
 	}
 
 	potential = { # planet scope
-		owner? = {
+		owner = {
 			has_technology = giga_tech_fusion_suppressor
 		}
 		system_has_station_resource = {
@@ -1660,7 +1660,7 @@ zone_giga_iodizium = {
 
 	triggered_planet_modifier = {
 		potential = {
-			owner? = { has_technology = giga_tech_fusion_suppressor}
+			owner = { has_technology = giga_tech_fusion_suppressor}
 		}
 		planet_miners_giga_sr_iodizium_produces_add = 0.5
 		planet_miners_minerals_produces_add = -2

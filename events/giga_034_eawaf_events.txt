@@ -194,7 +194,7 @@ ship_event = {
 	trigger = {
 		exists = owner
 		from = {
-			has_carrier_flag = giga_eawaf_planet
+			has_planet_flag = giga_eawaf_planet
 			owner = {  is_same_value = event_target:giga_eawaf_country }
 		}
 	}
@@ -949,7 +949,7 @@ planet_event = {
 	immediate = {
 		solar_system = {
 			every_fleet_in_system = {
-				limit = { owner? = { is_ai = no } }
+				limit = { owner = { is_ai = no } }
 				owner = { country_event = { id = giga_eawaf.20061 } }
 			}
 		}
@@ -1028,7 +1028,7 @@ planet_event = {
 		solar_system = { #Delete everything
 			set_star_flag = eawaf_faust_killzone #keeps AI out via giga_ai_should_restrict_system in case a hyperlane forms
 			every_fleet_in_system = {
-				limit = { owner? = { is_ai = no } }
+				limit = { owner = { is_ai = no } }
 				owner = { country_event = { id = giga_eawaf.20071 } }
 			}
 			every_playable_country = { #Message to everyone else
@@ -1473,7 +1473,7 @@ system_event = {
 				set_all_comms_surveyed = yes
 				set_planet_flag = cant_build_here
 				save_global_event_target_as = giga_eawaf_planet
-				set_carrier_flag = giga_eawaf_planet
+				set_planet_flag = giga_eawaf_planet
 				set_owner = event_target:giga_eawaf_country
 				set_capital = yes
 				remove_all_buildings = yes
@@ -2211,18 +2211,18 @@ starbase_event = {
 }
 
 #Sirens go bomb planet
-carrier_event = {
+planet_event = {
 	id = giga_eawaf.3008
 	hide_window = yes
 	is_triggered_only = yes
 
 	trigger = {
 		has_orbital_bombardment_stance = sirenalia
-		NOT = { has_carrier_flag = giga_eawaf_bombard_cooldown }
+		NOT = { has_planet_flag = giga_eawaf_bombard_cooldown }
 	}
 
 	immediate = {
-		set_timed_carrier_flag = { flag = giga_eawaf_bombard_cooldown days = 21 }
+		set_timed_planet_flag = { flag = giga_eawaf_bombard_cooldown days = 21 }
 		while = {
 			count = 10
 			create_army = {
@@ -2279,7 +2279,7 @@ country_event = {
 			limit = {
 				solar_system = {
 					NOT = {
-						any_system_planet_colony = {
+						any_system_colony = {
 							owner = { is_country_type = giga_eawaf_sirens }
 						}
 					}
@@ -2335,7 +2335,7 @@ country_event = {
 #Trying to land on inner field planet without disenchanter 3, armies taken over lol
 # This = colony
 # From = country attacking
-carrier_event = {
+planet_event = {
 	id = giga_eawaf.3012
 	hide_window = yes
 	is_triggered_only = yes
@@ -2571,7 +2571,7 @@ fleet_event = {
 	trigger = { exists = this }
 
 	immediate = {
-		solar_system? = { set_timed_star_flag = { flag = giga_eawaf_fleet_present days = 31 } }
+		solar_system = { set_timed_star_flag = { flag = giga_eawaf_fleet_present days = 31 } }
 		set_fleet_flag = giga_eawaf_event_3016_active
 		if = {
 			limit = { is_fleet_idle = yes }
@@ -2584,7 +2584,7 @@ fleet_event = {
 					trigger = {
 						id = giga_eawaf_leading_fleet_movement.1
 						is_colony = yes
-						controller? = { is_hostile = event_target:giga_eawaf_country }
+						controller = { is_hostile = event_target:giga_eawaf_country }
 					}
 					found_planet = {
 						effect = {
@@ -2600,9 +2600,9 @@ fleet_event = {
 								id = giga_eawaf_leading_fleet_movement.2
 								NOT = { has_star_flag = giga_eawaf_fleet_present }
 								OR = {
-									any_system_planet_colony = { controller? = { is_hostile = event_target:giga_eawaf_country } }
+									any_system_colony = { controller = { is_hostile = event_target:giga_eawaf_country } }
 									any_fleet_in_system = {
-										controller? = { is_hostile = event_target:giga_eawaf_country }
+										controller = { is_hostile = event_target:giga_eawaf_country }
 										is_disabled = no
 									}
 								}
@@ -2631,7 +2631,7 @@ fleet_event = {
 								find_closest_fleet = {
 									trigger = {
 										id = giga_eawaf_leading_fleet_movement.3
-										controller? = { is_hostile = event_target:giga_eawaf_country }
+										controller = { is_hostile = event_target:giga_eawaf_country }
 										is_disabled = no
 									}
 									found_fleet = { attack_fleet = { target = this allow_ftl = no } }
@@ -2669,7 +2669,7 @@ fleet_event = {
 	}
 
 	immediate = {
-		# solar_system? = { set_timed_star_flag = { flag = giga_eawaf_fleet_present days = 31 } }
+		# solar_system = { set_timed_star_flag = { flag = giga_eawaf_fleet_present days = 31 } }
 		set_fleet_flag = giga_eawaf_event_3017_active
 		if = {
 			limit = {
@@ -2696,7 +2696,7 @@ fleet_event = {
 				is_fleet_idle = yes
 				exists = event_target:giga_eawaf_leading_fleet_@root
 				event_target:giga_eawaf_leading_fleet_@root = {
-					solar_system? = { NOR = {
+					solar_system = { NOR = {
 						is_same_value = root.solar_system
 						any_neighbor_system = { is_same_value = root.solar_system }
 					} }
@@ -2730,7 +2730,7 @@ fleet_event = {
 	}
 
 	immediate = {
-		# solar_system? = { set_timed_star_flag = { flag = giga_eawaf_fleet_present days = 31 } }
+		# solar_system = { set_timed_star_flag = { flag = giga_eawaf_fleet_present days = 31 } }
 		set_fleet_flag = giga_eawaf_event_3018_active
 		clear_fleet_actions = this
 		clear_orders = yes
@@ -3140,13 +3140,13 @@ country_event = {
 		pop_amount > 500
 		THIS = { is_country_type = giga_eawaf_sirens }
 		FromFromFrom = {
-			has_carrier_flag = giga_eawaf_planet
+			has_planet_flag = giga_eawaf_planet
 		}
 		count_owned_army = {
 			count < 12
 			limit = {
 				exists = planet
-				planet = { has_carrier_flag = giga_eawaf_planet }
+				planet = { has_planet_flag = giga_eawaf_planet }
 			}
 		}
 	}
@@ -3165,7 +3165,7 @@ country_event = {
 }
 
 #Variant of above, to stop players bombarding the planet down to 0 pops then insta-winning ground combat before the above event triggers. Ideally the above event is encountered.
-carrier_event = {
+planet_event = {
 	id = giga_eawaf.60021
 	hide_window = yes
 	is_triggered_only = yes
@@ -3178,11 +3178,11 @@ carrier_event = {
 				count < 6
 				limit = {
 					exists = planet
-					planet = { has_carrier_flag = giga_eawaf_planet }
+					planet = { has_planet_flag = giga_eawaf_planet }
 				}
 			}
 		}
-		has_carrier_flag = giga_eawaf_planet
+		has_planet_flag = giga_eawaf_planet
 	}
 
 	immediate = { #Kill a pop and make an army
@@ -3274,7 +3274,7 @@ country_event = {
 			every_playable_country = {
 				limit = {
 					NOR = {
-						any_owned_planet = { has_carrier_flag = giga_eawaf_planet }
+						any_owned_planet = { has_planet_flag = giga_eawaf_planet }
 						is_ai = yes
 					}
 				}
@@ -5834,7 +5834,7 @@ country_event = {
 			is_country_type = primitive
 		}
 		FromFrom = {
-			has_carrier_flag = giga_eawaf_planet
+			has_planet_flag = giga_eawaf_planet
 		}
 	}
 
@@ -5868,13 +5868,13 @@ country_event = {
 }
 
 #The Alicorns spawn
-carrier_event = {
+planet_event = {
 	id = giga_eawaf.7102
 	hide_window = yes
 	is_triggered_only = yes
 
 	trigger = {
-		has_carrier_flag = giga_eawaf_planet
+		has_planet_flag = giga_eawaf_planet
 		owner = { is_country_type = primitive }
 		NOT = { has_planet_flag = giga_eawaf_alicorns_mobilized }
 	}
@@ -5911,13 +5911,13 @@ country_event = {
 }
 
 #Faust invaded during sirens, pause situation
-carrier_event = {
+planet_event = {
 	id = giga_eawaf.7104
 	hide_window = yes
 	is_triggered_only = yes
 
 	trigger = {
-		has_carrier_flag = giga_eawaf_planet
+		has_planet_flag = giga_eawaf_planet
 		owner = { is_country_type = primitive }
 		exists = event_target:giga_eawaf_sirens_takeover_situation
 	}
@@ -5934,7 +5934,7 @@ country_event = {
 	is_triggered_only = yes
 
 	trigger = {
-		FromFrom = { has_carrier_flag = giga_eawaf_planet }
+		FromFrom = { has_planet_flag = giga_eawaf_planet }
 		is_country_type = primitive
 		exists = event_target:giga_eawaf_sirens_takeover_situation
 	}
@@ -5972,11 +5972,11 @@ system_event = {
 					NOT = { has_building = building_giga_eawaf_disenchanter_building_2 }
 					owner = { giga_eawaf_is_immune_to_sirens = no }
 				}
-				owner? = { set_country_flag = giga_eawaf_former_owner@prev } #Remember the former owner
+				owner = { set_country_flag = giga_eawaf_former_owner@prev } #Remember the former owner
 				set_owner = event_target:giga_eawaf_country
 				set_controller = event_target:giga_eawaf_country
 				add_building = building_giga_eawaf_sirens_capital
-				set_carrier_flag = giga_eawaf_enthralled_by_sirens
+				set_planet_flag = giga_eawaf_enthralled_by_sirens
 			}
 		}
 
@@ -6017,14 +6017,14 @@ system_event = {
 
 		every_system_megastructure = {
 			if = {
-				limit = { owner? = { giga_eawaf_is_immune_to_sirens = no } }
+				limit = { owner = { giga_eawaf_is_immune_to_sirens = no } }
 				owner = { set_country_flag = giga_eawaf_former_owner@prev } #Remember the former owner
 			}
 
 			## Special: enthrall shroud seal if there're any
 			if = {
 				limit = { is_megastructure_type = shroud_seal }
-				owner? = {
+				owner = {
 					country_event = {
 						id = giga_eawaf_psionic.102
 						scopes = { from = prevprev }

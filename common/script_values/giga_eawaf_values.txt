@@ -77,7 +77,7 @@ giga_eawaf_outer_strife_field_modifiers = {
 #
 # 	modifier = {	## spread half as fast if there's a psionic suppression building inside the system
 # 		OR = {
-# 			any_system_planet_colony = {
+# 			any_system_colony = {
 # 				OR = {
 # 					has_active_building = building_psionic_suppressor
 # 					has_active_building = building_ancient_ward_2

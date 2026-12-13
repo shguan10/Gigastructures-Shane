@@ -48,14 +48,14 @@ ring_world_1 = {
 			if = {
 				limit = {
 					star = {
-						has_carrier_flag = has_stabilised_penrose_sphere
+						has_planet_flag = has_stabilised_penrose_sphere
 					}
 				}
 				giga_has_normal_ringworld = no
 			}
 			else = { has_no_non_gate_megastructure = yes }
 		}
-		if = { limit = { star = { has_carrier_flag = has_stabilised_penrose_sphere } } from = { has_technology = giga_tech_penrose_sphere_3 } }
+		if = { limit = { star = { has_planet_flag = has_stabilised_penrose_sphere } } from = { has_technology = giga_tech_penrose_sphere_3 } }
 		custom_tooltip = {
 			fail_text = "requires_no_existing_megastructure"
 			NOT = {
@@ -97,7 +97,7 @@ ring_world_1 = {
 					giga_is_standard_star = yes
 					AND = {
 						giga_is_standard_black_hole = yes
-						has_carrier_flag = has_stabilised_penrose_sphere
+						has_planet_flag = has_stabilised_penrose_sphere
 					}
 				}
 			}
@@ -311,8 +311,8 @@ ring_world_3_intermediate = {
 				set_surveyed = { surveyed = yes surveyor = from }
 				set_all_comms_surveyed = yes
 				set_planet_flag = forbid_guillis_planet_modifiers
-				set_carrier_flag = megastructure
-				set_carrier_flag = colony_event			# Vanilla uses to prevent unwanted events on planets
+				set_planet_flag = megastructure
+				set_planet_flag = colony_event			# Vanilla uses to prevent unwanted events on planets
 			}
 		}
 		spawn_planet = {
@@ -330,7 +330,7 @@ ring_world_3_intermediate = {
 				set_surveyed = { surveyed = yes surveyor = from }
 				set_all_comms_surveyed = yes
 				set_planet_flag = forbid_guillis_planet_modifiers
-				set_carrier_flag = megastructure
+				set_planet_flag = megastructure
 			}
 		}
 		spawn_planet = {
@@ -351,8 +351,8 @@ ring_world_3_intermediate = {
 				save_event_target_as = ring_section
 				trigger_megastructure_icon = yes
 				set_planet_flag = forbid_guillis_planet_modifiers
-				set_carrier_flag = megastructure
-				set_carrier_flag = colony_event			# Vanilla uses to prevent unwanted events on planets
+				set_planet_flag = megastructure
+				set_planet_flag = colony_event			# Vanilla uses to prevent unwanted events on planets
 				set_planet_flag = giga_ringworld_van
 
 				giga_start_ai_colony_if_safe = yes
@@ -549,8 +549,8 @@ ring_world_restored = {
 				set_surveyed = { surveyed = yes surveyor = from }
 				set_all_comms_surveyed = yes
 				set_planet_flag = forbid_guillis_planet_modifiers
-				set_carrier_flag = megastructure
-				set_carrier_flag = colony_event			# Vanilla uses to prevent unwanted events on planets
+				set_planet_flag = megastructure
+				set_planet_flag = colony_event			# Vanilla uses to prevent unwanted events on planets
 			}
 		}
 		spawn_planet = {
@@ -568,7 +568,7 @@ ring_world_restored = {
 				set_surveyed = { surveyed = yes surveyor = from }
 				set_all_comms_surveyed = yes
 				set_planet_flag = forbid_guillis_planet_modifiers
-				set_carrier_flag = megastructure
+				set_planet_flag = megastructure
 			}
 		}
 		spawn_planet = {
@@ -589,8 +589,8 @@ ring_world_restored = {
 				save_event_target_as = ring_section
 				trigger_megastructure_icon = yes
 				set_planet_flag = forbid_guillis_planet_modifiers
-				set_carrier_flag = megastructure
-				set_carrier_flag = colony_event			# Vanilla uses to prevent unwanted events on planets
+				set_planet_flag = megastructure
+				set_planet_flag = colony_event			# Vanilla uses to prevent unwanted events on planets
 				set_planet_flag = giga_ringworld_van
 
 				giga_start_ai_colony_if_safe = yes

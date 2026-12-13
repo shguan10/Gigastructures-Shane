@@ -48,7 +48,7 @@ potential = {
 			is_megastructure_galactic_halls = yes
 		}
 	}
-	ideology? = { is_$ETHIC$ = yes }
+	ideology = { is_$ETHIC$ = yes }
 }
 
 possible = {
@@ -146,7 +146,7 @@ triggered_planet_modifier = {
 on_build_complete = {
 	if = {
 		limit = {
-			from? = { exists = ideology }
+			from = { exists = ideology }
 		}
 		fromfrom = {
 			add_emitter_to_ideology = {
@@ -200,7 +200,7 @@ ai_weight = {
 	modifier = {
 		add = 1
 		OR = {
-			any_system_planet_colony = {
+			any_system_colony = {
 				is_owned_by = from
 				planet_stability < @stabilitylevel2
 			}
@@ -213,7 +213,7 @@ ai_weight = {
 	modifier = {
 		add = 1
 		OR = {
-			any_system_planet_colony = {
+			any_system_colony = {
 				is_owned_by = from
 				is_planet_revolting = yes
 			}
@@ -225,7 +225,7 @@ ai_weight = {
 	}
 	modifier = {
 		add = 3
-		ideology? = {
+		ideology = {
 			is_ideology_custodian = from
 		}
 	}
@@ -244,7 +244,7 @@ ai_weight = {
 	modifier = {
 		factor = 0
 		NOR = {
-			any_system_planet_colony = {
+			any_system_colony = {
 				is_owned_by = from
 				is_capital = yes
 			}

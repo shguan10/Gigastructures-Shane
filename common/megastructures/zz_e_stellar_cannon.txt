@@ -43,7 +43,7 @@ dyson_gun_0 = {
 	prerequisites = { "tech_dyson_gun" }
 
 	potential = {
-		owner? = {
+		owner = {
 			is_nomadic = no
 		}
 		NOT = { has_global_flag = vanilla_stellar_cannon_disabled  }
@@ -115,7 +115,7 @@ dyson_gun_0 = {
 
 		modifier = {
 			factor = 2
-			owner? = {
+			owner = {
 				resource_stockpile_compare = {
 					resource = energy
 					value >= 30000
@@ -125,28 +125,28 @@ dyson_gun_0 = {
 
 		modifier = {
 			factor = 0.1
-			owner? = {
+			owner = {
 				is_pacifist = yes
 			}
 		}
 
 		modifier = {
 			factor = 2
-			owner? = {
+			owner = {
 				is_militarist = yes
 			}
 		}
 
 		modifier = {
 			factor = 0.1
-			owner? = {
+			owner = {
 				is_xenophile = yes
 			}
 		}
 
 		modifier = {
 			factor = 2
-			owner? = {
+			owner = {
 				is_xenophobe = yes
 			}
 		}

@@ -100,7 +100,7 @@ dismantle_possible = {
 
 on_dismantle_complete = {
     fromfrom.planet = {
-        remove_carrier_flag = megastructure
+        remove_planet_flag = megastructure
         giga_clear_has_mega_flag = yes
     }
     from = {

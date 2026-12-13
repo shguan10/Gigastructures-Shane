@@ -127,7 +127,7 @@ country_event = { #Delete Kaiser armies
 	immediate = {
 		event_target:flusion_primitives_country = { #Nuke Katzen armies
 			every_owned_army = {
-				limit = { planet = { has_carrier_flag = gigaflusion } }
+				limit = { planet = { has_planet_flag = gigaflusion } }
 				remove_army = yes
 			}
 		}
@@ -2097,13 +2097,13 @@ country_event = {
 				1 = { #1 good army
 					modifier = {
 						factor = 0
-						NOT = { any_owned_army = { planet = { has_carrier_flag = gigaflusion } army_type = flusion_army } }
-						NOT = { any_owned_army = { planet = { has_carrier_flag = gigaflusion } army_type = riesigerkatzenpanzer_defence } }
-						NOT = { any_owned_army = { planet = { has_carrier_flag = gigaflusion } army_type = riesigerkatzenpanzer_assault } }
+						NOT = { any_owned_army = { planet = { has_planet_flag = gigaflusion } army_type = flusion_army } }
+						NOT = { any_owned_army = { planet = { has_planet_flag = gigaflusion } army_type = riesigerkatzenpanzer_defence } }
+						NOT = { any_owned_army = { planet = { has_planet_flag = gigaflusion } army_type = riesigerkatzenpanzer_assault } }
 					}
 					random_owned_army = {
 						limit = {
-							planet = { has_carrier_flag = gigaflusion }
+							planet = { has_planet_flag = gigaflusion }
 							OR = {
 								army_type = flusion_army
 								army_type = riesigerkatzenpanzer_defence
@@ -2116,7 +2116,7 @@ country_event = {
 				1 = { #2-5 regular armies
 					modifier = {
 						factor = 0
-						NOT = { any_owned_army = { planet = { has_carrier_flag = gigaflusion } army_type = defense_army } }
+						NOT = { any_owned_army = { planet = { has_planet_flag = gigaflusion } army_type = defense_army } }
 					}
 					random_list = {
 						1 = {
@@ -2124,7 +2124,7 @@ country_event = {
 								count = 2
 								random_owned_army = {
 									limit = {
-										planet = { has_carrier_flag = gigaflusion }
+										planet = { has_planet_flag = gigaflusion }
 										army_type = defense_army
 									}
 									remove_army = yes
@@ -2136,7 +2136,7 @@ country_event = {
 								count = 3
 								random_owned_army = {
 									limit = {
-										planet = { has_carrier_flag = gigaflusion }
+										planet = { has_planet_flag = gigaflusion }
 										army_type = defense_army
 									}
 									remove_army = yes
@@ -2148,7 +2148,7 @@ country_event = {
 								count = 4
 								random_owned_army = {
 									limit = {
-										planet = { has_carrier_flag = gigaflusion }
+										planet = { has_planet_flag = gigaflusion }
 										army_type = defense_army
 									}
 									remove_army = yes
@@ -2160,7 +2160,7 @@ country_event = {
 								count = 5
 								random_owned_army = {
 									limit = {
-										planet = { has_carrier_flag = gigaflusion }
+										planet = { has_planet_flag = gigaflusion }
 										army_type = defense_army
 									}
 									remove_army = yes
@@ -2190,11 +2190,11 @@ country_event = {
 				2 = { #stole army
 					modifier = {
 						factor = 0
-						NOT = { any_owned_army = { planet = { has_carrier_flag = gigaflusion } army_type = flusion_army } }
+						NOT = { any_owned_army = { planet = { has_planet_flag = gigaflusion } army_type = flusion_army } }
 					}
 					random_owned_army = {
 						limit = {
-							planet = { has_carrier_flag = gigaflusion }
+							planet = { has_planet_flag = gigaflusion }
 							army_type = flusion_army
 						}
 						remove_army = yes
@@ -2206,12 +2206,12 @@ country_event = {
 				1 = { #stole panzer
 					modifier = {
 						factor = 0
-						NOT = { any_owned_army = { planet = { has_carrier_flag = gigaflusion } army_type = riesigerkatzenpanzer_defence } }
-						NOT = { any_owned_army = { planet = { has_carrier_flag = gigaflusion } army_type = riesigerkatzenpanzer_assault } }
+						NOT = { any_owned_army = { planet = { has_planet_flag = gigaflusion } army_type = riesigerkatzenpanzer_defence } }
+						NOT = { any_owned_army = { planet = { has_planet_flag = gigaflusion } army_type = riesigerkatzenpanzer_assault } }
 					}
 					random_owned_army = {
 						limit = {
-							planet = { has_carrier_flag = gigaflusion }
+							planet = { has_planet_flag = gigaflusion }
 							OR = {
 								army_type = riesigerkatzenpanzer_defence
 								army_type = riesigerkatzenpanzer_assault
@@ -2309,7 +2309,7 @@ country_event = {
 							count < 3
 							limit = {
 								exists = planet
-								planet = { has_carrier_flag = gigaflusion }
+								planet = { has_planet_flag = gigaflusion }
 								army_type = defense_army
 							}
 						}
@@ -2319,7 +2319,7 @@ country_event = {
 						random_owned_army = {
 							limit = {
 								exists = planet
-								planet = { has_carrier_flag = gigaflusion }
+								planet = { has_planet_flag = gigaflusion }
 								army_type = defense_army
 							}
 							remove_army = yes
@@ -2336,7 +2336,7 @@ country_event = {
 							count < 4
 							limit = {
 								exists = planet
-								planet = { has_carrier_flag = gigaflusion }
+								planet = { has_planet_flag = gigaflusion }
 								army_type = defense_army
 							}
 						}
@@ -2346,7 +2346,7 @@ country_event = {
 						random_owned_army = {
 							limit = {
 								exists = planet
-								planet = { has_carrier_flag = gigaflusion }
+								planet = { has_planet_flag = gigaflusion }
 								army_type = defense_army
 							}
 							remove_army = yes
@@ -2363,7 +2363,7 @@ country_event = {
 							count < 5
 							limit = {
 								exists = planet
-								planet = { has_carrier_flag = gigaflusion }
+								planet = { has_planet_flag = gigaflusion }
 								army_type = defense_army
 							}
 						}
@@ -2373,7 +2373,7 @@ country_event = {
 						random_owned_army = {
 							limit = {
 								exists = planet
-								planet = { has_carrier_flag = gigaflusion }
+								planet = { has_planet_flag = gigaflusion }
 								army_type = defense_army
 							}
 							remove_army = yes
@@ -2390,7 +2390,7 @@ country_event = {
 							count < 6
 							limit = {
 								exists = planet
-								planet = { has_carrier_flag = gigaflusion }
+								planet = { has_planet_flag = gigaflusion }
 								army_type = defense_army
 							}
 						}
@@ -2400,7 +2400,7 @@ country_event = {
 						random_owned_army = {
 							limit = {
 								exists = planet
-								planet = { has_carrier_flag = gigaflusion }
+								planet = { has_planet_flag = gigaflusion }
 								army_type = defense_army
 							}
 							remove_army = yes
@@ -2428,7 +2428,7 @@ country_event = {
 	trigger = {
 		has_global_flag = katzenartig_imperium_happened
 		NOT = { has_global_flag = katzenartig_imperium_defeated }
-		fromfrom = { has_carrier_flag = gigaflusion }
+		fromfrom = { has_planet_flag = gigaflusion }
 		has_global_flag = giga_storming_pyramid
 	}
 
@@ -2481,7 +2481,7 @@ country_event = {
 	trigger = {
 		has_global_flag = katzenartig_imperium_happened
 		NOT = { has_global_flag = katzenartig_imperium_defeated }
-		fromfrom = { has_carrier_flag = gigaflusion }
+		fromfrom = { has_planet_flag = gigaflusion }
 		has_global_flag = giga_storming_pyramid
 	}
 
@@ -2838,7 +2838,7 @@ country_event = {
 					limit = {
 						is_colony = yes
 						NOT = {
-							has_carrier_flag = gigaflusion
+							has_planet_flag = gigaflusion
 						}
 					}
 					set_owner = event_target:pyramid_storm_ufs_country
@@ -2919,7 +2919,7 @@ country_event = {
 					limit = {
 						is_colony = yes
 						NOT = {
-							has_carrier_flag = gigaflusion
+							has_planet_flag = gigaflusion
 						}
 					}
 					set_owner = ROOT
@@ -3353,7 +3353,7 @@ country_event = {
 				}
 				every_owned_planet = {
 					limit = {
-						NOT = { has_carrier_flag = gigaflusion }
+						NOT = { has_planet_flag = gigaflusion }
 					}
 					add_modifier = {
 						modifier = katzen_agri_crisis_starvation
@@ -3387,7 +3387,7 @@ country_event = {
 				set_update_modifiers_batch = begin
 				every_owned_planet = {
 					limit = {
-						NOT = { has_carrier_flag = gigaflusion }
+						NOT = { has_planet_flag = gigaflusion }
 						NOT = { has_planet_flag = katzen_colony_rebelled_agri_crisis }
 						NOT = {
 							solar_system = { any_system_planet = { has_planet_flag = katzen_colony_rebelled_agri_crisis } }
@@ -5006,7 +5006,7 @@ planet_event = { #bombing
 			is_planet_class = pc_gigaorbital_ring
 			is_planet_class = pc_giga_elysium
 		}
-		NOT = { has_carrier_flag = gigaflusion }
+		NOT = { has_planet_flag = gigaflusion }
 		from = { is_country_type = awakened_corrona }
 	}
 
@@ -13139,7 +13139,7 @@ country_event = {
 						NOT = {
 							any_owned_planet = {
 								is_colony = yes
-								has_carrier_flag = gigaflusion
+								has_planet_flag = gigaflusion
 							}
 						}
 						is_authoritarian = no

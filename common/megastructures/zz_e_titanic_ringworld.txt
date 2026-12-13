@@ -273,8 +273,8 @@ ringworld_titanic_2 = {
 				set_surveyed = { surveyed = yes surveyor = from }
 				set_all_comms_surveyed = yes
 				set_planet_flag = forbid_guillis_planet_modifiers
-				set_carrier_flag = megastructure
-				set_carrier_flag = colony_event			# Vanilla uses to prevent unwanted events on planets
+				set_planet_flag = megastructure
+				set_planet_flag = colony_event			# Vanilla uses to prevent unwanted events on planets
 				set_planet_flag = giga_ringworld_tit
 			}
 		}
@@ -292,7 +292,7 @@ ringworld_titanic_2 = {
 				set_surveyed = { surveyed = yes surveyor = from }
 				set_all_comms_surveyed = yes
 				set_planet_flag = forbid_guillis_planet_modifiers
-				set_carrier_flag = megastructure
+				set_planet_flag = megastructure
 			}
 		}
 		spawn_planet = {
@@ -313,8 +313,8 @@ ringworld_titanic_2 = {
 				save_event_target_as = ring_section
 				trigger_megastructure_icon = yes
 				set_planet_flag = forbid_guillis_planet_modifiers
-				set_carrier_flag = megastructure
-				set_carrier_flag = colony_event			# Vanilla uses to prevent unwanted events on planets
+				set_planet_flag = megastructure
+				set_planet_flag = colony_event			# Vanilla uses to prevent unwanted events on planets
 				set_planet_flag = giga_ringworld_tit
 				add_modifier = { modifier = "giga_titanic_housing" days = -1 }
 
@@ -528,8 +528,8 @@ ring_world_titanic_restored = {
 				set_surveyed = { surveyed = yes surveyor = from }
 				set_all_comms_surveyed = yes
 				set_planet_flag = forbid_guillis_planet_modifiers
-				set_carrier_flag = megastructure
-				set_carrier_flag = colony_event			# Vanilla uses to prevent unwanted events on planets
+				set_planet_flag = megastructure
+				set_planet_flag = colony_event			# Vanilla uses to prevent unwanted events on planets
 				set_planet_flag = giga_ringworld_tit
 			}
 		}
@@ -547,7 +547,7 @@ ring_world_titanic_restored = {
 				set_surveyed = { surveyed = yes surveyor = from }
 				set_all_comms_surveyed = yes
 				set_planet_flag = forbid_guillis_planet_modifiers
-				set_carrier_flag = megastructure
+				set_planet_flag = megastructure
 			}
 		}
 		spawn_planet = {
@@ -568,8 +568,8 @@ ring_world_titanic_restored = {
 				save_event_target_as = ring_section
 				trigger_megastructure_icon = yes
 				set_planet_flag = forbid_guillis_planet_modifiers
-				set_carrier_flag = megastructure
-				set_carrier_flag = colony_event			# Vanilla uses to prevent unwanted events on planets
+				set_planet_flag = megastructure
+				set_planet_flag = colony_event			# Vanilla uses to prevent unwanted events on planets
 				set_planet_flag = giga_ringworld_tit
 				add_modifier = { modifier = "giga_titanic_housing" days = -1 }
 

@@ -62,7 +62,7 @@ giga_kugelblitz_arkship_building = {
     }
     potential = {
         NOT = { has_global_flag = kugel_disabled }
-        owner? = {
+        owner = {
             has_technology = giga_tech_kugelblitz_nomad
         }
         is_arkship_starbase = yes
@@ -88,7 +88,7 @@ giga_kugelblitz_arkship_building = {
 
     triggered_country_modifier = {
         potential = {
-            owner? = {
+            owner = {
                 NOT = {
                     has_technology = tech_mega_engineering
                 }
@@ -100,7 +100,7 @@ giga_kugelblitz_arkship_building = {
 
     triggered_country_modifier = {
         potential = {
-            owner? = {
+            owner = {
                 NOT = {
                     has_technology = tech_mega_engineering
                 }
@@ -112,7 +112,7 @@ giga_kugelblitz_arkship_building = {
 
     triggered_country_modifier = {
         potential = {
-            owner? = {
+            owner = {
                 has_technology = tech_mega_engineering
             }
         }
@@ -122,7 +122,7 @@ giga_kugelblitz_arkship_building = {
 
 
     on_finished = {
-        owner? = {
+        owner = {
             set_country_flag = has_recently_built_kugelblitz
         }
     }

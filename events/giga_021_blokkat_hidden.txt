@@ -1736,8 +1736,8 @@ country_event = {
 				which = blokkat_inquietude_happiness_value
 				value = blokkat_inquietude_value
 			}
-			every_owned_colony = {
-				limit = { NOT = { carrier_is_type = ship } }
+			every_owned_planet = {
+				limit = { NOT = { always = no } }
 				if = {
 					limit = { has_modifier = blokkat_inquietude_modifier }
 					remove_modifier = blokkat_inquietude_modifier
@@ -1750,8 +1750,8 @@ country_event = {
 						value > 0
 					}
 				}
-				every_owned_colony = {
-					limit = { NOT = { carrier_is_type = ship } }
+				every_owned_planet = {
+					limit = { NOT = { always = no } }
 					set_variable = {
 						which = blokkat_inquietude_value
 						value = PREV.blokkat_inquietude_value
@@ -2201,7 +2201,7 @@ country_event = {
 						NOR = {
 							ag_is_ancient_ringworld = yes
 							has_planet_flag = paluushia
-							has_carrier_flag = gigaflusion
+							has_planet_flag = gigaflusion
 							is_planet_class = pc_birch 
 							is_planet_class = pc_void_birch
 						}
@@ -2250,7 +2250,7 @@ fleet_event = {
 					NOR = {
 						ag_is_ancient_ringworld = yes
 						has_planet_flag = paluushia
-						has_carrier_flag = gigaflusion
+						has_planet_flag = gigaflusion
 						is_planet_class = pc_birch 
 						is_planet_class = pc_void_birch
 					}
@@ -2645,9 +2645,9 @@ country_event = {
 				NOT = { has_country_flag = recent_blokkat_sighting }
 				NOT = { has_global_flag = blokkat_crisis_defeated }
 			}
-			every_owned_colony = {
+			every_owned_planet = {
 				limit = {
-					NOT = { carrier_is_type = ship }
+					NOT = { always = no }
 					is_under_colonization = no
 					has_ground_combat = no
 					NOT = { has_planet_flag = recent_blokkat_sighting }
@@ -2656,7 +2656,7 @@ country_event = {
 				random_list = {
 					95 = {}
 					5 = {
-						carrier_event = { id = giga_blokkat.3204 days = 20 random = 20 } #BLOKKAT SPOTTED
+						planet_event = { id = giga_blokkat.3204 days = 20 random = 20 } #BLOKKAT SPOTTED
 						set_timed_planet_flag = {
 							flag = recent_blokkat_sighting
 							days = 420
@@ -3502,7 +3502,7 @@ country_event = {
 		if = {
 			limit = {
 				exists = event_target:blokkat_mothership_fleet
-				event_target:current_blokkat_mothership_system = { NOT = { any_fleet_in_system = { controller? = { is_hostile = root } } } }
+				event_target:current_blokkat_mothership_system = { NOT = { any_fleet_in_system = { controller = { is_hostile = root } } } }
 			}
 			# failsafe stuff
 			every_system = {
@@ -3695,7 +3695,7 @@ fleet_event = {
 		if = {
 			limit = {
 				exists = event_target:blokkat_mothership_fleet
-				solar_system = { NOT = { any_fleet_in_system = { controller? = { is_hostile = root.owner } } } }
+				solar_system = { NOT = { any_fleet_in_system = { controller = { is_hostile = root.owner } } } }
 			}
 			if = {
 				limit = {
@@ -3768,7 +3768,7 @@ country_event = {
 			limit = {
 				## is_in_combat is a bit inconsistent especially in hypermodded gameplay (endtekk and above)
 				event_target:current_blokkat_mothership_system = {
-					any_fleet_in_system = { controller? = { is_hostile = root } }
+					any_fleet_in_system = { controller = { is_hostile = root } }
 				}
 			}
 			country_event = { id = giga_blokkat.7004 days = 15 }
@@ -4158,7 +4158,7 @@ planet_event = {
 				blokkat_increment_system_ships = yes
 				every_fleet_in_system = {
 					limit = {
-						owner? = {
+						owner = {
 							NOR = {
 								is_country_type = blokkat_stripminers
 								is_country_type = blokkat_stripminers_ascended_country

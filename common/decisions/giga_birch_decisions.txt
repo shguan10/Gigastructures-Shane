@@ -16,11 +16,11 @@ decision_giga_origin_birch_restore = {
 
 	potential = {
 		is_planet_class = pc_origin_birch
-		has_carrier_flag = birch_expedition_4_complete # foundry
-		has_carrier_flag = birch_expedition_7_complete # observatory
-		has_carrier_flag = birch_expedition_9_complete # extraction
-		has_carrier_flag = birch_expedition_10_complete # final push
-		owner? = {
+		has_planet_flag = birch_expedition_4_complete # foundry
+		has_planet_flag = birch_expedition_7_complete # observatory
+		has_planet_flag = birch_expedition_9_complete # extraction
+		has_planet_flag = birch_expedition_10_complete # final push
+		owner = {
 			has_origin = origin_birch
 		}
 	}
@@ -44,7 +44,7 @@ decision_giga_origin_birch_restore = {
 
 		hidden_effect = {
 			# set flag for speical effects like minimum insulae
-			set_carrier_flag = giga_origin_birch
+			set_planet_flag = giga_origin_birch
 
 			############################################################################
 			# gather information for district replacement
@@ -756,7 +756,7 @@ decision_giga_origin_birch_restore = {
 
 			############################################################################
 			# notification
-			carrier_event = {
+			planet_event = {
 				id = giga_birch.10001
 			}
 			add_modifier = {

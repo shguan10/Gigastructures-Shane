@@ -396,7 +396,7 @@ create_birch_aeternum = {
 		country_event = { id = giga_birch.004 }
 	}
 
-	carrier_event = {
+	planet_event = {
 		id = giga_mega.405 days = 2
 	}
 }

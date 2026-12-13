@@ -27,7 +27,7 @@ country_event = {
                     is_ship_class = shipclass_mining_station
                 }
             }
-            every_system_planet_colony = {
+            every_system_colony = {
                 limit = {
                     exists = owner
                     owner = {
@@ -53,7 +53,7 @@ fleet_event = {
     hide_window = yes
 
     trigger = {
-        owner? = {
+        owner = {
             has_tradition = tr_macroengineering_space_rails
             is_nomadic = yes
         }
@@ -62,7 +62,7 @@ fleet_event = {
 
     immediate = {
         every_owned_ship = {
-            colony? = {
+            planet = {
                 if = {
                     limit = {
                         check_variable_arithmetic = {

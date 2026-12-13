@@ -289,7 +289,7 @@ country_event = {
 }
 
 # colonised planet
-carrier_event = {
+planet_event = {
 	id = giga_elysium_origin.002
 	hide_window = yes
 	is_triggered_only = yes
@@ -304,14 +304,14 @@ carrier_event = {
 		}
 		planet_has_no_megastructure = yes
 		nor = {
-			has_carrier_flag = has_orbital_elysium
+			has_planet_flag = has_orbital_elysium
 			giga_is_habitat = yes
 			is_non_giga_habitat = yes
 		}
 	}
 
 	immediate = {
-		set_carrier_flag = has_orbital_elysium
+		set_planet_flag = has_orbital_elysium
 		giga_set_has_mega_flag = yes
 		solar_system = {
 			# create origin platform
@@ -422,7 +422,7 @@ planet_event = {
 			AND = {
 				FROM = { has_origin = origin_elysium }
 				nor = {
-					has_carrier_flag = megastructure
+					has_planet_flag = megastructure
 					giga_is_habitat = yes
 					is_non_giga_habitat = yes
 					any_moon = {

@@ -201,7 +201,7 @@ ai_design = {
 			base = $ENERGY_HUB_WEIGHT$
 			modifier = {
 				add = 2
-				colony? = {
+				planet = {
 					has_generator_designation = yes
 				}
 			}
@@ -210,7 +210,7 @@ ai_design = {
 			base = $FOOD_HUB_WEIGHT$
 			modifier = {
 				add = 2
-				colony? = {
+				planet = {
 					has_farming_designation = yes
 				}
 			}
@@ -219,7 +219,7 @@ ai_design = {
 			base = $HYDROPONICS_BAY_WEIGHT$
 			modifier = {
 				add = 2
-				colony? = {
+				planet = {
 					has_farming_designation = yes
 				}
 			}
@@ -231,7 +231,7 @@ ai_design = {
 			base = $TRADE_HUB_WEIGHT$
 			modifier = {
 				add = 2
-				colony? = {
+				planet = {
 					has_trade_designation = yes
 				}
 			}
@@ -240,7 +240,7 @@ ai_design = {
 			base = $BUREAUCRACY_HUB_WEIGHT$
 			modifier = {
 				add = 2
-				colony? = {
+				planet = {
 					has_unity_designation = yes
 				}
 			}
@@ -249,7 +249,7 @@ ai_design = {
 			base = $SYNAPSE_HUB_WEIGHT$
 			modifier = {
 				add = 2
-				colony? = {
+				planet = {
 					has_unity_designation = yes
 				}
 			}
@@ -258,7 +258,7 @@ ai_design = {
 			base = $MAINTENANCE_HUB_WEIGHT$
 			modifier = {
 				add = 2
-				colony? = {
+				planet = {
 					has_unity_designation = yes
 				}
 			}
@@ -267,7 +267,7 @@ ai_design = {
 			base = $CONSUMER_GOODS_HUB_WEIGHT$
 			modifier = {
 				add = 2
-				colony? = {
+				planet = {
 					OR = {
 						has_factory_designation = yes
 						has_industrial_designation = yes
@@ -279,7 +279,7 @@ ai_design = {
 			base = $ALLOYS_HUB_WEIGHT$
 			modifier = {
 				add = 2
-				colony? = {
+				planet = {
 					OR = {
 						has_foundry_designation = yes
 						has_industrial_designation = yes
@@ -315,7 +315,7 @@ ai_design = {
 			base = $FLEET_ACADEMY_WEIGHT$
 			modifier = {
 				add = 2
-				colony? = {
+				planet = {
 					has_fortress_designation = yes
 				}
 			}

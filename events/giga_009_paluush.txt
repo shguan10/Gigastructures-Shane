@@ -543,11 +543,11 @@ ship_event = {
 	title = "giga_katzenland.001.name"
 	desc = {
 		text = "giga_katzenland.001.desc"
-		trigger = { from = { NOT = { has_carrier_flag = site_katzenland_completed } } }
+		trigger = { from = { NOT = { has_planet_flag = site_katzenland_completed } } }
 	}
 	desc = { #someone has already completely finished the digsite
 		text = "giga_katzenland.001.digsite_completed.desc"
-		trigger = { from = { has_carrier_flag = site_katzenland_completed } }
+		trigger = { from = { has_planet_flag = site_katzenland_completed } }
 	}
 	picture = GFX_evt_relic_world_street
 	show_sound = event_ghost_town
@@ -562,7 +562,7 @@ ship_event = {
 
 	option = {
 		name = "giga_katzenland.001.a"
-		hidden_effect = { from = { if = { limit = { NOT = { has_carrier_flag = site_katzenland_completed } } create_archaeological_site = site_katzenland } } }
+		hidden_effect = { from = { if = { limit = { NOT = { has_planet_flag = site_katzenland_completed } } create_archaeological_site = site_katzenland } } }
 	}
 
 	option = {
@@ -572,7 +572,7 @@ ship_event = {
 			}
 		}
 		name = "giga_katzenland.001.scavengers"
-		hidden_effect = { from = { if = { limit = { NOT = { has_carrier_flag = site_katzenland_completed } } create_archaeological_site = site_katzenland } } }
+		hidden_effect = { from = { if = { limit = { NOT = { has_planet_flag = site_katzenland_completed } } create_archaeological_site = site_katzenland } } }
 	}
 
 	option = {
@@ -582,7 +582,7 @@ ship_event = {
 			}
 		}
 		name = "giga_katzenland.001.curators"
-		hidden_effect = { from = { if = { limit = { NOT = { has_carrier_flag = site_katzenland_completed } } create_archaeological_site = site_katzenland } } }
+		hidden_effect = { from = { if = { limit = { NOT = { has_planet_flag = site_katzenland_completed } } create_archaeological_site = site_katzenland } } }
 	}
 
 	option = {
@@ -592,7 +592,7 @@ ship_event = {
 			}
 		}
 		name = "giga_katzenland.001.prospectors"
-		hidden_effect = { from = { if = { limit = { NOT = { has_carrier_flag = site_katzenland_completed } } create_archaeological_site = site_katzenland } } }
+		hidden_effect = { from = { if = { limit = { NOT = { has_planet_flag = site_katzenland_completed } } create_archaeological_site = site_katzenland } } }
 	}
 }
 
@@ -898,7 +898,7 @@ fleet_event = {
 	immediate = {
 		fromfrom = { set_site_progress_locked = yes }
 		from = {
-			set_carrier_flag = site_katzenland_completed
+			set_planet_flag = site_katzenland_completed
 		}
 	}
 	after = {		fromfrom = { set_site_progress_locked = no } }
@@ -1236,7 +1236,7 @@ ship_event = {
 	trigger = {
 		from = {
 			AND = {
-				has_carrier_flag = gigaflusion
+				has_planet_flag = gigaflusion
 				NOR = {
 					is_planet_class = pc_nuked # Not a nuclear war
 					is_planet_class = pc_katzenland # Didn't get invaded & nuked
@@ -1548,7 +1548,7 @@ event = {
 		exists = event_target:gigaflusion
 		event_target:gigaflusion = {
 			AND = {
-				has_carrier_flag = gigaflusion
+				has_planet_flag = gigaflusion
 				exists = owner
 				owner = {
 					NOT = {
@@ -1583,7 +1583,7 @@ event = {
 				if = {
 					limit = { #Flusion got nuked
 						event_target:gigaflusion = {
-							has_carrier_flag = gigaflusion
+							has_planet_flag = gigaflusion
 							is_planet_class = pc_nuked
 						}
 					}
@@ -1597,7 +1597,7 @@ event = {
 				else_if = { #Flusion got invaded and Katzens nuked it
 					limit = {
 						event_target:gigaflusion = {
-							has_carrier_flag = gigaflusion
+							has_planet_flag = gigaflusion
 							is_planet_class = pc_katzenland
 						}
 					}
@@ -1641,7 +1641,7 @@ event = {
 }
 
 #Apply Katzen Engineering to a planet
-carrier_event = {
+planet_event = {
 	id = giga_flusion.200
 	hide_window = yes
 	is_triggered_only = yes
@@ -1853,7 +1853,7 @@ planet_event = { #trigger the Mondkanone immediately if guaranteed
 		NOT = { has_global_flag = flusion_muno_event_happened }
 		event_target:gigamuno = {
 			NOR = {
-				has_carrier_flag = has_megastructure
+				has_planet_flag = has_megastructure
 				is_colony = yes
 			}
 		}
@@ -1919,9 +1919,9 @@ planet_event = {
 			has_planet_flag = muno_project_event
 		}
 		solar_system = {
-			owner? = { ehof_default_country = yes }
+			owner = { ehof_default_country = yes }
 		}
-		owner? = {
+		owner = {
 			is_country_type = primitive
 			has_country_flag = fusion_age
 		}
@@ -1930,7 +1930,7 @@ planet_event = {
 			AND = {
 				exists = THIS
 				NOR = {
-					has_carrier_flag = has_megastructure
+					has_planet_flag = has_megastructure
 					is_colony = yes
 				}
 			}

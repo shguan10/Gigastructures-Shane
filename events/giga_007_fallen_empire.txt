@@ -264,7 +264,7 @@ country_event = {
 				NOT = { is_same_empire = event_target:giga_meopa_fe }
 			}
 			capital_scope = {
-				set_carrier_flag = cant_target_this_planet # NDB immunity
+				set_planet_flag = cant_target_this_planet # NDB immunity
 				create_ambient_object = { # funny shield system effect
 					type = "giga_fe_shield"
 					location = star
@@ -729,8 +729,8 @@ country_event = {
 			every_system_planet = {
 				limit = {
 					NOR = {
-						has_carrier_flag = megastructure
-						has_carrier_flag = has_megastructure
+						has_planet_flag = megastructure
+						has_planet_flag = has_megastructure
 						has_planet_flag = has_fe_asteroid_artillery
 					}
 					OR = {
@@ -838,7 +838,7 @@ country_event = {
 	
 	immediate = {
 		random_owned_planet = { #Matrioshka Simulator
-			limit = { has_carrier_flag = fe_the_preserve }
+			limit = { has_planet_flag = fe_the_preserve }
 			solar_system = {
 				set_star_flag = ring_world_built_three
 				set_asteroid_belt = {
@@ -937,8 +937,8 @@ country_event = {
 									size = 200
 								}
 							}
-							set_carrier_flag = fe_the_preserve
-							set_carrier_flag = fallen_empire_world
+							set_planet_flag = fe_the_preserve
+							set_planet_flag = fallen_empire_world
 							set_owner = ROOT
 						}
 					}
@@ -1493,7 +1493,7 @@ country_event = {
 			}
 			change_pc = pc_barren
 			add_modifier = { modifier = terraforming_candidate days = -1 }
-			remove_carrier_flag = fallen_empire_world
+			remove_planet_flag = fallen_empire_world
 		}	
 
 		every_planet_within_border = {
@@ -1508,7 +1508,7 @@ country_event = {
 			}
 		}
 		every_owned_planet = {
-			set_carrier_flag = fallen_empire_world
+			set_planet_flag = fallen_empire_world
 			set_planet_flag = gamer_world
 		}
 
@@ -2393,14 +2393,14 @@ country_event = {
 		}
 		random_owned_planet = { #Preserve Cleanup, Kills specifically the preserve
 			limit = {
-				has_carrier_flag = fe_the_preserve
+				has_planet_flag = fe_the_preserve
 				NOT = { solar_system = { has_star_flag = giga_system_gatzo } }
 			}
 			remove_all_districts = yes
 			remove_all_buildings = yes
 			destroy_colony = yes
-			remove_carrier_flag = fallen_empire_world
-			remove_carrier_flag = fe_the_preserve
+			remove_planet_flag = fallen_empire_world
+			remove_planet_flag = fe_the_preserve
 			change_pc = pc_shattered #Preserve go boom
 			reset_planet = yes
 			if = {
@@ -2418,7 +2418,7 @@ country_event = {
 			clear_blockers = yes
 			remove_modifier = katzenland_planet
 			change_pc = pc_gaia
-			set_carrier_flag = fallen_empire_world
+			set_planet_flag = fallen_empire_world
 			prevent_anomaly = yes
 			set_owner = event_target:giga_meopa_fe
 			set_controller = event_target:giga_meopa_fe
@@ -2486,7 +2486,7 @@ country_event = {
 		event_target:nienet = {
 			change_pc = pc_gaia
 			clear_blockers = yes
-			set_carrier_flag = fallen_empire_world
+			set_planet_flag = fallen_empire_world
 			prevent_anomaly = yes
 			set_owner = event_target:giga_meopa_fe
 			set_controller = event_target:giga_meopa_fe
@@ -2561,13 +2561,13 @@ country_event = {
 			add_building = building_dimensional_fabricator
 			add_building = building_dimensional_fabricator
 			if = {
-				limit = { any_galaxy_planet = { has_carrier_flag = fe_the_preserve } }
+				limit = { any_galaxy_planet = { has_planet_flag = fe_the_preserve } }
 				every_galaxy_planet = {
-					limit = { has_carrier_flag = fe_the_preserve }
-					remove_carrier_flag = fe_the_preserve
+					limit = { has_planet_flag = fe_the_preserve }
+					remove_planet_flag = fe_the_preserve
 				}
 			}
-			set_carrier_flag = fe_the_preserve
+			set_planet_flag = fe_the_preserve
 			while = {
 				count = 5
 				create_army = {
@@ -2581,7 +2581,7 @@ country_event = {
 		event_target:forcinia = {
 			change_pc = pc_gaia
 			clear_blockers = yes
-			set_carrier_flag = fallen_empire_world
+			set_planet_flag = fallen_empire_world
 			prevent_anomaly = yes
 			set_owner = event_target:giga_meopa_fe
 			set_controller = event_target:giga_meopa_fe
@@ -2619,7 +2619,7 @@ country_event = {
 		event_target:vicke = {
 			change_pc = pc_gaia
 			clear_blockers = yes
-			set_carrier_flag = fallen_empire_world
+			set_planet_flag = fallen_empire_world
 			prevent_anomaly = yes
 			set_owner = event_target:giga_meopa_fe
 			set_controller = event_target:giga_meopa_fe
@@ -2663,7 +2663,7 @@ country_event = {
 				remove_all_districts = yes
 				remove_all_buildings = yes
 				destroy_colony = yes
-				remove_carrier_flag = fallen_empire_world
+				remove_planet_flag = fallen_empire_world
 				change_pc = pc_barren
 				reset_planet = yes
 				if = {
@@ -3003,7 +3003,7 @@ country_event = {
 			clear_deposits = yes
 			clear_planet_modifiers = yes
 			change_pc = pc_city
-			set_carrier_flag = fallen_empire_world
+			set_planet_flag = fallen_empire_world
 			prevent_anomaly = yes
 			set_owner = event_target:giga_meopa_fe
 			set_controller = event_target:giga_meopa_fe
@@ -3101,7 +3101,7 @@ country_event = {
 			set_name = "Forcinien"
 			change_pc = pc_gaia
 			clear_blockers = yes
-			set_carrier_flag = fallen_empire_world
+			set_planet_flag = fallen_empire_world
 			prevent_anomaly = yes
 			set_owner = event_target:giga_meopa_fe
 			set_controller = event_target:giga_meopa_fe
@@ -3140,7 +3140,7 @@ country_event = {
 			set_name = "Vickien"
 			change_pc = pc_tropical
 			clear_blockers = yes
-			set_carrier_flag = fallen_empire_world
+			set_planet_flag = fallen_empire_world
 			prevent_anomaly = yes
 			set_owner = event_target:giga_meopa_fe
 			set_controller = event_target:giga_meopa_fe
@@ -3179,7 +3179,7 @@ country_event = {
 			limit = {
 				NOT = { solar_system = { has_star_flag = giga_system_gatzo } }
 			}
-			remove_carrier_flag = fallen_empire_world
+			remove_planet_flag = fallen_empire_world
 			change_pc = pc_katzenland #Meopa engages in a minor amount of trolling
 			remove_all_districts = yes
 			remove_all_buildings = yes
@@ -3318,7 +3318,7 @@ planet_event = {
 		NOT = { has_global_flag = kaiser_spotted_on_flusion }
 		has_observation_outpost = yes
 		has_global_flag = flusion_no_katzens
-		has_carrier_flag = gigaflusion
+		has_planet_flag = gigaflusion
 		is_colony = yes
 		owner = { is_country_type = primitive }
 	}
@@ -3420,9 +3420,9 @@ country_event = {
 		#
 		# }
 		# if = { #Remove Tyaur #Pouchkinn didn't build it, so he's just not there instead of it being gone
-		# 	limit = { any_galaxy_planet = { has_carrier_flag = cat_orbital_elysium } }
+		# 	limit = { any_galaxy_planet = { has_planet_flag = cat_orbital_elysium } }
 		# 	random_galaxy_planet = {
-		# 		limit = { has_carrier_flag = cat_orbital_elysium }
+		# 		limit = { has_planet_flag = cat_orbital_elysium }
 		# 		solar_system = { every_fleet_in_system = { destroy_fleet = THIS } }
 		# 		giga_remove_planet = yes
 		# 	}
@@ -3610,7 +3610,7 @@ country_event = {
 			clear_blockers = yes
 			remove_modifier = katzenland_planet
 			change_pc = pc_gaia
-			set_carrier_flag = fallen_empire_world
+			set_planet_flag = fallen_empire_world
 			prevent_anomaly = yes
 			set_owner = event_target:giga_meopa_fe
 			set_controller = event_target:giga_meopa_fe
@@ -3671,7 +3671,7 @@ country_event = {
 				create_fe_home_citadel = yes
 				random_system_planet = {
 					limit = { is_planet_class = pc_asteroid }
-					set_carrier_flag = megastructure
+					set_planet_flag = megastructure
 					giga_set_has_mega_flag = yes
 					set_planet_flag = has_fe_asteroid_artillery
 					solar_system = {
@@ -3687,7 +3687,7 @@ country_event = {
 		event_target:nienet = {
 			set_name = "Nienet Archives"
 			giga_planetary_computer = yes
-			set_carrier_flag = fallen_empire_world
+			set_planet_flag = fallen_empire_world
 			prevent_anomaly = yes
 			set_owner = event_target:giga_meopa_fe
 			set_controller = event_target:giga_meopa_fe
@@ -3740,7 +3740,7 @@ country_event = {
 			set_name = "Potradus Archives"
 			remove_modifier = megastructure_terraforming_candidate
 			giga_planetary_computer = yes
-			set_carrier_flag = fallen_empire_world
+			set_planet_flag = fallen_empire_world
 			prevent_anomaly = yes
 			set_owner = event_target:giga_meopa_fe
 			set_controller = event_target:giga_meopa_fe
@@ -3792,7 +3792,7 @@ country_event = {
 		event_target:forcinia = {
 			set_name = "Forcinia Archives"
 			giga_planetary_computer = yes
-			set_carrier_flag = fallen_empire_world
+			set_planet_flag = fallen_empire_world
 			prevent_anomaly = yes
 			set_owner = event_target:giga_meopa_fe
 			set_controller = event_target:giga_meopa_fe
@@ -3853,7 +3853,7 @@ country_event = {
 			set_name = "Vicke Foundry"
 			change_pc = pc_city
 			clear_blockers = yes
-			set_carrier_flag = fallen_empire_world
+			set_planet_flag = fallen_empire_world
 			prevent_anomaly = yes
 			set_owner = event_target:giga_meopa_fe
 			set_controller = event_target:giga_meopa_fe
@@ -3924,7 +3924,7 @@ country_event = {
 			remove_all_districts = yes
 			remove_all_buildings = yes
 			destroy_colony = yes
-			remove_carrier_flag = fallen_empire_world
+			remove_planet_flag = fallen_empire_world
 			change_pc = pc_barren
 			reset_planet = yes
 			if = {
@@ -4234,7 +4234,7 @@ country_event = {
 				is_arkship_fleet = yes
 			}
 			every_owned_ship = {
-				colony? = {
+				planet = {
 					add_modifier = {
 						modifier = pouchkinn_arkship_damage
 						years = 10

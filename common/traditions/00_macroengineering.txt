@@ -97,7 +97,7 @@ tr_macroengineering_space_rails = {
 		# 			is_arkship_fleet = yes
 		# 		}
 		# 		every_owned_ship = {
-		# 			colony? = {
+		# 			planet = {
 		# 				# if = {
 		# 					# limit = { #can't get this to work in this spot so nomads may get effectless modifiers till they move system
 		# 					# 	check_variable_arithmetic = {

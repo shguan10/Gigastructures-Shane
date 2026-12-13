@@ -254,7 +254,7 @@ penrose_sphere_3 = {
 	ai_weight = { factor = value:giga_ai_base_continue } # If we can build it, we will build it
 	on_build_complete = {
 		save_event_target_as = giga_system
-		if = { limit = { exists = fromfrom.planet } fromfrom.planet = { save_event_target_as = giga_planet set_carrier_flag = has_stabilised_penrose_sphere } }
+		if = { limit = { exists = fromfrom.planet } fromfrom.planet = { save_event_target_as = giga_planet set_planet_flag = has_stabilised_penrose_sphere } }
 		from = { country_event = { id = giga_dialog.1204 } }	# Notification
 	}
 }

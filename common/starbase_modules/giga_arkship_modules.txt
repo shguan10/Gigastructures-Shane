@@ -6,7 +6,7 @@ giga_arkship_ehof = {
     category = sm_spinal_cat
 
     potential = {
-        owner? = {
+        owner = {
             has_technology = tech_ehof_spinal
         }
         is_arkship_starbase = yes
@@ -84,7 +84,7 @@ giga_arkship_neutronium_harvester = {
     starbase_type = arkship
     category = sm_spinal_cat
     potential = {
-        owner? = {
+        owner = {
             has_technology = giga_tech_arkship_neutronium_harvester
         }
         is_arkship_starbase = yes
@@ -130,7 +130,7 @@ giga_arkship_matrioshka_brain = {
     starbase_type = arkship
     category = sm_spinal_cat
     potential = {
-        owner? = {
+        owner = {
             has_technology = giga_tech_nomad_matrioshka_brain
         }
         is_arkship_starbase = yes
@@ -177,7 +177,7 @@ giga_arkship_psionic_beacon = {
     starbase_type = arkship
     category = sm_spinal_cat
     potential = {
-        owner? = {
+        owner = {
             has_technology = giga_tech_psychic_beacon
         }
         is_arkship_starbase = yes
@@ -222,7 +222,7 @@ giga_arkship_psionic_beacon = {
 
 	triggered_planet_modifier = {
         potential = {
-            colony? = {
+            planet = {
                 owner = { is_gestalt = no }
             }
         }
@@ -230,7 +230,7 @@ giga_arkship_psionic_beacon = {
     }
     triggered_planet_modifier = {
         potential = {
-            colony? = {
+            planet = {
                 owner = { is_gestalt = yes } # hives and machines, vanilla telepath_drone is the gestalt job
             }
         }

@@ -96,7 +96,7 @@ kaiser_opinion_range_enraged = {
 }
 
 katzen_vassal = {
-	overlord? = {
+	overlord = {
 		katzen_country_type = yes
 	}
 }
@@ -136,10 +136,10 @@ is_katzen_colony = {
 }
 
 katzen_jump_blocked_system = {
-	owner? = { katzen_country_type = yes }
+	owner = { katzen_country_type = yes }
 	any_system_planet = { #Must have a colony
 		is_katzen_colony = yes
-		has_carrier_flag = gigaflusion
+		has_planet_flag = gigaflusion
 		event_target:flusion_primitives_country = {
 			check_variable = {
 				which = zousa_res
@@ -223,7 +223,7 @@ is_allowed_for_kaiser_spawn = {
 	NOR = {
 		has_star_flag = empire_home_system
 		has_star_flag = empire_cluster
-		space_owner? = { is_fallen_empire = yes } # is_fe_cluster = yes
+		space_owner = { is_fallen_empire = yes } # is_fe_cluster = yes
 		has_star_flag = marauder_system #Kaiser doesn't aggro them so he can get stuck if surrounded
 
 		#MEM
@@ -241,7 +241,7 @@ is_allowed_for_kaiser_spawn = {
 			OR = {
 				has_star_flag = empire_home_system
 				has_star_flag = empire_cluster
-				space_owner? = { is_fallen_empire = yes } # is_fe_cluster = yes
+				space_owner = { is_fallen_empire = yes } # is_fe_cluster = yes
 				has_star_flag = marauder_system
 			}
 		}
@@ -300,7 +300,7 @@ is_forbidden_for_kaiser_starbase = {
 
 		# Kaiser shouldn't anger FEs unless he's already at war with them or overwhelmingly stronger
 		any_neighbor_system = {
-			owner? = {
+			owner = {
 				is_fallen_empire = yes
 				has_ai_personality = fallen_empire_xenophobe
 				not = { is_at_war_with = root }
@@ -346,7 +346,7 @@ kaiser_can_wardec = { #should be run in target country scope
 		has_country_flag = katzenartig_war_declaration_forbidden #for ACE
 		has_country_flag = allied_to_kaiser
 		is_at_war_with = event_target:flusion_primitives_country #is already at war
-		federation? = { any_member = { is_ai = no } } #not in fed with player
+		federation = { any_member = { is_ai = no } } #not in fed with player
 		any_subject = { #not overlord of player that would be obligated to join war
 			is_ai = no
 			OR = {
@@ -367,7 +367,7 @@ kaiser_can_wardec = { #should be run in target country scope
 		}
 		AND = { #not subject of player that would be obligated to join war
 			is_subject = yes
-			overlord? = { is_ai = no }
+			overlord = { is_ai = no }
 			OR = {
 				any_agreement = {
 					OR = {
@@ -381,7 +381,7 @@ kaiser_can_wardec = { #should be run in target country scope
 						}
 					}
 				}
-				overlord? = {
+				overlord = {
 					has_country_flag = allied_to_kaiser #don't drag players into war against their own vassal/overlord
 				}
 			}

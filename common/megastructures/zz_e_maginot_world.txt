@@ -179,7 +179,7 @@ maginot_world_0 = {
 				fail_text = "requires_not_maginot_world"					
 				NOR = {
 					is_giga_maginot_world = yes
-					has_carrier_flag = giga_maginot_world
+					has_planet_flag = giga_maginot_world
 				}
 			}
 			# not already a platform in orbit, or certain other stuff in progress/done (PCC)
@@ -504,7 +504,7 @@ maginot_world_2 = {
 		fromfrom.planet = {
 			# change the planet class depending on what is being converted
 			set_giga_maginot_planet_class = yes
-			set_carrier_flag = megastructure
+			set_planet_flag = megastructure
 			set_planet_flag = giga_planet_mega
 
 			init_giga_maginot = yes

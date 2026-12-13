@@ -305,7 +305,7 @@ planetary_computer_2 = {
 		}
 		fromfrom.planet = {
 			giga_clear_has_mega_flag = yes
-			set_carrier_flag = megastructure
+			set_planet_flag = megastructure
 			set_planet_flag = giga_planet_mega
 			giga_planetary_computer = yes
 		}

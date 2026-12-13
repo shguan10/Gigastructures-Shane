@@ -1,7 +1,7 @@
 namespace = ehof_red_toxin
 
 # Red toxin bombardment planet effects
-carrier_event = {
+planet_event = {
 	id = ehof_red_toxin.1
 	hide_window = yes
 	is_triggered_only = yes

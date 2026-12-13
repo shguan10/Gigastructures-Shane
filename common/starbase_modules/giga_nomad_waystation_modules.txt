@@ -78,7 +78,7 @@ giga_kugelblitz_waystation_module = {
 
     potential = {
         NOT = { has_global_flag = kugel_disabled }
-        owner? = {
+        owner = {
             has_technology = giga_tech_kugelblitz_nomad
         }
         is_waystation_starbase = yes
@@ -103,7 +103,7 @@ giga_kugelblitz_waystation_module = {
 
     triggered_station_modifier = {
         potential = {
-            owner? = {
+            owner = {
                 NOT = {
                     has_technology = tech_mega_engineering
                 }
@@ -113,7 +113,7 @@ giga_kugelblitz_waystation_module = {
     }
     triggered_country_modifier = {
         potential = {
-            owner? = {
+            owner = {
                 NOT = {
                     has_technology = tech_mega_engineering
                 }
@@ -124,7 +124,7 @@ giga_kugelblitz_waystation_module = {
     }
     triggered_station_modifier = {
         potential = {
-            owner? = {
+            owner = {
                 NOT = {
                     has_technology = tech_mega_engineering
                 }
@@ -136,7 +136,7 @@ giga_kugelblitz_waystation_module = {
 
     triggered_station_modifier = {
         potential = {
-            owner? = {
+            owner = {
                 has_technology = tech_mega_engineering
             }
         }
@@ -144,7 +144,7 @@ giga_kugelblitz_waystation_module = {
     }
     triggered_country_modifier = {
         potential = {
-            owner? = {
+            owner = {
                 has_technology = tech_mega_engineering
             }
         }
@@ -153,7 +153,7 @@ giga_kugelblitz_waystation_module = {
     }
 
     on_finished = {
-        owner? = {
+        owner = {
             set_country_flag = has_recently_built_kugelblitz
         }
     }
@@ -176,7 +176,7 @@ giga_ehof_resource_module = {
 
     potential = {
         is_waystation_starbase = yes
-        owner? = {
+        owner = {
             OR = {
                 has_technology = tech_negative_e_s
                 has_technology = tech_ehof_sentient_tier_1
@@ -195,7 +195,7 @@ giga_ehof_resource_module = {
         #sentient metal not yet discovered -> failtext only shows negative mass
         if = {
             limit = {
-                owner? = {
+                owner = {
                     has_technology = tech_negative_e_s
                     NOT = { has_technology = tech_ehof_sentient_tier_1 }
                 }
@@ -203,7 +203,7 @@ giga_ehof_resource_module = {
             custom_tooltip =  {
                 fail_text = requires_negative_mass_deposit
                 AND = {
-                    owner? = {
+                    owner = {
                         AND = {
                             has_technology = tech_negative_e_s
                             NOT = { has_technology = tech_ehof_sentient_tier_1 }
@@ -217,7 +217,7 @@ giga_ehof_resource_module = {
         }
         else_if = {
             limit = {
-                owner? = {
+                owner = {
                     has_technology = tech_ehof_sentient_tier_1
                     NOT = { has_technology = tech_negative_e_s }
                 }
@@ -225,7 +225,7 @@ giga_ehof_resource_module = {
             custom_tooltip =  {
                 fail_text = requires_sentient_metal_deposit
                 AND = {
-                    owner? = {
+                    owner = {
                         AND = {
                             has_technology = tech_ehof_sentient_tier_1
                             NOT = { has_technology = tech_negative_e_s }
@@ -242,7 +242,7 @@ giga_ehof_resource_module = {
             custom_tooltip = {
                 fail_text = requires_negative_mass_or_sentient_metal_deposit
                 AND = {
-                    owner? = {
+                    owner = {
                         AND = {
                             has_technology = tech_ehof_sentient_tier_1
                             has_technology = tech_negative_e_s
@@ -275,12 +275,12 @@ giga_ehof_resource_module = {
 
     collected_system_resources = {
         giga_sr_negative_mass = {
-            owner? = {
+            owner = {
                 has_technology = tech_negative_e_s
             }
         }
         giga_sr_sentient_metal = {
-            owner? = {
+            owner = {
                 has_technology = tech_ehof_sentient_tier_1
             }
         }
@@ -289,7 +289,7 @@ giga_ehof_resource_module = {
     #Custom Tooltips
     triggered_station_modifier = {
         potential = {
-            owner? = {
+            owner = {
                 AND = {
                     has_technology = tech_negative_e_s
                     NOT = { has_technology = tech_ehof_sentient_tier_1 }
@@ -301,7 +301,7 @@ giga_ehof_resource_module = {
     }
     triggered_station_modifier = {
         potential = {
-            owner? = {
+            owner = {
                 AND = {
                     has_technology = tech_ehof_sentient_tier_1
                     NOT = { has_technology = tech_negative_e_s }
@@ -313,7 +313,7 @@ giga_ehof_resource_module = {
     }
     triggered_station_modifier = {
         potential = {
-            owner? = {
+            owner = {
                 AND = {
                     has_technology = tech_negative_e_s
                     has_technology = tech_ehof_sentient_tier_1
@@ -327,7 +327,7 @@ giga_ehof_resource_module = {
     #Stockpile modifiers
     triggered_station_modifier = {
         potential = {
-            owner? = {
+            owner = {
                 has_technology = tech_negative_e_s
             }
             system_has_station_resource = {
@@ -338,7 +338,7 @@ giga_ehof_resource_module = {
     }
     triggered_station_modifier = {
         potential = {
-            owner? = {
+            owner = {
                 has_technology = tech_ehof_sentient_tier_1
             }
             system_has_station_resource = {
@@ -352,13 +352,13 @@ giga_ehof_resource_module = {
     triggered_system_modifier = {
         potential = {
             exists = owner
-            owner? = {
+            owner = {
                 has_technology = tech_negative_e_s
                 NOT = {
                     has_technology = tech_ehof_sentient_tier_1
                 }
             }
-            space_owner? = {
+            space_owner = {
                 NOT = {
                     benefits_from_waystation_network = {
                         NOMAD = root.owner
@@ -376,13 +376,13 @@ giga_ehof_resource_module = {
     triggered_system_modifier = {
         potential = {
             exists = owner
-            owner? = {
+            owner = {
                 has_technology = tech_ehof_sentient_tier_1
                 NOT = {
                     has_technology = tech_negative_e_s
                 }
             }
-            space_owner? = {
+            space_owner = {
                 NOT = {
                     benefits_from_waystation_network = {
                         NOMAD = root.owner
@@ -400,11 +400,11 @@ giga_ehof_resource_module = {
     triggered_system_modifier = {
         potential = {
             exists = owner
-            owner? = {
+            owner = {
                 has_technology = tech_negative_e_s
                 has_technology = tech_ehof_sentient_tier_1
             }
-            space_owner? = {
+            space_owner = {
                 NOT = {
                     benefits_from_waystation_network = {
                         NOMAD = root.owner
@@ -423,7 +423,7 @@ giga_ehof_resource_module = {
     #Sacred Path
     triggered_station_modifier = {
         potential = {
-            owner? = {
+            owner = {
                 has_country_flag = sacred_path_joyous_enlightenment
             }
             has_neighboring_waystation = yes
@@ -437,7 +437,7 @@ giga_ehof_resource_module = {
     }
     triggered_station_modifier = {
         potential = {
-            owner? = {
+            owner = {
                 has_country_flag = sacred_path_joyous_enlightenment
                 has_technology = tech_ehof_sentient_tier_1
             }
@@ -452,7 +452,7 @@ giga_ehof_resource_module = {
     }
     triggered_station_modifier = {
         potential = {
-            owner? = {
+            owner = {
                 has_country_flag = sacred_path_middle_path
             }
             is_sacred_site_waystation = no
@@ -466,7 +466,7 @@ giga_ehof_resource_module = {
     }
     triggered_station_modifier = {
         potential = {
-            owner? = {
+            owner = {
                 has_country_flag = sacred_path_middle_path
                 has_technology = tech_ehof_sentient_tier_1
             }
@@ -481,7 +481,7 @@ giga_ehof_resource_module = {
     }
     triggered_station_modifier = {
         potential = {
-            owner? = {
+            owner = {
                 has_country_flag = sacred_path_middle_path
             }
             is_sacred_site_waystation = yes
@@ -495,7 +495,7 @@ giga_ehof_resource_module = {
     }
     triggered_station_modifier = {
         potential = {
-            owner? = {
+            owner = {
                 has_country_flag = sacred_path_middle_path
                 has_technology = tech_ehof_sentient_tier_1
             }
@@ -527,7 +527,7 @@ giga_iodizium_resource_module = {
 
     potential = {
         is_waystation_starbase = yes
-        owner? = {
+        owner = {
             has_technology = giga_tech_fusion_suppressor
         }
     }
@@ -562,7 +562,7 @@ giga_iodizium_resource_module = {
 
     collected_system_resources = {
         giga_sr_iodizium = {
-            owner? = {
+            owner = {
                 has_technology = giga_tech_fusion_suppressor
             }
         }
@@ -577,7 +577,7 @@ giga_iodizium_resource_module = {
     #Stockpile modifiers
     triggered_station_modifier = {
         potential = {
-            owner? = {
+            owner = {
                 has_technology = giga_tech_fusion_suppressor
             }
             system_has_station_resource = {
@@ -591,13 +591,13 @@ giga_iodizium_resource_module = {
     triggered_system_modifier = {
         potential = {
             exists = owner
-            owner? = {
+            owner = {
                 has_technology = giga_tech_fusion_suppressor
             }
             system_has_station_resource = {
                 RESOURCE = giga_sr_iodizium
             }
-            space_owner? = {
+            space_owner = {
                 NOT = {
                     benefits_from_waystation_network = {
                         NOMAD = root.owner
@@ -614,7 +614,7 @@ giga_iodizium_resource_module = {
     #Sacred Path
     triggered_station_modifier = {
         potential = {
-            owner? = {
+            owner = {
                 has_country_flag = sacred_path_joyous_enlightenment
             }
             has_neighboring_waystation = yes
@@ -628,7 +628,7 @@ giga_iodizium_resource_module = {
     }
     triggered_station_modifier = {
         potential = {
-            owner? = {
+            owner = {
                 has_country_flag = sacred_path_middle_path
             }
             is_sacred_site_waystation = no
@@ -642,7 +642,7 @@ giga_iodizium_resource_module = {
     }
     triggered_station_modifier = {
         potential = {
-            owner? = {
+            owner = {
                 has_country_flag = sacred_path_middle_path
             }
             is_sacred_site_waystation = yes

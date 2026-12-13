@@ -39,8 +39,8 @@ giga_birch_start = {
 	init_effect = {
 		save_global_event_target_as = giga_core_system
 		every_system_planet = {
-			set_carrier_flag = cant_build_here
-			set_carrier_flag = cant_target_this_planet
+			set_planet_flag = cant_build_here
+			set_planet_flag = cant_target_this_planet
 		}
 		every_system = {
 			limit = {
@@ -52,8 +52,8 @@ giga_birch_start = {
 				}
 			}
 			every_system_planet = {
-				set_carrier_flag = cant_build_here
-				set_carrier_flag = cant_target_this_planet
+				set_planet_flag = cant_build_here
+				set_planet_flag = cant_target_this_planet
 			}
 		}
 	}

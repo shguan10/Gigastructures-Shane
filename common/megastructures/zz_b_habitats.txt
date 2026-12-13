@@ -73,8 +73,8 @@ habitat_central_complex = {
                 OR = {
                     any_system_planet = {
                         OR = {
-                            has_carrier_flag = habitat
-                            has_carrier_flag = hold_the_line_habitat
+                            has_planet_flag = habitat
+                            has_planet_flag = hold_the_line_habitat
                         }
                     }
                     has_megastructure = habitat_central_complex_ruined
@@ -85,7 +85,7 @@ habitat_central_complex = {
             fail_text = "requires_no_orbital_debris"
             NOT = {
                 any_system_planet = {
-                    has_carrier_flag = has_orbital_debris
+                    has_planet_flag = has_orbital_debris
                 }
             }
         }
@@ -125,8 +125,8 @@ habitat_central_complex = {
                 fail_text = "requires_no_existing_megastructure"
                 #can_build_megastructure_on_planet = yes
                 NOR = {
-                    has_carrier_flag = megastructure
-                    has_carrier_flag = has_megastructure
+                    has_planet_flag = megastructure
+                    has_planet_flag = has_megastructure
                     solar_system = {
                         OR = {
                             has_star_flag = ring_world_built
@@ -346,7 +346,7 @@ habitat_central_complex_restored = {
         solar_system = {
             random_system_planet = {
                 limit = {
-                    has_carrier_flag = habitat_build_site
+                    has_planet_flag = habitat_build_site
                 }
                 save_event_target_as = target_planet
             }
@@ -376,9 +376,9 @@ habitat_central_complex_restored = {
                 set_all_comms_surveyed = yes
                 clear_blockers = yes
 
-                set_carrier_flag = megastructure
-                set_carrier_flag = habitat
-                set_carrier_flag = habitat_level_1
+                set_planet_flag = megastructure
+                set_planet_flag = habitat
+                set_planet_flag = habitat_level_1
                 save_event_target_as = target_habitat
             }
         }

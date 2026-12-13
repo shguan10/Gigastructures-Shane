@@ -961,7 +961,7 @@ decision_take_solakia_back = {
 	icon = decision_take_solakia_back
 	ai_weight = { weight = 0 }
 	potential = {
-		has_carrier_flag = gigaflusion
+		has_planet_flag = gigaflusion
 		has_modifier = solakia_free_state
 		owner = { is_ai = no }
 	}
@@ -972,7 +972,7 @@ decision_take_solakia_back = {
 	}
 
 	allow = {
-		hidden_trigger = { has_carrier_flag = gigaflusion }
+		hidden_trigger = { has_planet_flag = gigaflusion }
 		has_modifier = solakia_free_state
 		has_ground_combat = no
 	}
@@ -981,7 +981,7 @@ decision_take_solakia_back = {
 		custom_tooltip = decision_take_solakia_back_effect
 		hidden_effect = {
 			root.owner = { defect_sonya = yes }
-			set_carrier_flag = seizing_solakia
+			set_planet_flag = seizing_solakia
 			if = {
 				limit = {
 					exists = event_target:solakia
@@ -1074,7 +1074,7 @@ decision_give_flusion_to_solakia = {
 	icon = decision_give_flusion_to_solakia
 	ai_weight = { weight = 0 }
 	potential = {
-		has_carrier_flag = gigaflusion
+		has_planet_flag = gigaflusion
 		has_modifier = solakia_free_state
 		owner = { is_ai = no }
 		NOT = {
@@ -1091,7 +1091,7 @@ decision_give_flusion_to_solakia = {
 	}
 
 	allow = {
-		hidden_trigger = { has_carrier_flag = gigaflusion }
+		hidden_trigger = { has_planet_flag = gigaflusion }
 		has_modifier = solakia_free_state
 		has_ground_combat = no
 	}
@@ -1211,7 +1211,7 @@ giga_dismantle_elysium = {
 
 		exists = orbit
 		orbit = {
-			has_carrier_flag = has_orbital_elysium
+			has_planet_flag = has_orbital_elysium
 		}
 	}
 
@@ -1231,7 +1231,7 @@ giga_dismantle_elysium = {
 			# clear planet modifiers
 			remove_modifier = giga_elysium_host_planet
 			hidden_effect = {
-				remove_carrier_flag = has_orbital_elysium
+				remove_planet_flag = has_orbital_elysium
 				clear_variable = giga_elysium_admin
 				clear_variable = giga_elysium_stability
 			}

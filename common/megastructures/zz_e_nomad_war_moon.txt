@@ -334,7 +334,7 @@ nomad_war_moon_restored = {
 
 	potential = { NOT = { has_global_flag = warmoon_disabled } }
 	possible = {
-		from? = {
+		from = {
 			has_technology = giga_tech_nomad_war_moon
 			if = {
 				limit = {

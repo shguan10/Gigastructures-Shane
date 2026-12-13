@@ -16,7 +16,7 @@ giga_arkship_sentient_metal_flak = {
     category = sm_pd_cat
 
     potential = {
-        owner? = {
+        owner = {
             has_technology = tech_sm_flak_batteries
         }
         is_arkship_starbase = yes
@@ -54,7 +54,7 @@ giga_arkship_sentient_metal_auto_cannon = {
     category = sm_projectile_cat
 
     potential = {
-        owner? = {
+        owner = {
             has_technology = tech_sm_autocannons
         }
         is_arkship_starbase = yes
@@ -102,7 +102,7 @@ giga_arkship_sentient_metal_mass_driver = {
     category = sm_projectile_cat
 
     potential = {
-        owner? = {
+        owner = {
             has_technology = tech_sm_mass_drivers
         }
         is_arkship_starbase = yes
@@ -150,7 +150,7 @@ giga_arkship_sentient_metal_artillery = {
     category = sm_projectile_cat
 
     potential = {
-        owner? = {
+        owner = {
             has_technology = tech_sm_kinetic_artillery
         }
         is_arkship_starbase = yes
@@ -198,7 +198,7 @@ giga_arkship_sentient_metal_mass_accelerator = {
     category = sm_projectile_cat
 
     potential = {
-        owner? = {
+        owner = {
             has_technology = tech_sm_mass_accelerator
         }
         is_arkship_starbase = yes
@@ -246,7 +246,7 @@ giga_arkship_sentient_metal_titan = {
     category = sm_spinal_cat
 
     potential = {
-        owner? = {
+        owner = {
             has_technology = tech_sm_titanic
         }
         is_arkship_starbase = yes
@@ -287,7 +287,7 @@ giga_arkship_negative_mass_point_defence = {
     category = sm_pd_cat
 
     potential = {
-        owner? = {
+        owner = {
             has_technology = tech_qnm_pd_tracking
         }
         is_arkship_starbase = yes
@@ -325,7 +325,7 @@ giga_arkship_negative_mass_lasers = {
     category = sm_energy_cat
 
     potential = {
-        owner? = {
+        owner = {
             has_technology = tech_qnm_lasers
         }
         is_arkship_starbase = yes
@@ -373,7 +373,7 @@ giga_arkship_negative_mass_plasma = {
     category = sm_energy_cat
 
     potential = {
-        owner? = {
+        owner = {
             has_technology = tech_qnm_plasma
         }
         is_arkship_starbase = yes
@@ -421,7 +421,7 @@ giga_arkship_negative_mass_disruptor = {
     category = sm_energy_cat
 
     potential = {
-        owner? = {
+        owner = {
             has_technology = tech_qnm_disruptors
         }
         is_arkship_starbase = yes
@@ -469,7 +469,7 @@ giga_arkship_negative_mass_energy_torpedo = {
     category = sm_energy_cat
 
     potential = {
-        owner? = {
+        owner = {
             has_technology = tech_qnm_energy_torpedoes
         }
         is_arkship_starbase = yes
@@ -517,7 +517,7 @@ giga_arkship_negative_mass_energy_lance = {
     category = sm_energy_cat
 
     potential = {
-        owner? = {
+        owner = {
             has_technology = tech_qnm_energy_lance
         }
         is_arkship_starbase = yes
@@ -565,7 +565,7 @@ giga_arkship_negative_mass_arc_emitter = {
     category = sm_energy_cat
 
     potential = {
-        owner? = {
+        owner = {
             has_technology = tech_qnm_arc_emitter
         }
         is_arkship_starbase = yes
@@ -613,7 +613,7 @@ giga_arkship_negative_mass_beam_titan = {
     category = sm_spinal_cat
 
     potential = {
-        owner? = {
+        owner = {
             has_technology = tech_qnm_titanic
         }
         is_arkship_starbase = yes

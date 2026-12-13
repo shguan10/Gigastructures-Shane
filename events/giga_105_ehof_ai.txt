@@ -315,7 +315,7 @@ country_event = {
 				any_fleet_in_system = {
 					is_ship_class = shipclass_science_ship
 					exists = leader
-					owner? = {
+					owner = {
 						is_same_empire = root
 					}
 				}

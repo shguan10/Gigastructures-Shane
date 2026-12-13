@@ -110,7 +110,7 @@ succ_0 = {
 						is_ship_size = starbase_waystation_2
 						is_ship_size = starbase_waystation_3
 					}
-					owner? = {
+					owner = {
 						is_same_value = from
 					}
 				}
@@ -122,7 +122,7 @@ succ_0 = {
 			from = {
 				is_nomadic = yes
 			}
-			owner? = {
+			owner = {
 				NOT = {
 					benefits_from_waystation_network = {
 						NOMAD = from

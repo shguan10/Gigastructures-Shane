@@ -3,12 +3,12 @@ if = {
     solar_system = {
         any_starbase_in_system = {
             is_waystation_starbase = yes
-            owner? = {
+            owner = {
                 is_same_value = root.owner
             }
             any_starbase_in_network = {
                 has_starbase_size >= starbase_waystation_1
-                owner? = {
+                owner = {
                     is_same_value = root.owner
                 }
                 solar_system = {

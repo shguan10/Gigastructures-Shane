@@ -273,7 +273,7 @@ giga_eawaf_apply_strife_field_effects = {
 			# 	}
 			# }
 			#Apply planet modifier
-			every_system_planet_colony = { giga_eawaf_apply_outer_strife_field_modifier = yes }
+			every_system_colony = { giga_eawaf_apply_outer_strife_field_modifier = yes }
 			every_system_ship_colony = { giga_eawaf_apply_outer_strife_field_modifier = yes }
 		}
 		else_if = { #If they are closer to Faust than the Inner Field range variable, apply Inner Field effects.
@@ -309,11 +309,11 @@ giga_eawaf_apply_strife_field_effects = {
 						NOT = { has_building = building_giga_eawaf_disenchanter_building_2 }
 						owner = { giga_eawaf_is_immune_to_sirens = no }
 					}
-					owner? = { set_country_flag = giga_eawaf_former_owner@prev } #Remember the former owner
+					owner = { set_country_flag = giga_eawaf_former_owner@prev } #Remember the former owner
 					set_owner = event_target:giga_eawaf_country
 					set_controller = event_target:giga_eawaf_country
 					add_building = building_giga_eawaf_sirens_capital
-					set_carrier_flag = giga_eawaf_enthralled_by_sirens
+					set_planet_flag = giga_eawaf_enthralled_by_sirens
 				}
 			}
 			every_fleet_in_system = {
@@ -351,7 +351,7 @@ giga_eawaf_apply_strife_field_effects = {
 			}
 			every_system_megastructure = {
 				if = {
-					limit = { owner? = { giga_eawaf_is_immune_to_sirens = no } }
+					limit = { owner = { giga_eawaf_is_immune_to_sirens = no } }
 					owner = { set_country_flag = giga_eawaf_former_owner@prev } #Remember the former owner
 				}
 				set_owner = event_target:giga_eawaf_country 
@@ -367,7 +367,7 @@ giga_eawaf_apply_strife_field_effects = {
 			else = {
 				starbase = { 
 					if = {
-						limit = { owner? = { giga_eawaf_is_immune_to_sirens = no } }
+						limit = { owner = { giga_eawaf_is_immune_to_sirens = no } }
 						set_owner = event_target:giga_eawaf_country
 					}
 				}
@@ -386,7 +386,7 @@ giga_eawaf_apply_strife_field_effects = {
 				destroy_ambient_object = this
 			}
 			#Remove Strife Field Modifiers
-			every_system_planet_colony = { giga_eawaf_clear_outer_strife_field_modifier = yes }
+			every_system_colony = { giga_eawaf_clear_outer_strife_field_modifier = yes }
 			every_system_ship_colony = { giga_eawaf_clear_outer_strife_field_modifier = yes }
 
 			if = {
@@ -428,7 +428,7 @@ giga_eawaf_apply_strife_field_effects = {
 				limit = {
 					owner = { is_country_type = giga_eawaf_sirens }
 					is_colony = yes
-					has_carrier_flag = giga_eawaf_enthralled_by_sirens
+					has_planet_flag = giga_eawaf_enthralled_by_sirens
 				}
 				if = {
 					limit = { NOT = { any_country = { has_country_flag = giga_eawaf_former_owner@PREV } } }
@@ -473,11 +473,11 @@ giga_eawaf_calculate_strife = {
 
 	}
 	every_country = { #Add Strife from all planets within the Fields regardless of ownership.
-		every_owned_colony = {
+		every_owned_planet = {
 			limit = {
 				solar_system = { OR = { has_star_flag = giga_eawaf_outer_field_system has_star_flag = giga_eawaf_inner_field_system } }
 				planet_stability < 80
-				NOT = { has_carrier_flag = paluushia } #Paluushians are immune to the strife field completely
+				NOT = { has_planet_flag = paluushia } #Paluushians are immune to the strife field completely
 			}
 			export_trigger_value_to_variable = { trigger = pop_amount variable = giga_eawaf_planet_pop_count } #Pop count
 			divide_variable = { which = giga_eawaf_planet_pop_count value = 100 } #to account for 1 pop now being 100
@@ -606,7 +606,7 @@ giga_eawaf_update_strife_field_size_2 = {
 giga_eawaf_calculate_war_materials = {
 	optimize_memory
 	event_target:giga_eawaf_country = { #Add war materials from Toilers
-		every_controlled_colony = {
+		every_controlled_planet = {
 			set_variable = { which = giga_eawaf_sirens_warmaterial_planet value = 0 }
 			export_trigger_value_to_variable = {
 				trigger = num_assigned_jobs
@@ -617,7 +617,7 @@ giga_eawaf_calculate_war_materials = {
 			if = {
 				#Boost output if Sonata is leader
 				limit = {
-					ruler? = {
+					ruler = {
 						has_leader_flag = giga_eawaf_sonata_leader
 					}
 				}
@@ -923,7 +923,7 @@ create_sirens_splinter_state = {
 		remove_star_flag = splinter_state_claim
 	}
 	solar_system = { #claim all other habitable planets in system
-		every_system_planet_colony = {
+		every_system_colony = {
 			limit = {
 				is_capital = no
 				owner = {
@@ -1117,7 +1117,7 @@ giga_eawaf_destroy_strife_field = {
 				limit = {
 					owner = { is_country_type = giga_eawaf_sirens }
 					is_colony = yes
-					has_carrier_flag = giga_eawaf_enthralled_by_sirens
+					has_planet_flag = giga_eawaf_enthralled_by_sirens
 				}
 				random_country = {
 					limit = { has_country_flag = giga_eawaf_former_owner@PREV }
@@ -1180,14 +1180,14 @@ giga_eawaf_destroy_strife_field = {
 			#Clear stragglers
 			every_owned_planet = {
 				limit = {
-					NOT = { has_carrier_flag = giga_eawaf_planet }
+					NOT = { has_planet_flag = giga_eawaf_planet }
 					solar_system.starbase.owner = { NOT = { is_country_type = giga_eawaf_sirens } }
 				}
 				set_owner = solar_system.starbase.owner
 			}
 			every_owned_planet = {
 				limit = {
-					NOT = { has_carrier_flag = giga_eawaf_planet }
+					NOT = { has_planet_flag = giga_eawaf_planet }
 				}
 				destroy_colony = yes
 			}
@@ -1330,7 +1330,7 @@ giga_eawaf_fleet_movement = {
 		limit = {
 			is_in_combat = no
 			NOR = {
-				AND = { is_ship_class = shipclass_starbase NOT = { exists = starbase.colony } }
+				AND = { is_ship_class = shipclass_starbase NOT = { exists = starbase.planet } }
 				is_ship_class = shipclass_military_station
 			}
 		}

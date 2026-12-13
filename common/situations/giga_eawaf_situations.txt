@@ -416,7 +416,7 @@ situation_eawaf_sirens_understanding = {
 		modifier = {
 			desc = giga_eawaf_dangerous_circumstance
 			mult = 1.5
-			owner = { any_owned_colony = { solar_system = { giga_eawaf_is_field_system = yes } } }
+			owner = { any_owned_planet = { solar_system = { giga_eawaf_is_field_system = yes } } }
 		}
 	}
 

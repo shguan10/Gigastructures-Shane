@@ -129,10 +129,10 @@ lunar_disco_ball_0 = {
 						is_colonizable = no # and just... don't build on habitables either
 
 						# make sure this is a moon of a colony
-						orbit? = {
+						orbit = {
 							or = {
-								and = { is_colony = yes owner? = { is_same_empire = root.from } }
-								any_moon = { is_colony = yes owner? = { is_same_empire = root.from } }
+								and = { is_colony = yes owner = { is_same_empire = root.from } }
+								any_moon = { is_colony = yes owner = { is_same_empire = root.from } }
 							}
 						}
 						# try and make sure it's a valid moon spot
@@ -163,12 +163,12 @@ lunar_disco_ball_0 = {
 									NOT = { is_planet_class = pc_disco_moon }
 									is_surveyed = { who = prev.from status = yes } 
 
-									orbit? = {
+									orbit = {
 										or = {
 											# check the planet
-											and = { is_colony = yes owner? = { is_same_empire = root.from } }
+											and = { is_colony = yes owner = { is_same_empire = root.from } }
 											# or any of its moons
-											any_moon = { is_colony = yes owner? = { is_same_empire = root.from } }
+											any_moon = { is_colony = yes owner = { is_same_empire = root.from } }
 										}
 									}
 									# check if it's a better candidate
@@ -203,7 +203,7 @@ lunar_disco_ball_0 = {
 			save_event_target_as = giga_planet
 			if = {
 				limit = { giga_is_moon = yes }
-				orbital_station? = { dismantle = yes }
+				orbital_station = { dismantle = yes }
 				giga_set_has_mega_flag = yes
 				prev.from = {
 					set_timed_country_flag = { flag = has_recently_built_lunar_disco_ball years = 20 }
@@ -343,7 +343,7 @@ lunar_disco_ball_2 = {
 		fromfrom.planet = {
 			if = {
 				limit = { NOT = { has_global_flag = managing_giga_megastructure } }
-				orbit? = {
+				orbit = {
 					add_modifier = { modifier = "disco_moon_modifier" days = -1 }
 					every_moon = {
 						limit = { NOT = { is_same_value = prevprev } }
@@ -352,7 +352,7 @@ lunar_disco_ball_2 = {
 				}
 				change_pc = pc_disco_moon
 				giga_clear_has_mega_flag = yes
-				set_carrier_flag = megastructure
+				set_planet_flag = megastructure
 				set_planet_flag = giga_planet_mega
 				set_planet_entity = { entity = "giga_disco_moon" graphical_culture = root.from }
 			}
@@ -382,7 +382,7 @@ lunar_disco_ball_2 = {
 		fromfrom.planet = {
 			change_pc = pc_barren_cold
 			clear_disco_moon_modifiers = yes
-			remove_carrier_flag = megastructure
+			remove_planet_flag = megastructure
 			remove_planet_flag = giga_planet_mega
 			every_moon = {
 				limit = { NOT = { is_planet_class = pc_disco_moon } }

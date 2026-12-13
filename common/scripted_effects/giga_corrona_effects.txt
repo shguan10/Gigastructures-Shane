@@ -1910,7 +1910,7 @@ create_ezic_revolt = {
 		starbase = {
 			set_owner = event_target:ezic_rebels_country
 		}
-		every_system_planet_colony = { #claim all other habitable planets in system
+		every_system_colony = { #claim all other habitable planets in system
 			limit = {
 				is_capital = no
 				owner = {
@@ -2366,7 +2366,7 @@ create_katzen_splinter_state_agri_crisis = {
 		remove_star_flag = splinter_state_claim
 	}
 	solar_system = {
-		every_system_planet_colony = { #claim all other habitable planets in system
+		every_system_colony = { #claim all other habitable planets in system
 			limit = {
 				is_capital = no
 				owner = {

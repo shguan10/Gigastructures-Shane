@@ -13,7 +13,7 @@ giga_arkship_sentient_metal_armor = {
     }
 
     potential = {
-        owner? = {
+        owner = {
             has_technology = tech_sm_armor
         }
         is_arkship_starbase = yes
@@ -58,7 +58,7 @@ giga_arkship_qnm_shield = {
     }
 
     potential = {
-        owner? = {
+        owner = {
             has_technology = tech_qnm_shields
         }
         is_arkship_starbase = yes
@@ -104,7 +104,7 @@ giga_arkship_sentient_metal_auto_repair = {
     }
 
     potential = {
-        owner? = {
+        owner = {
             has_technology = tech_sm_auto_repair
         }
         is_arkship_starbase = yes

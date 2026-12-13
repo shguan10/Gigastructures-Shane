@@ -18,7 +18,7 @@ zone_giga_birch_structure_ops_aiondia = {
     }
 
 	# if u dont have a potential it tends to self destruct, taking the rest of the districts with it
-	potential = { has_carrier_flag = aeternum_birch_world }
+	potential = { has_planet_flag = aeternum_birch_world }
     # means it can only be added during the initial setup
 	unlock = { always = no }
 
@@ -42,7 +42,7 @@ zone_giga_birch_structure_ops_origin = {
     inline_script = {
         script = zones/birch/giga_birch_insula_structure_ops
     }
-    potential = { has_carrier_flag = giga_origin_birch }
+    potential = { has_planet_flag = giga_origin_birch }
     unlock = { always = no }
 
 	planet_modifier = {

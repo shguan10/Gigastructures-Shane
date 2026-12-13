@@ -14,8 +14,8 @@ giga_penrose_start = {
         init_effect = {
             save_event_target_as = penrose_ring_star
             clear_deposits = yes
-            set_carrier_flag = has_megastructure
-            set_carrier_flag = megastructure
+            set_planet_flag = has_megastructure
+            set_planet_flag = megastructure
         }
     }
 

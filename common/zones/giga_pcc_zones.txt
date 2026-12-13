@@ -1475,7 +1475,7 @@ zone_giga_pcc_urban = {
     base_buildtime = @zone_buildtime
     potential = { # planet scope
         hidden_trigger = {
-            owner? = {
+            owner = {
                 is_wilderness_empire = no
             }
         }
@@ -1483,7 +1483,7 @@ zone_giga_pcc_urban = {
 
     unlock = { # planet scope
         hidden_trigger = {
-            owner? = {
+            owner = {
                 is_wilderness_empire = no
             }
         }
@@ -1546,7 +1546,7 @@ zone_giga_pcc_research_unity = {
     base_buildtime = @zone_buildtime
     potential = { # planet scope
         hidden_trigger = {
-            owner? = {
+            owner = {
                 is_wilderness_empire = no
             }
         }
@@ -1554,7 +1554,7 @@ zone_giga_pcc_research_unity = {
 
     unlock = { # planet scope
         hidden_trigger = {
-            owner? = {
+            owner = {
                 is_wilderness_empire = no
             }
         }

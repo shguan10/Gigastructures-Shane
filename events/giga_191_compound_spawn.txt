@@ -28,7 +28,7 @@ event = {
 			}
 			any_owned_fleet = {
 				is_arkship_fleet = yes
-				starbase? = {
+				starbase = {
 					has_starbase_module = giga_arkship_ehof
 				}
 			}

@@ -553,7 +553,7 @@ giga_virtual_training_coordination_drone = {
 		category = planet_jobs
 		upkeep = {
 			trigger = {
-				owner? = {
+				owner = {
 					is_organic_species = yes
 					is_lithoid = no
 				}
@@ -563,14 +563,14 @@ giga_virtual_training_coordination_drone = {
 		}
 		upkeep = {
 			trigger = {
-				owner? = { is_lithoid = yes }
+				owner = { is_lithoid = yes }
 			}
 			minerals = 2
 			energy = 2
 		}
 		upkeep = {
 			trigger = {
-				owner? = { is_robotic_species = yes }
+				owner = { is_robotic_species = yes }
 			}
 			energy = 4
 		}

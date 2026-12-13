@@ -140,7 +140,7 @@ dyson_swarm_1 = {
 
 	placement_rules = {
 		planet_possible = {
-			custom_tooltip = { fail_text = "requires_no_existing_megastructure"	NOR = { has_carrier_flag = megastructure has_carrier_flag = has_megastructure } }
+			custom_tooltip = { fail_text = "requires_no_existing_megastructure"	NOR = { has_planet_flag = megastructure has_planet_flag = has_megastructure } }
 			custom_tooltip = { fail_text = "must_build_around_star"					is_star = yes }
 			custom_tooltip = { fail_text = "requires_no_anomaly"					has_anomaly = no }
 			custom_tooltip = { fail_text = "requires_further_stars" 				NOR = { AND = { giga_is_close_pair_star = yes is_primary_star = no } giga_is_close_pair_primary = yes } }
@@ -209,7 +209,7 @@ dyson_swarm_1 = {
 						is_ship_size = starbase_waystation_2
 						is_ship_size = starbase_waystation_3
 					}
-					owner? = {
+					owner = {
 						is_same_value = from
 					}
 				}
@@ -221,7 +221,7 @@ dyson_swarm_1 = {
 			from = {
 				is_nomadic = yes
 			}
-			owner? = {
+			owner = {
 				NOT = {
 					benefits_from_waystation_network = {
 						NOMAD = from
@@ -245,7 +245,7 @@ dyson_swarm_1 = {
 	on_build_complete = {
         set_star_flag = conduit_excluded
 		fromfrom.planet = {
-			set_carrier_flag = has_megastructure
+			set_planet_flag = has_megastructure
 			add_modifier = {
 				modifier = dyson_swarm_1_mod
 				days = -1
@@ -392,7 +392,7 @@ dyson_swarm_3 = {
 				any_system_planet = {
 					is_colony = yes
 					is_artificial = no
-					owner? = {
+					owner = {
 						is_primitive = no
 					}
 				}
@@ -402,7 +402,7 @@ dyson_swarm_3 = {
 			limit = {
 				solar_system = {
 					any_system_planet = {
-						owner? = {
+						owner = {
 							is_primitive = yes
 						}
 					}

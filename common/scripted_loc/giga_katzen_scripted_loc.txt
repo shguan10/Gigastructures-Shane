@@ -102,7 +102,7 @@ define_text = {
         trigger = {
             event_target:kaiser_attack_target = {
                 is_fallen_empire = no #niche circumstances allow FE overlords but we don't account for that yet
-                overlord? = { is_same_value = root }
+                overlord = { is_same_value = root }
             }
         }
         localization_key = giga_katzen.051.subjectofplayer.name
@@ -115,7 +115,7 @@ define_text = {
     text = {
         trigger = {
             event_target:kaiser_system_demand_target = {
-                overlord? = { is_same_value = root }
+                overlord = { is_same_value = root }
             }
         }
         localization_key = giga_katzen.042.territoryofsubject.1
@@ -128,7 +128,7 @@ define_text = {
     text = {
         trigger = {
             event_target:kaiser_system_demand_target = {
-                overlord? = { is_same_value = root }
+                overlord = { is_same_value = root }
             }
         }
         localization_key = giga_katzen.042.territoryofsubject.2

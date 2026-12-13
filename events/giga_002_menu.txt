@@ -403,7 +403,7 @@ country_event = {
 					else_if = {	limit = { is_planet_class = pc_m_star }			solar_system = { spawn_megastructure = { type = "dyson_sphere_ruined_m_star"		coords_from = prev planet = prev } } }
 					else = {													solar_system = { spawn_megastructure = { type = "dyson_sphere_ruined"				coords_from = prev planet = prev } } }
 					if = {
-						limit = { NOT = { has_carrier_flag = has_megastructure } }
+						limit = { NOT = { has_planet_flag = has_megastructure } }
 						giga_set_has_mega_flag = yes
 					}
 				}
@@ -799,7 +799,7 @@ country_event = {
 												use_bypasses = no
 												type = euclidean
 											}
-											any_system_planet_colony = { owner = { is_ai = no } } # space_owner doesn't work yet
+											any_system_colony = { owner = { is_ai = no } } # space_owner doesn't work yet
 										}
 									}
 									hyperlane_eligible = yes #Don't target the core or AoaI or any other forbidden systems

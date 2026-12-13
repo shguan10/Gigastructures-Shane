@@ -277,10 +277,10 @@ giga_eawaf_inner_field_aura = {
         }
 
         #Return planets to owners or have them revolt
-        every_system_planet_colony = {
+        every_system_colony = {
             limit = {
                 owner = { is_country_type = giga_eawaf_sirens }
-                has_carrier_flag = giga_eawaf_enthralled_by_sirens
+                has_planet_flag = giga_eawaf_enthralled_by_sirens
             }
             if = {
                 limit = { NOT = { any_country = { has_country_flag = giga_eawaf_former_owner@PREV } } }
@@ -595,7 +595,7 @@ giga_eawaf_outer_field_aura = {
         # also nothing stops the field from spawning inside the system again lol
         modifier = {
             subtract = 10000
-            any_system_planet_colony = {
+            any_system_colony = {
                 OR = {
                     has_active_building = building_psionic_suppressor
                     has_active_building = building_ancient_ward_2

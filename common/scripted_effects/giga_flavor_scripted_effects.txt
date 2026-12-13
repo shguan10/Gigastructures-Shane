@@ -91,7 +91,7 @@ create_katzen_socialist = {
 		starbase = {
 			set_owner = event_target:katzen_civil_war_socialist
 		}
-		every_system_planet_colony = {  #claim all other habitable planets in system
+		every_system_colony = {  #claim all other habitable planets in system
 			limit = {
 				is_capital = no
 				owner = {
@@ -232,7 +232,7 @@ create_katzen_republic = {
 		starbase = {
 			set_owner = event_target:katzen_civil_war_republic
 		}
-		every_system_planet_colony = { #claim all other habitable planets in system
+		every_system_colony = { #claim all other habitable planets in system
 			limit = {
 				is_capital = no
 				owner = {
@@ -373,7 +373,7 @@ create_katzen_realm = {
 		starbase = {
 			set_owner = event_target:katzen_civil_war_realm
 		}
-		every_system_planet_colony = { #claim all other habitable planets in system
+		every_system_colony = { #claim all other habitable planets in system
 			limit = {
 				is_capital = no
 				owner = {
@@ -514,7 +514,7 @@ create_katzen_junta = {
 		starbase = {
 			set_owner = event_target:katzen_civil_war_junta
 		}
-		every_system_planet_colony = { #claim all other habitable planets in system
+		every_system_colony = { #claim all other habitable planets in system
 			limit = {
 				is_capital = no
 				owner = {
@@ -654,7 +654,7 @@ create_katzen_douclaw = {
 		starbase = {
 			set_owner = event_target:katzen_succession_douclaw
 		}
-		every_system_planet_colony = { #claim all other habitable planets in system
+		every_system_colony = { #claim all other habitable planets in system
 			limit = {
 				is_capital = no
 				owner = {
@@ -823,7 +823,7 @@ create_katzen_loris = {
 		starbase = {
 			set_owner = event_target:katzen_succession_loris
 		}
-		every_system_planet_colony = { #claim all other habitable planets in system
+		every_system_colony = { #claim all other habitable planets in system
 			limit = {
 				is_capital = no
 				owner = {
@@ -988,7 +988,7 @@ create_katzen_dietrich = {
 		starbase = {
 			set_owner = event_target:katzen_succession_dietrich
 		}
-		every_system_planet_colony = { #claim all other habitable planets in system
+		every_system_colony = { #claim all other habitable planets in system
 			limit = {
 				is_capital = no
 				owner = {
@@ -1054,7 +1054,7 @@ clear_disco_moon_modifiers = {
 # swaps the speculorefractor modifier on the planet it orbits and that planet's other moons
 giga_disco_moon_set_mode = {
 	planet = {
-		orbit? = {
+		orbit = {
 			clear_disco_moon_modifiers = yes
 			add_modifier = { modifier = $MODIFIER$ days = -1 }
 			every_moon = {
@@ -1069,7 +1069,7 @@ giga_disco_moon_set_mode = {
 # scope = disco moon megastructure
 giga_disco_moon_turn_off = {
 	planet = {
-		orbit? = {
+		orbit = {
 			clear_disco_moon_modifiers = yes
 			every_moon = {
 				limit = { NOT = { is_same_value = prevprev } }
@@ -2025,10 +2025,10 @@ katzen_reformation_collapse = {
 				}
 				every_owned_planet = {
 					limit = {
-						has_carrier_flag = katzen_world_forge
+						has_planet_flag = katzen_world_forge
 					}
 					switch = {
-						trigger = has_carrier_flag
+						trigger = has_planet_flag
 						katzen_habitat = {
 							add_zone = { district = district_hab_housing zone_slot = 2 zone = zone_factory replace = yes }
 							if = {
@@ -2060,10 +2060,10 @@ katzen_reformation_collapse = {
 				}
 				every_owned_planet = {
 					limit = {
-						has_carrier_flag = katzen_world_research
+						has_planet_flag = katzen_world_research
 					}
 					switch = {
-						trigger = has_carrier_flag
+						trigger = has_planet_flag
 						katzen_habitat = {
 							add_zone = { district = district_hab_housing zone_slot = 2 zone = zone_research_unity replace = yes }
 							if = {
@@ -2270,7 +2270,7 @@ katzen_reformation_collapse = {
 			every_owned_planet = { #damage or destroy other colonies
 				if = { #Flusion becomes a little like FSRP4
 					limit = {
-						has_carrier_flag = gigaflusion
+						has_planet_flag = gigaflusion
 					}
 
 					create_country = {
@@ -2354,7 +2354,7 @@ katzen_reformation_collapse = {
 
 					giga_field_debris = yes
 
-					set_carrier_flag = katzen_collapsed_primitive_planet
+					set_planet_flag = katzen_collapsed_primitive_planet
 
 					create_fleet = {
 						name = "Orbital Defence Platform"
@@ -2475,7 +2475,7 @@ katzen_reformation_collapse = {
 								chance = 50
 								giga_field_debris = yes
 							}
-							set_carrier_flag = katzen_collapsed_primitive_planet
+							set_planet_flag = katzen_collapsed_primitive_planet
 
 							every_country = {
 								limit = {
@@ -2575,7 +2575,7 @@ katzen_reformation_collapse = {
 								chance = 25
 								giga_field_debris = yes
 							}
-							set_carrier_flag = katzen_collapsed_primitive_planet
+							set_planet_flag = katzen_collapsed_primitive_planet
 							create_fleet = {
 								name = "Orbital Defence Platform"
 								effect = {
@@ -2602,7 +2602,7 @@ katzen_reformation_collapse = {
 					ehof_default_country = yes
 				}
 				every_galaxy_planet = {
-					limit = { has_carrier_flag = katzen_collapsed_primitive_planet }
+					limit = { has_planet_flag = katzen_collapsed_primitive_planet }
 					set_surveyed = {
 						surveyed = yes
 						surveyor = prev
@@ -2661,7 +2661,7 @@ katzen_splinter_system_division = {
 					}
 				}
 				starbase = { set_owner = event_target:katzen_civil_war_socialist }
-				every_system_planet_colony = {
+				every_system_colony = {
 					limit = {
 						is_katzen_colony = yes
 						#NOT = { is_planet_class = pc_giga_siegfried_world } #no point inheriting worlds that will explode
@@ -2706,7 +2706,7 @@ katzen_splinter_system_division = {
 					}
 				}
 				starbase = { set_owner = event_target:katzen_civil_war_junta }
-				every_system_planet_colony = {
+				every_system_colony = {
 					limit = {
 						is_katzen_colony = yes
 						#NOT = { is_planet_class = pc_giga_siegfried_world } #no point inheriting worlds that will explode
@@ -2751,7 +2751,7 @@ katzen_splinter_system_division = {
 					}
 				}
 				starbase = { set_owner = event_target:katzen_civil_war_republic }
-				every_system_planet_colony = {
+				every_system_colony = {
 					limit = {
 						is_katzen_colony = yes
 						#NOT = { is_planet_class = pc_giga_siegfried_world } #no point inheriting worlds that will explode
@@ -2796,7 +2796,7 @@ katzen_splinter_system_division = {
 					}
 				}
 				starbase = { set_owner = event_target:katzen_civil_war_realm }
-				every_system_planet_colony = {
+				every_system_colony = {
 					limit = {
 						is_katzen_colony = yes
 						#NOT = { is_planet_class = pc_giga_siegfried_world } #no point inheriting worlds that will explode
@@ -2841,7 +2841,7 @@ katzen_splinter_system_division = {
 						owner = event_target:katzen_civil_war_socialist
 					}
 				}
-				every_system_planet_colony = {
+				every_system_colony = {
 					limit = {
 						is_katzen_colony = yes
 						#NOT = { is_planet_class = pc_giga_siegfried_world } #no point inheriting worlds that will explode
@@ -2884,7 +2884,7 @@ katzen_splinter_system_division = {
 						owner = event_target:katzen_civil_war_junta
 					}
 				}
-				every_system_planet_colony = {
+				every_system_colony = {
 					limit = {
 						is_katzen_colony = yes
 						#NOT = { is_planet_class = pc_giga_siegfried_world } #no point inheriting worlds that will explode
@@ -2927,7 +2927,7 @@ katzen_splinter_system_division = {
 						owner = event_target:katzen_civil_war_republic
 					}
 				}
-				every_system_planet_colony = {
+				every_system_colony = {
 					limit = {
 						is_katzen_colony = yes
 						#NOT = { is_planet_class = pc_giga_siegfried_world } #no point inheriting worlds that will explode
@@ -2970,7 +2970,7 @@ katzen_splinter_system_division = {
 						owner = event_target:katzen_civil_war_realm
 					}
 				}
-				every_system_planet_colony = {
+				every_system_colony = {
 					limit = {
 						is_katzen_colony = yes
 						#NOT = { is_planet_class = pc_giga_siegfried_world } #no point inheriting worlds that will explode
@@ -3003,7 +3003,7 @@ katzen_splinter_system_division = {
 				random_list = {
 					1 = {
 						starbase = { set_owner = event_target:katzen_civil_war_socialist }
-						every_system_planet_colony = {
+						every_system_colony = {
 							limit = {
 								is_katzen_colony = yes
 								#NOT = { is_planet_class = pc_giga_siegfried_world } #no point inheriting worlds that will explode
@@ -3032,7 +3032,7 @@ katzen_splinter_system_division = {
 					}
 					1 = {
 						starbase = { set_owner = event_target:katzen_civil_war_junta }
-						every_system_planet_colony = {
+						every_system_colony = {
 							limit = {
 								is_katzen_colony = yes
 								#NOT = { is_planet_class = pc_giga_siegfried_world } #no point inheriting worlds that will explode
@@ -3061,7 +3061,7 @@ katzen_splinter_system_division = {
 					}
 					1 = {
 						starbase = { set_owner = event_target:katzen_civil_war_republic }
-						every_system_planet_colony = {
+						every_system_colony = {
 							limit = {
 								is_katzen_colony = yes
 								#NOT = { is_planet_class = pc_giga_siegfried_world } #no point inheriting worlds that will explode
@@ -3090,7 +3090,7 @@ katzen_splinter_system_division = {
 					}
 					1 = {
 						starbase = { set_owner = event_target:katzen_civil_war_realm }
-						every_system_planet_colony = {
+						every_system_colony = {
 							limit = {
 								is_katzen_colony = yes
 								#NOT = { is_planet_class = pc_giga_siegfried_world } #no point inheriting worlds that will explode

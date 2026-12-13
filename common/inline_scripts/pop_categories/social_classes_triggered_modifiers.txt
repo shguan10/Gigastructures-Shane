@@ -181,7 +181,7 @@ triggered_pop_group_modifier = {
 
 triggered_pop_group_modifier = {
 	potential = {
-		owner? = {
+		owner = {
 			has_origin = origin_sacred_path
 			OR = {
 				has_modifier = glorious_pilgrims
@@ -195,7 +195,7 @@ triggered_pop_group_modifier = {
 
 triggered_pop_group_modifier = {
 	potential = {
-		owner? = {
+		owner = {
 			has_origin = origin_sacred_path
 			OR = {
 				has_modifier = deeply_devoted
@@ -209,7 +209,7 @@ triggered_pop_group_modifier = {
 
 triggered_pop_group_modifier = {
 	potential = {
-		owner? = {
+		owner = {
 			has_origin = origin_sacred_path
 			OR = {
 				has_modifier = forever_faithful

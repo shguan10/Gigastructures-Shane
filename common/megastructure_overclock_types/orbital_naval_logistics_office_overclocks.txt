@@ -34,7 +34,7 @@ giga_overclock_logistics_office_station = {
     overclock_group = logistics_office_station
     icon = GFX_giga_overclock_logistics_office_station
     ai_weight = 0
-    potential = { owner? = { is_nomadic = no } }
+    potential = { owner = { is_nomadic = no } }
     resources = {
         category = megastructures
         cost = {
@@ -51,7 +51,7 @@ giga_overclock_logistics_office_station_nomad = {
     overclock_group = logistics_office_station_nomad
     icon = GFX_giga_overclock_logistics_office_station
     ai_weight = 0
-    potential = { owner? = { is_nomadic = yes } }
+    potential = { owner = { is_nomadic = yes } }
     resources = {
         category = megastructures
         cost = {

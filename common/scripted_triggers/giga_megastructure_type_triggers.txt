@@ -747,7 +747,7 @@ giga_has_active_psionic_beacon = {
 		has_megastructure = psychic_beacon_4
 		any_owned_fleet = {
 			is_arkship_fleet = yes
-			starbase? = {
+			starbase = {
 				has_starbase_module = giga_arkship_psionic_beacon
 			}
 		}

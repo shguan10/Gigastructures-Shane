@@ -256,7 +256,7 @@ country_event = {
 
 				# Set up mechanics and everything that wouldve been done when it used to be spawned
 				random_system_planet = {
-					limit = { has_carrier_flag = giga_birch_origin_planet }
+					limit = { has_planet_flag = giga_birch_origin_planet }
 					save_event_target_as = birch_world
 					set_planet_flag = giga_birch_origin_planet_@root
 					root = { set_country_flag = giga_birch_origin_planet_@prev }
@@ -308,13 +308,13 @@ country_event = {
 
 				# Edge of Eternity is a guaranteed habitable, but it's a bit messed up...
 				random_system_planet = {
-					limit = { has_carrier_flag = edge_of_eternity }
+					limit = { has_planet_flag = edge_of_eternity }
 
 					change_pc = pc_giga_edge_of_eternity
 					clear_deposits = yes
 
-					set_carrier_flag = colony_event
-					set_carrier_flag = forbid_guillis_planet_modifiers
+					set_planet_flag = colony_event
+					set_planet_flag = forbid_guillis_planet_modifiers
 
 					add_deposit = d_giga_birch_edge_of_eternity
 
@@ -513,7 +513,7 @@ country_event = {
 			has_country_flag = giga_birch_origin_lost
 			has_country_flag = giga_birch_origin_destroyed
 			any_owned_planet = {
-				has_carrier_flag = giga_birch_origin_planet_@root
+				has_planet_flag = giga_birch_origin_planet_@root
 			}
 		}
 	}
@@ -544,7 +544,7 @@ country_event = {
 }
 
 # the birch was destroyed
-carrier_event = {
+planet_event = {
 	id = giga_birch.102
 	hide_window = yes
 
@@ -552,7 +552,7 @@ carrier_event = {
 
 	trigger = {
 		#is_planet_class = pc_origin_birch # presumably ain't any more!
-		has_carrier_flag = giga_birch_origin_planet
+		has_planet_flag = giga_birch_origin_planet
 		any_country = {
 			has_origin = origin_birch
 			has_country_flag = giga_birch_origin_planet_@root
@@ -561,7 +561,7 @@ carrier_event = {
 	}
 
 	immediate = {
-		remove_carrier_flag = giga_birch_origin_planet
+		remove_planet_flag = giga_birch_origin_planet
 		random_country = {
 			limit = {
 				has_origin = origin_birch
@@ -595,7 +595,7 @@ country_event = {
 }
 
 # # we recovered the birch
-carrier_event = {
+planet_event = {
 	id = giga_birch.104
 	hide_window = yes
 
@@ -642,7 +642,7 @@ country_event = {
 
 # # Origin Archaeology Site Events
 
-carrier_event = {
+planet_event = {
 	id = giga_birch.800
 	title = giga_birch.800
 	desc = giga_birch.800.desc
@@ -652,7 +652,7 @@ carrier_event = {
 	is_triggered_only = yes
 	trigger = {
 		not = { has_global_flag = giga_edge_of_eternity_dig }
-		has_carrier_flag = edge_of_eternity
+		has_planet_flag = edge_of_eternity
 		owner = {
 			has_origin = origin_birch
 		}
@@ -944,7 +944,7 @@ situation_event = {
 	hide_window = yes
 
 	trigger = {
-		this.target = { not = { has_carrier_flag = birch_expedition_1_complete } }
+		this.target = { not = { has_planet_flag = birch_expedition_1_complete } }
 	}
 
 	# create and exile a scientist to be the expedition's leader
@@ -1033,7 +1033,7 @@ country_event = {
 		}
 
 		custom_tooltip = giga_birch.1003.a.desc
-		hidden_effect = { event_target:situation.target = { set_carrier_flag = birch_expedition_1_factory } }
+		hidden_effect = { event_target:situation.target = { set_planet_flag = birch_expedition_1_factory } }
 		event_target:situation.target = { add_deposit = d_giga_birch_expedition_1_factory }
 	}
 
@@ -1041,7 +1041,7 @@ country_event = {
 		name = giga_birch.1003.b # scrap miners
 
 		custom_tooltip = giga_birch.1003.b.desc
-		hidden_effect = { event_target:situation.target = { set_carrier_flag = birch_expedition_1_miners } }
+		hidden_effect = { event_target:situation.target = { set_planet_flag = birch_expedition_1_miners } }
 		event_target:situation.target = { add_deposit = d_giga_birch_expedition_1_miners }
 
 		ai_chance = {
@@ -1056,7 +1056,7 @@ country_event = {
 		name = giga_birch.1003.c # technicians
 
 		custom_tooltip = giga_birch.1003.c.desc
-		hidden_effect = { event_target:situation.target = { set_carrier_flag = birch_expedition_1_technicians } }
+		hidden_effect = { event_target:situation.target = { set_planet_flag = birch_expedition_1_technicians } }
 		event_target:situation.target = { add_deposit = d_giga_birch_expedition_1_technicians }
 
 		ai_chance = {
@@ -1076,7 +1076,7 @@ country_event = {
 		}
 
 		custom_tooltip = giga_birch.1003.d.desc
-		hidden_effect = { event_target:situation.target = { set_carrier_flag = birch_expedition_1_farmers } }
+		hidden_effect = { event_target:situation.target = { set_planet_flag = birch_expedition_1_farmers } }
 		event_target:situation.target = { add_deposit = d_giga_birch_expedition_1_farmers }
 
 		ai_chance = {
@@ -1109,7 +1109,7 @@ country_event = {
 	option = {
 		name = giga_birch.1004.a
 		hidden_effect = {
-			event_target:situation.target = { set_carrier_flag = birch_expedition_1_complete }
+			event_target:situation.target = { set_planet_flag = birch_expedition_1_complete }
 			event_target:situation = { remove_situation_flag = expedition_underway }
 			event_target:giga_birch_expedition_leader = {
 				kill_leader = {
@@ -1131,7 +1131,7 @@ situation_event = {
 	hide_window = yes
 
 	trigger = {
-		this.target = { not = { has_carrier_flag = birch_expedition_2_complete } }
+		this.target = { not = { has_planet_flag = birch_expedition_2_complete } }
 	}
 
 	# create expedition leader and discovered civ
@@ -1331,7 +1331,7 @@ country_event = {
 		name = giga_birch.2004.c # we seek your extermination
 		custom_tooltip = giga_birch.2004.c.desc
 		hidden_effect = {
-			event_target:situation.target = { set_carrier_flag = birch_expedition_2_exterminate }
+			event_target:situation.target = { set_planet_flag = birch_expedition_2_exterminate }
 			country_event = {
 				id = giga_birch.2008
 			}
@@ -1526,7 +1526,7 @@ country_event = {
 		}
 
 		hidden_effect = {
-			event_target:situation.target = { set_carrier_flag = birch_expedition_2_trade }
+			event_target:situation.target = { set_planet_flag = birch_expedition_2_trade }
 			country_event = {
 				id = giga_birch.2008
 			}
@@ -1567,7 +1567,7 @@ country_event = {
 		}
 
 		hidden_effect = {
-			event_target:situation.target = { set_carrier_flag = birch_expedition_2_trade }
+			event_target:situation.target = { set_planet_flag = birch_expedition_2_trade }
 			country_event = {
 				id = giga_birch.2008
 			}
@@ -1607,7 +1607,7 @@ country_event = {
 		}
 
 		hidden_effect = {
-			event_target:situation.target = { set_carrier_flag = birch_expedition_2_integrate }
+			event_target:situation.target = { set_planet_flag = birch_expedition_2_integrate }
 			country_event = {
 				id = giga_birch.2008
 			}
@@ -1669,7 +1669,7 @@ country_event = {
 		}
 
 		hidden_effect = {
-			event_target:situation.target = { set_carrier_flag = birch_expedition_2_conquer }
+			event_target:situation.target = { set_planet_flag = birch_expedition_2_conquer }
 			country_event = {
 				id = giga_birch.2008
 			}
@@ -1710,7 +1710,7 @@ country_event = {
 		}
 
 		hidden_effect = {
-			event_target:situation.target = { set_carrier_flag = birch_expedition_2_sanctuary }
+			event_target:situation.target = { set_planet_flag = birch_expedition_2_sanctuary }
 			country_event = {
 				id = giga_birch.2008
 			}
@@ -1737,31 +1737,31 @@ country_event = {
 	desc_clear = yes
 	desc = {
 		trigger = {
-			event_target:situation.target = { has_carrier_flag = birch_expedition_2_exterminate }
+			event_target:situation.target = { has_planet_flag = birch_expedition_2_exterminate }
 		}
 		text = giga_birch.2008.desc.exterminate
 	}
 	desc = {
 		trigger = {
-			event_target:situation.target = { has_carrier_flag = birch_expedition_2_trade }
+			event_target:situation.target = { has_planet_flag = birch_expedition_2_trade }
 		}
 		text = giga_birch.2008.desc.trade
 	}
 	desc = {
 		trigger = {
-			event_target:situation.target = { has_carrier_flag = birch_expedition_2_integrate }
+			event_target:situation.target = { has_planet_flag = birch_expedition_2_integrate }
 		}
 		text = giga_birch.2008.desc.integrate
 	}
 	desc = {
 		trigger = {
-			event_target:situation.target = { has_carrier_flag = birch_expedition_2_conquer }
+			event_target:situation.target = { has_planet_flag = birch_expedition_2_conquer }
 		}
 		text = giga_birch.2008.desc.conquer
 	}
 	desc = {
 		trigger = {
-			event_target:situation.target = { has_carrier_flag = birch_expedition_2_sanctuary }
+			event_target:situation.target = { has_planet_flag = birch_expedition_2_sanctuary }
 		}
 		text = giga_birch.2008.desc.sanctuary
 	}
@@ -1769,31 +1769,31 @@ country_event = {
 
 	option = {
 		trigger = {
-			event_target:situation.target = { has_carrier_flag = birch_expedition_2_exterminate }
+			event_target:situation.target = { has_planet_flag = birch_expedition_2_exterminate }
 		}
 		name = giga_birch.2008.exterminate
 	}
 	option = {
 		trigger = {
-			event_target:situation.target = { has_carrier_flag = birch_expedition_2_trade }
+			event_target:situation.target = { has_planet_flag = birch_expedition_2_trade }
 		}
 		name = giga_birch.2008.trade
 	}
 	option = {
 		trigger = {
-			event_target:situation.target = { has_carrier_flag = birch_expedition_2_integrate }
+			event_target:situation.target = { has_planet_flag = birch_expedition_2_integrate }
 		}
 		name = giga_birch.2008.integrate
 	}
 	option = {
 		trigger = {
-			event_target:situation.target = { has_carrier_flag = birch_expedition_2_conquer }
+			event_target:situation.target = { has_planet_flag = birch_expedition_2_conquer }
 		}
 		name = giga_birch.2008.conquer
 	}
 	option = {
 		trigger = {
-			event_target:situation.target = { has_carrier_flag = birch_expedition_2_sanctuary }
+			event_target:situation.target = { has_planet_flag = birch_expedition_2_sanctuary }
 		}
 		name = giga_birch.2008.sanctuary
 	}
@@ -1801,11 +1801,11 @@ country_event = {
 		trigger = {
 			event_target:situation.target = {
 				nor = {
-					has_carrier_flag = birch_expedition_2_exterminate
-					has_carrier_flag = birch_expedition_2_trade
-					has_carrier_flag = birch_expedition_2_integrate
-					has_carrier_flag = birch_expedition_2_conquer
-					has_carrier_flag = birch_expedition_2_sanctuary
+					has_planet_flag = birch_expedition_2_exterminate
+					has_planet_flag = birch_expedition_2_trade
+					has_planet_flag = birch_expedition_2_integrate
+					has_planet_flag = birch_expedition_2_conquer
+					has_planet_flag = birch_expedition_2_sanctuary
 				}
 			}
 		}
@@ -1828,13 +1828,13 @@ country_event = {
 	is_triggered_only = yes
 	picture = {
 		trigger = {
-			event_target:situation.target = { has_carrier_flag = birch_expedition_2_exterminate }
+			event_target:situation.target = { has_planet_flag = birch_expedition_2_exterminate }
 		}
 		picture = GFX_evt_burning_city
 	}
 	picture = {
 		trigger = {
-			event_target:situation.target = { has_carrier_flag = birch_expedition_2_trade }
+			event_target:situation.target = { has_planet_flag = birch_expedition_2_trade }
 		}
 		picture = GFX_evt_hand_shake
 	}
@@ -1842,8 +1842,8 @@ country_event = {
 		trigger = {
 			event_target:situation.target = {
 				or = {
-					has_carrier_flag = birch_expedition_2_integrate
-					has_carrier_flag = birch_expedition_2_sanctuary
+					has_planet_flag = birch_expedition_2_integrate
+					has_planet_flag = birch_expedition_2_sanctuary
 				}
 			}
 		}
@@ -1851,7 +1851,7 @@ country_event = {
 	}
 	picture = {
 		trigger = {
-			event_target:situation.target = { has_carrier_flag = birch_expedition_2_conquer }
+			event_target:situation.target = { has_planet_flag = birch_expedition_2_conquer }
 		}
 		picture = GFX_evt_ground_combat
 	}
@@ -1860,39 +1860,39 @@ country_event = {
 
 	desc = {
 		trigger = {
-			event_target:situation.target = { has_carrier_flag = birch_expedition_2_exterminate }
+			event_target:situation.target = { has_planet_flag = birch_expedition_2_exterminate }
 		}
 		text = giga_birch.2009.desc.exterminate
 	}
 	desc = {
 		trigger = {
-			event_target:situation.target = { has_carrier_flag = birch_expedition_2_trade }
+			event_target:situation.target = { has_planet_flag = birch_expedition_2_trade }
 		}
 		text = giga_birch.2009.desc.trade
 	}
 	desc = {
 		trigger = {
-			event_target:situation.target = { has_carrier_flag = birch_expedition_2_integrate }
+			event_target:situation.target = { has_planet_flag = birch_expedition_2_integrate }
 		}
 		text = giga_birch.2009.desc.integrate
 	}
 
 	desc = {
 		trigger = {
-			event_target:situation.target = { has_carrier_flag = birch_expedition_2_conquer }
+			event_target:situation.target = { has_planet_flag = birch_expedition_2_conquer }
 		}
 		text = giga_birch.2009.desc.conquer
 	}
 	desc = {
 		trigger = {
-			event_target:situation.target = { has_carrier_flag = birch_expedition_2_sanctuary }
+			event_target:situation.target = { has_planet_flag = birch_expedition_2_sanctuary }
 		}
 		text = giga_birch.2009.desc.sanctuary
 	}
 
 	option = {
 		trigger = {
-			event_target:situation.target = { has_carrier_flag = birch_expedition_2_exterminate }
+			event_target:situation.target = { has_planet_flag = birch_expedition_2_exterminate }
 		}
 		name = giga_birch.2009.exterminate
 		custom_tooltip = giga_birch.2009.exterminate.desc
@@ -1907,7 +1907,7 @@ country_event = {
 	}
 	option = {
 		trigger = {
-			event_target:situation.target = { has_carrier_flag = birch_expedition_2_trade }
+			event_target:situation.target = { has_planet_flag = birch_expedition_2_trade }
 		}
 		name = giga_birch.2009.trade
 		custom_tooltip = giga_birch.2009.trade.desc
@@ -1927,7 +1927,7 @@ country_event = {
 	}
 	option = {
 		trigger = {
-			event_target:situation.target = { has_carrier_flag = birch_expedition_2_integrate }
+			event_target:situation.target = { has_planet_flag = birch_expedition_2_integrate }
 		}
 		name = giga_birch.2009.integrate
 		custom_tooltip = giga_birch.2009.integrate.desc
@@ -1949,7 +1949,7 @@ country_event = {
 	}
 	option = {
 		trigger = {
-			event_target:situation.target = { has_carrier_flag = birch_expedition_2_conquer }
+			event_target:situation.target = { has_planet_flag = birch_expedition_2_conquer }
 		}
 		name = giga_birch.2009.conquer
 		custom_tooltip = giga_birch.2009.conquer.desc
@@ -2000,7 +2000,7 @@ country_event = {
 	}
 	option = {
 		trigger = {
-			event_target:situation.target = { has_carrier_flag = birch_expedition_2_sanctuary }
+			event_target:situation.target = { has_planet_flag = birch_expedition_2_sanctuary }
 		}
 		name = giga_birch.2009.sanctuary
 		custom_tooltip = giga_birch.2009.sanctuary.desc
@@ -2019,11 +2019,11 @@ country_event = {
 		trigger = {
 			event_target:situation.target = {
 				nor = {
-					has_carrier_flag = birch_expedition_2_exterminate
-					has_carrier_flag = birch_expedition_2_trade
-					has_carrier_flag = birch_expedition_2_integrate
-					has_carrier_flag = birch_expedition_2_conquer
-					has_carrier_flag = birch_expedition_2_sanctuary
+					has_planet_flag = birch_expedition_2_exterminate
+					has_planet_flag = birch_expedition_2_trade
+					has_planet_flag = birch_expedition_2_integrate
+					has_planet_flag = birch_expedition_2_conquer
+					has_planet_flag = birch_expedition_2_sanctuary
 				}
 			}
 		}
@@ -2032,7 +2032,7 @@ country_event = {
 
 	after = {
 		hidden_effect = {
-			event_target:situation.target = { set_carrier_flag = birch_expedition_2_complete }
+			event_target:situation.target = { set_planet_flag = birch_expedition_2_complete }
 			event_target:situation = { remove_situation_flag = expedition_underway }
 			event_target:giga_birch_expedition_leader = {
 				kill_leader = {
@@ -2054,7 +2054,7 @@ situation_event = {
 	hide_window = yes
 
 	trigger = {
-		this.target = { not = { has_carrier_flag = birch_expedition_3_complete } }
+		this.target = { not = { has_planet_flag = birch_expedition_3_complete } }
 	}
 
 	# create and exile a scientist to be the expedition's leader
@@ -2168,7 +2168,7 @@ country_event = {
 		name = giga_birch.3004.a
 		custom_tooltip = giga_birch.3004.a.desc
 		hidden_effect = {
-			event_target:situation.target = { set_carrier_flag = birch_expedition_3_physics }
+			event_target:situation.target = { set_planet_flag = birch_expedition_3_physics }
 		}
 	}
 
@@ -2176,7 +2176,7 @@ country_event = {
 		name = giga_birch.3004.b
 		custom_tooltip = giga_birch.3004.b.desc
 		hidden_effect = {
-			event_target:situation.target = { set_carrier_flag = birch_expedition_3_engineering }
+			event_target:situation.target = { set_planet_flag = birch_expedition_3_engineering }
 		}
 	}
 
@@ -2187,7 +2187,7 @@ country_event = {
 		name = giga_birch.3004.c
 		custom_tooltip = giga_birch.3004.c.desc
 		hidden_effect = {
-			event_target:situation.target = { set_carrier_flag = birch_expedition_3_artifacts }
+			event_target:situation.target = { set_planet_flag = birch_expedition_3_artifacts }
 		}
 	}
 
@@ -2196,7 +2196,7 @@ country_event = {
 			add_deposit = d_giga_birch_expedition_3
 		}
 		hidden_effect = {
-			event_target:situation.target = { set_carrier_flag = birch_expedition_3_complete }
+			event_target:situation.target = { set_planet_flag = birch_expedition_3_complete }
 			event_target:situation = { remove_situation_flag = expedition_underway }
 			clear_global_event_target = giga_birch_expedition_leader_@this
 			event_target:giga_birch_expedition_leader = {
@@ -2219,7 +2219,7 @@ situation_event = {
 	hide_window = yes
 
 	trigger = {
-		this.target = { not = { has_carrier_flag = birch_expedition_4_complete } }
+		this.target = { not = { has_planet_flag = birch_expedition_4_complete } }
 	}
 
 	# create and exile a scientist to be the expedition's leader
@@ -2360,19 +2360,19 @@ situation_event = {
 	location = target
 	desc = {
 		trigger = {
-			target = { has_carrier_flag = birch_expedition_4_alloys }
+			target = { has_planet_flag = birch_expedition_4_alloys }
 		}
 		text = giga_birch.4005.desc.alloys
 	}
 	desc = {
 		trigger = {
-			target = { has_carrier_flag = birch_expedition_4_goods }
+			target = { has_planet_flag = birch_expedition_4_goods }
 		}
 		text = giga_birch.4005.desc.goods
 	}
 	desc = {
 		trigger = {
-			target = { has_carrier_flag = birch_expedition_4_supertensiles }
+			target = { has_planet_flag = birch_expedition_4_supertensiles }
 		}
 		text = giga_birch.4005.desc.supertensiles
 	}
@@ -2397,7 +2397,7 @@ situation_event = {
 		custom_tooltip = giga_birch.4006.a.desc
 		hidden_effect = {
 			target = {
-				set_carrier_flag = birch_expedition_4_complete
+				set_planet_flag = birch_expedition_4_complete
 			}
 		}
 		destroy_situation = this
@@ -2417,7 +2417,7 @@ situation_event = {
 	hide_window = yes
 
 	trigger = {
-		this.target = { not = { has_carrier_flag = birch_expedition_5_complete } }
+		this.target = { not = { has_planet_flag = birch_expedition_5_complete } }
 	}
 
 	# create and exile a scientist to be the expedition's leader
@@ -2610,7 +2610,7 @@ country_event = {
 			event_target:situation = {
 				remove_situation_flag = expedition_underway
 				target = {
-					set_carrier_flag = birch_expedition_5_complete
+					set_planet_flag = birch_expedition_5_complete
 				}
 			}
 			clear_global_event_target = giga_birch_expedition_leader_@this
@@ -2653,7 +2653,7 @@ situation_event = {
 	hide_window = yes
 
 	trigger = {
-		this.target = { not = { has_carrier_flag = birch_expedition_6_complete } }
+		this.target = { not = { has_planet_flag = birch_expedition_6_complete } }
 	}
 
 	# create and exile a scientist to be the expedition's leader
@@ -2778,7 +2778,7 @@ country_event = {
 		name = giga_birch.6004.a
 		custom_tooltip = giga_birch.6004.a.desc
 		event_target:situation.target = {
-			set_carrier_flag = birch_expedition_6_farm
+			set_planet_flag = birch_expedition_6_farm
 			add_deposit = d_giga_birch_expedition_6_farm
 		}
 	}
@@ -2786,7 +2786,7 @@ country_event = {
 		name = giga_birch.6004.b
 		custom_tooltip = giga_birch.6004.b.desc
 		event_target:situation.target = {
-			set_carrier_flag = birch_expedition_6_generator
+			set_planet_flag = birch_expedition_6_generator
 			add_deposit = d_giga_birch_expedition_6_generator
 		}
 	}
@@ -2796,7 +2796,7 @@ country_event = {
 			event_target:situation = {
 				remove_situation_flag = expedition_underway
 				target = {
-					set_carrier_flag = birch_expedition_6_complete
+					set_planet_flag = birch_expedition_6_complete
 				}
 			}
 			clear_global_event_target = giga_birch_expedition_leader_@this
@@ -2821,7 +2821,7 @@ situation_event = {
 	hide_window = yes
 
 	trigger = {
-		this.target = { not = { has_carrier_flag = birch_expedition_7_complete } }
+		this.target = { not = { has_planet_flag = birch_expedition_7_complete } }
 	}
 
 	# create and exile a scientist to be the expedition's leader
@@ -2962,19 +2962,19 @@ situation_event = {
 	location = target
 	desc = {
 		trigger = {
-			target = { has_carrier_flag = birch_expedition_7_science }
+			target = { has_planet_flag = birch_expedition_7_science }
 		}
 		text = giga_birch.7005.desc.science
 	}
 	desc = {
 		trigger = {
-			target = { has_carrier_flag = birch_expedition_7_unity }
+			target = { has_planet_flag = birch_expedition_7_unity }
 		}
 		text = giga_birch.7005.desc.unity
 	}
 	desc = {
 		trigger = {
-			target = { has_carrier_flag = birch_expedition_7_trade }
+			target = { has_planet_flag = birch_expedition_7_trade }
 		}
 		text = giga_birch.7005.desc.trade
 	}
@@ -2999,7 +2999,7 @@ situation_event = {
 		custom_tooltip = giga_birch.7006.a.desc
 		hidden_effect = {
 			target = {
-				set_carrier_flag = birch_expedition_7_complete
+				set_planet_flag = birch_expedition_7_complete
 			}
 		}
 		destroy_situation = this
@@ -3018,7 +3018,7 @@ situation_event = {
 	hide_window = yes
 
 	trigger = {
-		this.target = { not = { has_carrier_flag = birch_expedition_8_complete } }
+		this.target = { not = { has_planet_flag = birch_expedition_8_complete } }
 	}
 
 	# create and exile a scientist to be the expedition's leader
@@ -3211,7 +3211,7 @@ country_event = {
 			event_target:situation = {
 				remove_situation_flag = expedition_underway
 				target = {
-					set_carrier_flag = birch_expedition_8_complete
+					set_planet_flag = birch_expedition_8_complete
 				}
 			}
 			clear_global_event_target = giga_birch_expedition_leader_@this
@@ -3254,7 +3254,7 @@ situation_event = {
 	hide_window = yes
 
 	trigger = {
-		this.target = { not = { has_carrier_flag = birch_expedition_9_complete } }
+		this.target = { not = { has_planet_flag = birch_expedition_9_complete } }
 	}
 
 	# create and exile a scientist to be the expedition's leader
@@ -3359,19 +3359,19 @@ situation_event = {
 	location = target
 	desc = {
 		trigger = {
-			target = { has_carrier_flag = birch_expedition_9_energy }
+			target = { has_planet_flag = birch_expedition_9_energy }
 		}
 		text = giga_birch.9004.desc.energy
 	}
 	desc = {
 		trigger = {
-			target = { has_carrier_flag = birch_expedition_9_minerals }
+			target = { has_planet_flag = birch_expedition_9_minerals }
 		}
 		text = giga_birch.9004.desc.minerals
 	}
 	desc = {
 		trigger = {
-			target = { has_carrier_flag = birch_expedition_9_dark_matter }
+			target = { has_planet_flag = birch_expedition_9_dark_matter }
 		}
 		text = giga_birch.9004.desc.dark_matter
 	}
@@ -3406,22 +3406,22 @@ situation_event = {
 
 		target = {
 			if = {
-				limit = { has_carrier_flag = birch_expedition_9_energy }
+				limit = { has_planet_flag = birch_expedition_9_energy }
 				add_deposit = d_giga_birch_expedition_9_energy
 			}
 			else_if = {
-				limit = { has_carrier_flag = birch_expedition_9_minerals }
+				limit = { has_planet_flag = birch_expedition_9_minerals }
 				add_deposit = d_giga_birch_expedition_9_minerals
 			}
 			else_if = {
-				limit = { has_carrier_flag = birch_expedition_9_dark_matter }
+				limit = { has_planet_flag = birch_expedition_9_dark_matter }
 				add_deposit = d_giga_birch_expedition_9_dark_matter
 			}
 		}
 
 		hidden_effect = {
 			target = {
-				set_carrier_flag = birch_expedition_9_complete
+				set_planet_flag = birch_expedition_9_complete
 			}
 			event_target:situation = {
 				remove_situation_flag = expedition_underway
@@ -3464,7 +3464,7 @@ situation_event = {
 }
 
 # project complete - the end
-carrier_event = {
+planet_event = {
 	id = giga_birch.10001
 	is_triggered_only = yes
 	picture = GFX_evt_birch
@@ -3522,28 +3522,28 @@ situation_event = {
 					1 = {
 						# expedition 1 randoms after expedition 1
 						if = {
-							limit = { target = { has_carrier_flag = birch_expedition_1_complete } }
+							limit = { target = { has_planet_flag = birch_expedition_1_complete } }
 							owner = { country_event = { id = giga_birch.11010 } }
 						}
 					}
 					1 = {
 						# expedition 2 randoms after expedition 2
 						if = {
-							limit = { target = { has_carrier_flag = birch_expedition_2_complete } }
+							limit = { target = { has_planet_flag = birch_expedition_2_complete } }
 							owner = { country_event = { id = giga_birch.11020 } }
 						}
 					}
 					1 = {
 						# expedition 3 randoms after expedition 3
 						if = {
-							limit = { target = { has_carrier_flag = birch_expedition_3_complete } }
+							limit = { target = { has_planet_flag = birch_expedition_3_complete } }
 							owner = { country_event = { id = giga_birch.11030 } }
 						}
 					}
 					2 = {
 						# expedition 4 randoms after expedition 4
 						if = {
-							limit = { target = { has_carrier_flag = birch_expedition_4_complete } }
+							limit = { target = { has_planet_flag = birch_expedition_4_complete } }
 							owner = { country_event = { id = giga_birch.11040 } }
 						}
 					}
@@ -3551,14 +3551,14 @@ situation_event = {
 					1 = {
 						# expedition 6 randoms after expedition 6
 						if = {
-							limit = { target = { has_carrier_flag = birch_expedition_6_complete } }
+							limit = { target = { has_planet_flag = birch_expedition_6_complete } }
 							owner = { country_event = { id = giga_birch.11060 } }
 						}
 					}
 					2 = {
 						# expedition 7 randoms after expedition 7
 						if = {
-							limit = { target = { has_carrier_flag = birch_expedition_7_complete } }
+							limit = { target = { has_planet_flag = birch_expedition_7_complete } }
 							owner = { country_event = { id = giga_birch.11070 } }
 						}
 					}
@@ -3596,7 +3596,7 @@ country_event = {
 				modifier = {
 					multiply = 8
 					event_target:situation.target = {
-						has_carrier_flag = birch_expedition_1_factory
+						has_planet_flag = birch_expedition_1_factory
 					}
 				}
 				modifier = {
@@ -3609,7 +3609,7 @@ country_event = {
 				modifier = {
 					multiply = 8
 					event_target:situation.target = {
-						has_carrier_flag = birch_expedition_1_miners
+						has_planet_flag = birch_expedition_1_miners
 					}
 				}
 				modifier = {
@@ -3622,7 +3622,7 @@ country_event = {
 				modifier = {
 					multiply = 8
 					event_target:situation.target = {
-						has_carrier_flag = birch_expedition_1_farmers
+						has_planet_flag = birch_expedition_1_farmers
 					}
 				}
 				modifier = {
@@ -3635,7 +3635,7 @@ country_event = {
 				modifier = {
 					multiply = 8
 					event_target:situation.target = {
-						has_carrier_flag = birch_expedition_1_technicians
+						has_planet_flag = birch_expedition_1_technicians
 					}
 				}
 				set_country_flag = giga_birch_origin_random_1_energy
@@ -3753,32 +3753,32 @@ country_event = {
 	id = giga_birch.11020
 	title = giga_birch.11020
 	desc = {
-		trigger = { event_target:situation.target = { has_carrier_flag = birch_expedition_2_exterminate } }
+		trigger = { event_target:situation.target = { has_planet_flag = birch_expedition_2_exterminate } }
 		text = giga_birch.11020.desc.exterminate
 	}
 	desc = {
-		trigger = { event_target:situation.target = { has_carrier_flag = birch_expedition_2_trade } }
+		trigger = { event_target:situation.target = { has_planet_flag = birch_expedition_2_trade } }
 		text = giga_birch.11020.desc.trade
 	}
 	desc = {
 		trigger = { or = {
-			event_target:situation.target = { has_carrier_flag = birch_expedition_2_conquer }
-			event_target:situation.target = { has_carrier_flag = birch_expedition_2_integrate }
-			event_target:situation.target = { has_carrier_flag = birch_expedition_2_sanctuary }
+			event_target:situation.target = { has_planet_flag = birch_expedition_2_conquer }
+			event_target:situation.target = { has_planet_flag = birch_expedition_2_integrate }
+			event_target:situation.target = { has_planet_flag = birch_expedition_2_sanctuary }
 		} }
 		text = giga_birch.11020.desc.integrate
 	}
 
 	picture = {
-		trigger = { event_target:situation.target = { has_carrier_flag = birch_expedition_2_exterminate } }
+		trigger = { event_target:situation.target = { has_planet_flag = birch_expedition_2_exterminate } }
 		picture = GFX_evt_city_ruins
 	}
 	picture = {
 		trigger = { or = {
-			event_target:situation.target = { has_carrier_flag = birch_expedition_2_trade }
-			event_target:situation.target = { has_carrier_flag = birch_expedition_2_conquer }
-			event_target:situation.target = { has_carrier_flag = birch_expedition_2_integrate }
-			event_target:situation.target = { has_carrier_flag = birch_expedition_2_sanctuary }
+			event_target:situation.target = { has_planet_flag = birch_expedition_2_trade }
+			event_target:situation.target = { has_planet_flag = birch_expedition_2_conquer }
+			event_target:situation.target = { has_planet_flag = birch_expedition_2_integrate }
+			event_target:situation.target = { has_planet_flag = birch_expedition_2_sanctuary }
 		} }
 		picture = GFX_evt_grand_speech
 	}
@@ -3946,7 +3946,7 @@ country_event = {
 				modifier = {
 					multiply = 4
 					event_target:situation.target = {
-						has_carrier_flag = birch_expedition_4_alloys
+						has_planet_flag = birch_expedition_4_alloys
 					}
 				}
 				set_country_flag = giga_birch_origin_random_4_alloys
@@ -3959,7 +3959,7 @@ country_event = {
 				modifier = {
 					multiply = 4
 					event_target:situation.target = {
-						has_carrier_flag = birch_expedition_4_goods
+						has_planet_flag = birch_expedition_4_goods
 					}
 				}
 				set_country_flag = giga_birch_origin_random_4_goods
@@ -3972,7 +3972,7 @@ country_event = {
 				modifier = {
 					multiply = 4
 					event_target:situation.target = {
-						has_carrier_flag = birch_expedition_4_supertensiles
+						has_planet_flag = birch_expedition_4_supertensiles
 					}
 				}
 				set_country_flag = giga_birch_origin_random_4_supertensiles
@@ -4195,7 +4195,7 @@ country_event = {
 				modifier = {
 					multiply = 4
 					event_target:situation.target = {
-						has_carrier_flag = birch_expedition_7_unity
+						has_planet_flag = birch_expedition_7_unity
 					}
 				}
 				set_country_flag = giga_birch_origin_random_7_unity
@@ -4204,7 +4204,7 @@ country_event = {
 				modifier = {
 					multiply = 4
 					event_target:situation.target = {
-						has_carrier_flag = birch_expedition_7_science
+						has_planet_flag = birch_expedition_7_science
 					}
 				}
 				set_country_flag = giga_birch_origin_random_7_science
@@ -4217,7 +4217,7 @@ country_event = {
 				modifier = {
 					multiply = 4
 					event_target:situation.target = {
-						has_carrier_flag = birch_expedition_7_trade
+						has_planet_flag = birch_expedition_7_trade
 					}
 				}
 				set_country_flag = giga_birch_origin_random_7_trade

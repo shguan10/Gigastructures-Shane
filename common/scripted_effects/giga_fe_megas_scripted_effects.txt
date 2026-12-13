@@ -260,7 +260,7 @@ giga_fe_xenophile_megas = {
 					has_global_flag = matrioshka_brain_disabled
 					has_global_flag = meopa_spawned_as_fe
 					has_country_flag = giga_meopa_fe
-					NOT = { any_planet_within_border = { has_carrier_flag = fe_the_preserve } }
+					NOT = { any_planet_within_border = { has_planet_flag = fe_the_preserve } }
 				}
 			}
 			country_event = { id = giga_fallen_empire_megas.3002 }
@@ -368,7 +368,7 @@ giga_fe_spawn_mega_generic = {
 				solar_system = { spawn_megastructure = { type = $MEGASTRUCTURE_INTACT$ planet = prev owner = root } }
 			}
 		}
-		[[MEGASTRUCTURE_FLAG] set_carrier_flag = megastructure ]
+		[[MEGASTRUCTURE_FLAG] set_planet_flag = megastructure ]
 	}
 }
 
@@ -405,7 +405,7 @@ spawn_materialist_fe_beacon_of_infinity = {
 			# 	surveyor = FROM
 			# }
 			set_all_comms_surveyed = no
-			set_carrier_flag = megastructure
+			set_planet_flag = megastructure
 		}
 	}
 	spawn_planet = {
@@ -423,7 +423,7 @@ spawn_materialist_fe_beacon_of_infinity = {
 			# 	surveyor = FROM
 			# }
 			set_all_comms_surveyed = no
-			set_carrier_flag = megastructure
+			set_planet_flag = megastructure
 		}
 	}
 	spawn_planet = {
@@ -448,7 +448,7 @@ spawn_materialist_fe_beacon_of_infinity = {
 			set_all_comms_surveyed = no
 			clear_blockers = yes
 			trigger_megastructure_icon = yes
-			set_carrier_flag = megastructure
+			set_planet_flag = megastructure
 			create_pop_group = {
 				species = space_owner.owner_species
 				ethos = { ethic = ethic_materialist }
@@ -489,7 +489,7 @@ spawn_materialist_fe_beacon_of_infinity = {
 			# 	surveyor = FROM
 			# }
 			set_all_comms_surveyed = no
-			set_carrier_flag = megastructure
+			set_planet_flag = megastructure
 		}
 	}
 	spawn_planet = {
@@ -507,7 +507,7 @@ spawn_materialist_fe_beacon_of_infinity = {
 			# 	surveyor = FROM
 			# }
 			set_all_comms_surveyed = no
-			set_carrier_flag = megastructure
+			set_planet_flag = megastructure
 		}
 	}
 	spawn_planet = {
@@ -531,7 +531,7 @@ spawn_materialist_fe_beacon_of_infinity = {
 			set_all_comms_surveyed = no
 			clear_blockers = yes
 			trigger_megastructure_icon = yes
-			set_carrier_flag = megastructure
+			set_planet_flag = megastructure
 			create_pop_group = {
 				species = space_owner.owner_species
 				ethos = { ethic = ethic_materialist }
@@ -581,7 +581,7 @@ spawn_materialist_fe_beacon_of_infinity = {
 			# 	surveyor = FROM
 			# }
 			set_all_comms_surveyed = no
-			set_carrier_flag = megastructure
+			set_planet_flag = megastructure
 		}
 	}
 	spawn_planet = {
@@ -599,7 +599,7 @@ spawn_materialist_fe_beacon_of_infinity = {
 			# 	surveyor = FROM
 			# }
 			set_all_comms_surveyed = no
-			set_carrier_flag = megastructure
+			set_planet_flag = megastructure
 		}
 	}
 	spawn_planet = {
@@ -619,7 +619,7 @@ spawn_materialist_fe_beacon_of_infinity = {
 			set_all_comms_surveyed = no
 			clear_blockers = yes
 			trigger_megastructure_icon = yes
-			set_carrier_flag = megastructure
+			set_planet_flag = megastructure
 			while = {
 				count = 5
 				add_district = district_rw_city
@@ -673,7 +673,7 @@ spawn_materialist_fe_beacon_of_infinity = {
 			# 	surveyor = FROM
 			# }
 			set_all_comms_surveyed = no
-			set_carrier_flag = megastructure
+			set_planet_flag = megastructure
 		}
 	}
 	spawn_planet = {
@@ -691,7 +691,7 @@ spawn_materialist_fe_beacon_of_infinity = {
 			# 	surveyor = FROM
 			# }
 			set_all_comms_surveyed = no
-			set_carrier_flag = megastructure
+			set_planet_flag = megastructure
 		}
 	}
 	spawn_planet = {
@@ -711,7 +711,7 @@ spawn_materialist_fe_beacon_of_infinity = {
 			set_all_comms_surveyed = no
 			clear_blockers = yes
 			trigger_megastructure_icon = yes
-			set_carrier_flag = megastructure
+			set_planet_flag = megastructure
 			create_pop_group = {
 				species = space_owner.owner_species
 				ethos = { ethic = ethic_materialist }
@@ -799,7 +799,7 @@ spawn_materialist_fe_beacon_of_stability = {
 			# 	surveyor = FROM
 			# }
 			set_all_comms_surveyed = no
-			set_carrier_flag = megastructure
+			set_planet_flag = megastructure
 		}
 	}
 	spawn_planet = {
@@ -817,7 +817,7 @@ spawn_materialist_fe_beacon_of_stability = {
 			# 	surveyor = FROM
 			# }
 			set_all_comms_surveyed = no
-			set_carrier_flag = megastructure
+			set_planet_flag = megastructure
 		}
 	}
 	spawn_planet = {
@@ -841,7 +841,7 @@ spawn_materialist_fe_beacon_of_stability = {
 			set_all_comms_surveyed = no
 			clear_blockers = yes
 			trigger_megastructure_icon = yes
-			set_carrier_flag = megastructure
+			set_planet_flag = megastructure
 			create_pop_group = {
 				species = ROOT.owner_species
 				ethos = { ethic = ethic_materialist }
@@ -963,7 +963,7 @@ spawn_materialist_fe_gaming_food_center = {
 			# 	surveyor = FROM
 			# }
 			set_all_comms_surveyed = no
-			set_carrier_flag = megastructure
+			set_planet_flag = megastructure
 		}
 	}
 	spawn_planet = {
@@ -981,7 +981,7 @@ spawn_materialist_fe_gaming_food_center = {
 			# 	surveyor = FROM
 			# }
 			set_all_comms_surveyed = no
-			set_carrier_flag = megastructure
+			set_planet_flag = megastructure
 		}
 	}
 	spawn_planet = {
@@ -1001,7 +1001,7 @@ spawn_materialist_fe_gaming_food_center = {
 			set_all_comms_surveyed = no
 			clear_blockers = yes
 			trigger_megastructure_icon = yes
-			set_carrier_flag = megastructure
+			set_planet_flag = megastructure
 			while = {
 				count = 5
 				add_district = district_rw_city
@@ -1044,7 +1044,7 @@ spawn_materialist_fe_gaming_food_center = {
 			# 	surveyor = FROM
 			# }
 			set_all_comms_surveyed = no
-			set_carrier_flag = megastructure
+			set_planet_flag = megastructure
 		}
 	}
 	spawn_planet = {
@@ -1062,7 +1062,7 @@ spawn_materialist_fe_gaming_food_center = {
 			# 	surveyor = FROM
 			# }
 			set_all_comms_surveyed = no
-			set_carrier_flag = megastructure
+			set_planet_flag = megastructure
 		}
 	}
 	spawn_planet = {
@@ -1080,7 +1080,7 @@ spawn_materialist_fe_gaming_food_center = {
 			# 	surveyor = FROM
 			# }
 			set_all_comms_surveyed = no
-			set_carrier_flag = megastructure
+			set_planet_flag = megastructure
 		}
 	}
 	spawn_planet = {
@@ -1098,7 +1098,7 @@ spawn_materialist_fe_gaming_food_center = {
 			# 	surveyor = FROM
 			# }
 			set_all_comms_surveyed = no
-			set_carrier_flag = megastructure
+			set_planet_flag = megastructure
 		}
 	}
 	spawn_planet = {
@@ -1116,7 +1116,7 @@ spawn_materialist_fe_gaming_food_center = {
 			# 	surveyor = FROM
 			# }
 			set_all_comms_surveyed = no
-			set_carrier_flag = megastructure
+			set_planet_flag = megastructure
 		}
 	}
 	spawn_planet = {
@@ -1136,7 +1136,7 @@ spawn_materialist_fe_gaming_food_center = {
 			set_all_comms_surveyed = no
 			clear_blockers = yes
 			trigger_megastructure_icon = yes
-			set_carrier_flag = megastructure
+			set_planet_flag = megastructure
 			while = {
 				count = 5
 				add_district = district_rw_city
@@ -1185,7 +1185,7 @@ spawn_materialist_fe_gaming_food_center = {
 			# 	surveyor = FROM
 			# }
 			set_all_comms_surveyed = no
-			set_carrier_flag = megastructure
+			set_planet_flag = megastructure
 		}
 	}
 	spawn_planet = {
@@ -1203,7 +1203,7 @@ spawn_materialist_fe_gaming_food_center = {
 			# 	surveyor = FROM
 			# }
 			set_all_comms_surveyed = no
-			set_carrier_flag = megastructure
+			set_planet_flag = megastructure
 		}
 	}
 	spawn_planet = {
@@ -1221,7 +1221,7 @@ spawn_materialist_fe_gaming_food_center = {
 			# 	surveyor = FROM
 			# }
 			set_all_comms_surveyed = no
-			set_carrier_flag = megastructure
+			set_planet_flag = megastructure
 		}
 	}
 }

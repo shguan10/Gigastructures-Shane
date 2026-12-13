@@ -34,7 +34,7 @@ col_giga_supertensiles_foundry = {
 		NOR = {
 			is_planet_class = pc_nanotech
 		}
-		owner? = {
+		owner = {
 			is_nomadic = no
 		}
 	}
@@ -46,7 +46,7 @@ col_giga_supertensiles_foundry = {
 
 	triggered_planet_modifier = {
 		potential = {
-			owner? = {
+			owner = {
 				is_galactic_community_member = yes
 			}
 			OR = {
@@ -104,7 +104,7 @@ col_giga_supertensiles_foundry = {
 			add = 1000
 			is_planet_class = pc_equatorial_shipyard
 			is_capital = no
-			owner? = {
+			owner = {
 				is_ai = yes
 			}
 		}
@@ -167,7 +167,7 @@ col_giga_habitat_supertensiles_foundry = {
 
 	triggered_planet_modifier = {
 		potential = {
-			owner? = {
+			owner = {
 				is_galactic_community_member = yes
 			}
 			OR = {
@@ -319,7 +319,7 @@ col_giga_arkship_supertensiles_foundry = {
 	potential = {
 		has_global_flag = @giga_amb_flag
 		is_capital = no
-		owner? = {
+		owner = {
 			is_nomadic = yes
 		}
 	}

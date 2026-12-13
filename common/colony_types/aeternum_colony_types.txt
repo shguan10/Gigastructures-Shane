@@ -7,7 +7,7 @@ col_aeternum_capital = {
 			is_planet_class = pc_birch
 			is_planet_class = pc_void_birch
 		}
-		owner? = {
+		owner = {
 			is_country_type = dormant_aeternum
 		}
 	}

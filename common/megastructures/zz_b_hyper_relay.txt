@@ -91,7 +91,7 @@ hyper_relay = {
 				OR = {
 					is_inside_border = from
 					AND = {
-						owner? = {
+						owner = {
 							is_subject = yes
 							overlord = {
 								is_same_value = from
@@ -102,7 +102,7 @@ hyper_relay = {
 						from = {
 							has_menace_perk = menp_defender_galcom_2
 						}
-						solar_system.owner? = {
+						solar_system.owner = {
 							OR = {
 								has_defensive_pact = from
 								is_in_federation_with = from
@@ -121,19 +121,19 @@ hyper_relay = {
 				OR = {
 					any_starbase_in_system = {
 						is_waystation_starbase = yes
-						owner? = {
+						owner = {
 							is_same_value = from
 						}
 						any_starbase_in_network = {
 							has_starbase_size >= starbase_waystation_2
-							owner? = {
+							owner = {
 								is_same_value = from
 							}
 						}
 					}
 					AND = {
 						exists = starbase
-						owner? = {
+						owner = {
 							is_subject = yes
 							overlord = {
 								is_same_value = from
@@ -144,7 +144,7 @@ hyper_relay = {
 						from = {
 							has_menace_perk = menp_defender_galcom_2
 						}
-						solar_system.owner? = {
+						solar_system.owner = {
 							OR = {
 								has_defensive_pact = from
 								is_in_federation_with = from
@@ -170,13 +170,13 @@ hyper_relay = {
 				}
 				any_starbase_in_system = {
 					is_waystation_starbase = yes
-					owner? = {
+					owner = {
 						is_same_value = from
 					}
 				}
 				AND = {
 					exists = starbase
-					owner? = {
+					owner = {
 						is_subject = yes
 						overlord = {
 							is_same_value = from
@@ -188,7 +188,7 @@ hyper_relay = {
 					from = {
 						has_menace_perk = menp_defender_galcom_2
 					}
-					solar_system.owner? = {
+					solar_system.owner = {
 						OR = {
 							has_defensive_pact = from
 							is_in_federation_with = from
@@ -241,7 +241,7 @@ hyper_relay = {
 						is_ship_size = starbase_waystation_2
 						is_ship_size = starbase_waystation_3
 					}
-					owner? = {
+					owner = {
 						is_same_value = from
 					}
 				}
@@ -262,7 +262,7 @@ hyper_relay = {
 
 		modifier = {
 			factor = 1.5
-			count_system_planet_colony = {
+			count_system_colony = {
 				count > 0
 			}
 		}

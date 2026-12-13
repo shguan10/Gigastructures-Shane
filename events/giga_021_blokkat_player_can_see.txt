@@ -1304,7 +1304,7 @@ country_event = {
 }
 
 #the blokkats just ate your world lmao have inquietude (wheeze)
-carrier_event = {
+planet_event = {
     id = giga_blokkat.1023
     title = "giga_blokkat.1023.name"
     desc = {
@@ -6616,7 +6616,7 @@ country_event = {
     }
 }
 
-carrier_event = {
+planet_event = {
     id = giga_blokkat.3204
     title = "giga_blokkat.3204.name"
     desc = "giga_blokkat.3204.desc"

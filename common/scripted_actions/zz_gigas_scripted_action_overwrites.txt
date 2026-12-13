@@ -27,7 +27,7 @@ horizon_needle_action = {
 				}
 				AND = {
 					is_colony = yes
-					has_carrier_flag = cosmogenesis_pickup_planet
+					has_planet_flag = cosmogenesis_pickup_planet
 					from.owner = {
 						NOT = { has_country_flag = exodus_ready }
 					}
@@ -130,7 +130,7 @@ arkship_empty_spine = {
 	button_visible = {
 		custom_tooltip = {
 			fail_text = arkship_empty_spine_tt
-			starbase? = {
+			starbase = {
 				NOR = {
 					has_starbase_module = arkship_spinal_devastator_mount
 					has_starbase_module = arkship_capital_shipyard

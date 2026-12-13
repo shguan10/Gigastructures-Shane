@@ -73,7 +73,7 @@ sirens_x_disabled = {
 
 sirens_x_dlc = {
     potential = {
-        from? = {
+        from = {
             has_country_flag = giga_menu_page_00
             has_global_flag = giga_eawaf_dlc_version
         }
@@ -96,7 +96,7 @@ sirens_x_dlc = {
 
 sirens_x_dlc_disabled = {
     potential = {
-        from? = {
+        from = {
             has_country_flag = giga_menu_page_00
             NOT = { has_global_flag = giga_eawaf_dlc_version }
         }

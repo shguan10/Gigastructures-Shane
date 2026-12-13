@@ -939,7 +939,7 @@ country_event = {
 							owner = {
 								NOT = { is_country = event_target:katzen_civil_war_junta }
 							}
-							any_system_planet_colony = {
+							any_system_colony = {
 								any_owned_pop_group = {
 									is_species = event_target:flusion_katzens
 								}
@@ -2869,7 +2869,7 @@ namespace = giga_accelerator
 # 			every_owned_megastructure = {
 # 				limit = { is_megastructure_type = particle_accelerator_1 }
 # 				planet = {
-# 					remove_carrier_flag = megastructure
+# 					remove_planet_flag = megastructure
 # 					giga_clear_has_mega_flag = { MEGA = prev }
 # 					if = { limit = { has_planet_flag = giga_mega_event_occured_recently } remove_planet_flag = giga_mega_event_occured_recently }
 # 					if = { limit = { has_planet_flag = giga_under_repair } remove_planet_flag = giga_under_repair }

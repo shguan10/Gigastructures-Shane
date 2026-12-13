@@ -5,7 +5,7 @@ namespace = giga_nomad_actions
 ###################################################
 # called by on_giga_arkship_harvest_neutronium
 # technically a ship event i think
-carrier_event = {
+planet_event = {
     id = giga_nomad_actions.001
     hide_window = yes
     is_triggered_only = yes
@@ -17,7 +17,7 @@ carrier_event = {
             }
         }
         event_target:arkship = {
-            colony = {
+            planet = {
                 add_modifier = {
                     modifier = giga_arkship_neutronium_deposit
                 }
@@ -49,13 +49,13 @@ country_event = {
 	is_triggered_only = yes
 
 	trigger = {
-		any_owned_colony = {
+		any_owned_planet = {
 			has_modifier = 	giga_arkship_neutronium_deposit
 		}
 	}
 
 	immediate = {
-		every_owned_colony = {
+		every_owned_planet = {
 			limit = {
 				has_modifier = 	giga_arkship_neutronium_deposit
 			}
@@ -88,7 +88,7 @@ country_event = {
 		create_message = {
 			type = GIGA_NOMAD_NEUTRONIUM_HARVEST_READY
 			days = 30
-			target = event_target:arkship.colony
+			target = event_target:arkship.planet
 		}
 	}
 }
@@ -106,7 +106,7 @@ country_event = {
 
 	trigger = {
 		is_nomadic = yes
-		from? = { is_nomadic = yes}
+		from = { is_nomadic = yes}
 	}
 
 	immediate = {

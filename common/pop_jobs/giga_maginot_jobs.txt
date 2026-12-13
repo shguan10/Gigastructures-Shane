@@ -128,7 +128,7 @@ maginot_central_command_gestalt = {
 		}
 		swap_type = {
 			trigger = {
-				owner? = { is_wilderness_empire = yes }
+				owner = { is_wilderness_empire = yes }
 			}
 			name = maginot_central_command_gestalt_wilderness
 			desc = maginot_central_command_gestalt_wilderness_desc
@@ -291,7 +291,7 @@ maginot_shield_generator_operator_gestalt = {
 		}
 		swap_type = {
 			trigger = {
-				owner? = { is_wilderness_empire = yes }
+				owner = { is_wilderness_empire = yes }
 			}
 			name = maginot_shield_generator_operator_gestalt_wilderness
 			desc = maginot_shield_generator_operator_gestalt_wilderness_desc
@@ -426,7 +426,7 @@ maginot_planetary_cannon_operator_gestalt = {
 		}
 		swap_type = {
 			trigger = {
-				owner? = { is_wilderness_empire = yes }
+				owner = { is_wilderness_empire = yes }
 			}
 			name = maginot_planetary_cannon_operator_gestalt_wilderness
 			desc = maginot_planetary_cannon_operator_gestalt_wilderness_desc
@@ -578,7 +578,7 @@ maginot_bunker_officer_gestalt = {
 		}
 		swap_type = {
 			trigger = {
-				owner? = { is_wilderness_empire = yes }
+				owner = { is_wilderness_empire = yes }
 			}
 			name = maginot_bunker_officer_gestalt_wilderness
 			desc = maginot_bunker_officer_gestalt_wilderness_desc

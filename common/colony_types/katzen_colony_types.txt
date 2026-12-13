@@ -3,8 +3,8 @@ col_katzen_capital = {
 	icon = GFX_colony_type_capital
 
 	potential = {
-		has_carrier_flag = gigaflusion
-		owner? = {
+		has_planet_flag = gigaflusion
+		owner = {
 			katzen_country_type = yes
 		}
 	}
@@ -24,8 +24,8 @@ col_katzen_foundry = {
 	icon = GFX_colony_type_foundry
 
 	potential = {
-		has_carrier_flag = katzen_world_forge
-		owner? = {
+		has_planet_flag = katzen_world_forge
+		owner = {
 			katzen_country_type = yes
 		}
 	}
@@ -45,8 +45,8 @@ col_katzen_research = {
 	icon = GFX_colony_type_research
 
 	potential = {
-		has_carrier_flag = katzen_world_research
-		owner? = {
+		has_planet_flag = katzen_world_research
+		owner = {
 			katzen_country_type = yes
 		}
 	}
@@ -66,8 +66,8 @@ col_katzen_fortress = {
 	icon = GFX_colony_type_fortress
 
 	potential = {
-		has_carrier_flag = katzen_world_fortress
-		owner? = {
+		has_planet_flag = katzen_world_fortress
+		owner = {
 			katzen_country_type = yes
 		}
 	}

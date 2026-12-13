@@ -235,21 +235,21 @@ trait_giga_incandescent = {
         pop_environment_tolerance = 0.05
     }
     triggered_pop_group_modifier = {
-        potential = { planet? = { is_planet_class = pc_katzenland } }
+        potential = { planet = { is_planet_class = pc_katzenland } }
         planet_pops_upkeep_mult = -0.05
     }
 
     # triggered_pop_group_modifier = {
     #     potential = {
-    #         owner? = { has_country_flag = giga_incandescent_unity }
+    #         owner = { has_country_flag = giga_incandescent_unity }
     #     }
     #     planet_jobs_unity_produces_mult = 0.05
     # }
     # #to double the modifier on Irradiated Desert Worlds
     # triggered_pop_group_modifier = {
     #     potential = {
-    #         owner? = { has_country_flag = giga_incandescent_unity }
-    #         planet? = { is_planet_class = pc_katzenland }
+    #         owner = { has_country_flag = giga_incandescent_unity }
+    #         planet = { is_planet_class = pc_katzenland }
     #     }
     #     planet_jobs_unity_produces_mult = 0.05
     # }
@@ -264,14 +264,14 @@ trait_giga_incandescent = {
     # triggered_pop_group_modifier = {
     #     potential = {
     #         fromfrom = { has_country_flag = giga_incandescent_amenities }
-    #         planet? = { is_planet_class = pc_katzenland }
+    #         planet = { is_planet_class = pc_katzenland }
     #     }
     #     pop_amenities_usage_mult = -0.05
     # }
 
     triggered_pop_group_modifier = {
         potential = {
-            owner? = { has_country_flag = giga_incandescent_efficiency }
+            owner = { has_country_flag = giga_incandescent_efficiency }
         }
         key = MOD_POP_BONUS_WORKFORCE_MULT
         pop_bonus_workforce_mult = 0.05
@@ -279,8 +279,8 @@ trait_giga_incandescent = {
     #to double the modifier on Irradiated Desert Worlds
     triggered_pop_group_modifier = {
         potential = {
-            owner? = { has_country_flag = giga_incandescent_efficiency }
-            planet? = { is_planet_class = pc_katzenland }
+            owner = { has_country_flag = giga_incandescent_efficiency }
+            planet = { is_planet_class = pc_katzenland }
         }
         key = MOD_POP_BONUS_WORKFORCE_MULT
         pop_bonus_workforce_mult = 0.05

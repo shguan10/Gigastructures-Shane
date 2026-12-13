@@ -216,7 +216,7 @@ country_event = {
 # this could be done in country_customization, but this is theoretically more compatible and not really expensive
 # *should* be reasonably stable given it's done before other events
 # also sets elysium planet buildings on colonise
-carrier_event = {
+planet_event = {
 	id = giga_mega.003
 	is_triggered_only = yes
 	hide_window = yes
@@ -228,7 +228,7 @@ carrier_event = {
 	immediate = {
 		if = {
 			limit = {
-				has_carrier_flag = has_orbital_elysium
+				has_planet_flag = has_orbital_elysium
 			}
 
 			giga_set_elysium_buildings = yes
@@ -741,7 +741,7 @@ country_event = {
 	}
 }
 
-carrier_event = {
+planet_event = {
 	# need to delay by a day or removing the modifier makes the palace zone and thus the districts setup craps out
 	id = giga_mega.405
 	is_triggered_only = yes
@@ -2928,7 +2928,7 @@ planet_event = {
     is_triggered_only = yes
     hide_window = yes
 	trigger = {
-		has_carrier_flag = has_megastructure
+		has_planet_flag = has_megastructure
 	}
 	immediate = {
 		if = {
@@ -2949,7 +2949,7 @@ planet_event = {
 					remove_megastructure = THIS
 				}
 			}
-			remove_carrier_flag = has_megastructure
+			remove_planet_flag = has_megastructure
 			remove_planet_flag = giga_terraforming_megastructure
 		}
 	}
@@ -2965,7 +2965,7 @@ planet_event = {
 }
 
 #Alderson texture
-carrier_event = {
+planet_event = {
     id = giga_mega.9001
     is_triggered_only = yes
     hide_window = yes
@@ -3109,7 +3109,7 @@ carrier_event = {
 	}
 }
 
-carrier_event = {
+planet_event = {
 	id = giga_mega.9101
 	is_triggered_only = yes
 	hide_window = yes

@@ -24,7 +24,7 @@ country_event = { #Fetch a transport fleet and throw it at an enemy planet in a 
 			limit = {
 				is_colony = yes
 				NOR = {
-					has_carrier_flag = katzen_invasion_target
+					has_planet_flag = katzen_invasion_target
 					has_planet_flag = paluushia #duh
 					has_planet_flag = corrona #2spooky
 				}
@@ -35,7 +35,7 @@ country_event = { #Fetch a transport fleet and throw it at an enemy planet in a 
 						is_hostile = event_target:flusion_primitives_country
 						AND = {
 							is_country_type = primitive
-							space_owner? = {
+							space_owner = {
 								is_country_type = katzenartig_imperium
 							}
 						}
@@ -46,7 +46,7 @@ country_event = { #Fetch a transport fleet and throw it at an enemy planet in a 
 				}
 				solar_system = {
 					any_neighbor_system = {
-						starbase? = {
+						starbase = {
 							owner = { is_country_type = katzenartig_imperium }
 						}
 					}
@@ -62,16 +62,16 @@ country_event = { #Fetch a transport fleet and throw it at an enemy planet in a 
 					}
 				}
 			}
-			set_carrier_flag = katzen_invasion_target
+			set_planet_flag = katzen_invasion_target
 			save_global_event_target_as = katzen_invasion_target
 		}
 		# clear flag on planets Kaiser now owns
 		event_target:flusion_primitives_country = {
 			every_owned_planet = {
 				limit = {
-					has_carrier_flag = katzen_invasion_target
+					has_planet_flag = katzen_invasion_target
 				}
-				remove_carrier_flag = katzen_invasion_target
+				remove_planet_flag = katzen_invasion_target
 			}
 		}
 		# do stuff on invasion target
@@ -90,7 +90,7 @@ country_event = { #Fetch a transport fleet and throw it at an enemy planet in a 
 								is_country_type = primitive
 							}
 							# stop mr kattail invading other people's preftls when he isnt supposed to
-							space_owner? = {
+							space_owner = {
 								is_country_type = katzenartig_imperium
 							}
 						}
@@ -126,7 +126,7 @@ country_event = { #Fetch a transport fleet and throw it at an enemy planet in a 
 				}
 				# if nobody owns planet clear flag, it's a dud
 				else = {
-					remove_carrier_flag = katzen_invasion_target
+					remove_planet_flag = katzen_invasion_target
 				}
 			}
 		}
@@ -134,13 +134,13 @@ country_event = { #Fetch a transport fleet and throw it at an enemy planet in a 
 }
 
 # #recall Kaiser Moon if Flusion is being bombarded - called by on_planet_bombarded
-# carrier_event = {
+# planet_event = {
 # 	id = giga_katzenai.011
 # 	hide_window = yes
 # 	is_triggered_only = yes
 #
 # 	trigger = {
-# 		has_carrier_flag = gigaflusion
+# 		has_planet_flag = gigaflusion
 # 		NOR = {
 # 			has_global_flag = kaiser_moon_recall_cooldown #no cooldown
 # 			has_global_flag = kaiser_moon_thrusters_sabotaged

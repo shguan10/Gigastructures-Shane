@@ -321,7 +321,7 @@ spawn_katzen_submarine_fleet = {
 # rename_planet_arkship_katzen = { #TODO Katzen arkships should be getting their PREFIX
 # 	if = {
 # 		limit = {
-# 			carrier_is_type = ship
+# 			always = no
 # 		}
 # 		set_name = "$katzen_arkship_prefix$$NAME$"
 # 	}
@@ -340,7 +340,7 @@ spawn_katzen_submarine_fleet = {
 # 	}
 # 	if = { #rename all parts of the Arkship to the new name
 # 		limit = {
-# 			carrier_is_type = ship
+# 			always = no
 # 		}
 # 		ship = { set_name = prev }
 # 		fleet = { set_name = prev }
@@ -350,9 +350,9 @@ spawn_katzen_submarine_fleet = {
 rename_colony_katzen = {
 	if = { #rename special planets to certain things or their original Katzen name, just in case
 		limit = {
-			has_carrier_flag = gigaflusion
+			has_planet_flag = gigaflusion
 			has_planet_flag = katzenland
-			has_carrier_flag = giga_eawaf_planet
+			has_planet_flag = giga_eawaf_planet
 			solar_system = { has_star_flag = flusion_system }
 			has_planet_flag = potradus
 			has_planet_flag = nienet
@@ -379,12 +379,12 @@ rename_colony_katzen = {
 			# has_planet_flag = jupitwo1
 			# has_planet_flag = jupitwo2
 			# has_planet_flag = jupitwo3
-			has_carrier_flag = cat_orbital_elysium
+			has_planet_flag = cat_orbital_elysium
 		}
 		random_list = {
 			0 = {
 				set_name = "Flusion"
-				modifier = { add = 1 has_carrier_flag = gigaflusion }
+				modifier = { add = 1 has_planet_flag = gigaflusion }
 			}
 			0 = {
 				set_name = "Katzenland"
@@ -392,7 +392,7 @@ rename_colony_katzen = {
 			}
 			0 = {
 				set_name = "Reitsport-Bei-Krieg"
-				modifier = { add = 1 has_carrier_flag = giga_eawaf_planet }
+				modifier = { add = 1 has_planet_flag = giga_eawaf_planet }
 			}
 			0 = {
 				set_name = "Potradus"
@@ -496,7 +496,7 @@ rename_colony_katzen = {
 			# }
 			0 = {
 				set_name = "Tyaur"
-				modifier = { add = 1 has_carrier_flag = cat_orbital_elysium }
+				modifier = { add = 1 has_planet_flag = cat_orbital_elysium }
 			}
 		}
 	}
@@ -548,7 +548,7 @@ rename_colony_katzen = {
 			}
 			0 = {
 				set_name = "Fliegenhafen"
-				modifier = { add = 5 OR = { is_planet_class = pc_habitable_gas_giant carrier_is_type = ship } }
+				modifier = { add = 5 OR = { is_planet_class = pc_habitable_gas_giant always = no } }
 			}
 			0 = {
 				set_name = "Augedessturm"
@@ -556,11 +556,11 @@ rename_colony_katzen = {
 			}
 			0 = {
 				set_name = "Großbrandenpurr"
-				modifier = { add = 2 has_carrier_flag = katzen_world_forge }
+				modifier = { add = 2 has_planet_flag = katzen_world_forge }
 			}
 			0 = {
 				set_name = "Weltraumkatzhaus"
-				modifier = { add = 5 OR = { is_planet_class = pc_habitat carrier_is_type = ship } }
+				modifier = { add = 5 OR = { is_planet_class = pc_habitat always = no } }
 			}
 			0 = {
 				set_name = "Eispfoteburg"
@@ -676,7 +676,7 @@ rename_colony_katzen = {
 	}
 	if = { #rename all parts of the Arkship to the new name
 		limit = {
-			carrier_is_type = ship
+			always = no
 		}
 		ship = { set_name = prev }
 		fleet = { set_name = prev }
@@ -901,12 +901,12 @@ calculate_system_value_kaiser = {
 
 	if = { #Pops add value - 1 per 100 pops
 		limit = {
-			any_system_planet_colony = {
+			any_system_colony = {
 				is_colony = yes
 				owner = { is_same_value = solar_system.owner }
 			}
 		}
-		every_system_planet_colony = {
+		every_system_colony = {
 			limit = {
 				owner = { is_same_value = solar_system.owner }
 			}
@@ -1462,7 +1462,7 @@ transfer_system_to_kaiser = {
 			owner = event_target:flusion_primitives_country
 		}
 	}
-	every_system_planet_colony = {
+	every_system_colony = {
 		limit = {
 			owner = {
 				NOT = { is_country_type = primitive }
@@ -2497,7 +2497,7 @@ create_solakia = {
 		starbase = {
 			set_owner = event_target:solakia
 		}
-		every_system_planet_colony = { #claim all other habitable planets in system
+		every_system_colony = { #claim all other habitable planets in system
 			limit = {
 				is_capital = no
 				owner = {
@@ -2625,7 +2625,7 @@ create_laurandar = {
 		starbase = {
 			set_owner = event_target:laurandar
 		}
-		every_system_planet_colony = { #claim all other habitable planets in system
+		every_system_colony = { #claim all other habitable planets in system
 			limit = {
 				is_capital = no
 				owner = {
@@ -2748,7 +2748,7 @@ create_kronk = {
 		starbase = {
 			set_owner = event_target:kronkcountry
 		}
-		every_system_planet_colony = { #claim all other habitable planets in system
+		every_system_colony = { #claim all other habitable planets in system
 			limit = {
 				is_capital = no
 				owner = {
@@ -2982,7 +2982,7 @@ create_katzen_splinter_state = {
 		remove_star_flag = splinter_state_claim
 	}
 	solar_system = { #claim all other habitable planets in system
-		every_system_planet_colony = {
+		every_system_colony = {
 			limit = {
 				is_capital = no
 				owner = {
@@ -3492,43 +3492,43 @@ giga_make_flusio_arcology = {
 	#save correct deposits
 	if = {
 		limit = { has_deposit = d_katlantropa_project }
-		set_carrier_flag = had_d_katlantropa_project
+		set_planet_flag = had_d_katlantropa_project
 	}
 	if = {
 		limit = { has_deposit = d_katlantropa_project_wreck }
-		set_carrier_flag = had_d_katlantropa_project_wreck
+		set_planet_flag = had_d_katlantropa_project_wreck
 	}
 	if = {
 		limit = { has_deposit = d_solaktropa_project }
-		set_carrier_flag = had_d_solaktropa_project
+		set_planet_flag = had_d_solaktropa_project
 	}
 	if = {
 		limit = { has_deposit = d_solaktropa_project_wreck }
-		set_carrier_flag = had_d_solaktropa_project_wreck
+		set_planet_flag = had_d_solaktropa_project_wreck
 	}
 
 	clear_deposits = yes #clear deposits to declutter deposits list of natural deposits
 
 	#restore saved deposits
 	if = {
-		limit = { has_carrier_flag = had_d_katlantropa_project }
+		limit = { has_planet_flag = had_d_katlantropa_project }
 		add_deposit = d_katlantropa_project
-		remove_carrier_flag = had_d_katlantropa_project
+		remove_planet_flag = had_d_katlantropa_project
 	}
 	if = {
-		limit = { has_carrier_flag = had_d_katlantropa_project_wreck }
+		limit = { has_planet_flag = had_d_katlantropa_project_wreck }
 		add_deposit = d_katlantropa_project_wreck
-		remove_carrier_flag = had_d_katlantropa_project_wreck
+		remove_planet_flag = had_d_katlantropa_project_wreck
 	}
 	if = {
-		limit = { has_carrier_flag = had_d_solaktropa_project }
+		limit = { has_planet_flag = had_d_solaktropa_project }
 		add_deposit = d_solaktropa_project
-		remove_carrier_flag = had_d_solaktropa_project
+		remove_planet_flag = had_d_solaktropa_project
 	}
 	if = {
-		limit = { has_carrier_flag = had_d_solaktropa_project_wreck }
+		limit = { has_planet_flag = had_d_solaktropa_project_wreck }
 		add_deposit = d_solaktropa_project_wreck
-		remove_carrier_flag = had_d_solaktropa_project_wreck
+		remove_planet_flag = had_d_solaktropa_project_wreck
 	}
 
 	add_deposit = d_flusion_katown_central

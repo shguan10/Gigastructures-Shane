@@ -357,7 +357,7 @@ country_event = {
 
 # Change blacklist in embracing the worm event
 namespace = akx
-carrier_event = {
+planet_event = {
 	id = akx.10020
 	title = akx.10020.name
 	desc = akx.10020.desc
@@ -641,7 +641,7 @@ ship_event = {
 
 # Change blacklist in relentless industrialists event
 namespace = toxoids
-carrier_event = {
+planet_event = {
 	id = toxoids.1
 	is_triggered_only = yes
 	hide_window = yes
@@ -735,7 +735,7 @@ carrier_event = {
 						owner = { has_country_flag = relentless_industrialists_situation_happened }
 					}
 				}
-				carrier_event = { id = toxoids.5 days = 15 random = 180 }
+				planet_event = { id = toxoids.5 days = 15 random = 180 }
 			}
 			else = {
 				change_pc = pc_nuked
@@ -910,7 +910,7 @@ country_event = { # To infinity and beyond the event horizon
 					has_star_flag = terminal_egress
 					has_star_flag = guardians_horror_system
 					any_system_planet = {
-						has_carrier_flag = black_hole_horror
+						has_planet_flag = black_hole_horror
 					}
 					is_capital_or_nomadic_capital_system = {
 						NOMAD = root
@@ -964,7 +964,7 @@ country_event = { # To infinity and beyond the event horizon
 				OR = {
 					has_star_flag = guardians_horror_system
 					any_system_planet = {
-						has_carrier_flag = black_hole_horror
+						has_planet_flag = black_hole_horror
 					}
 				}
 			}
@@ -1375,7 +1375,7 @@ country_event = {
 	trigger = {
 		is_fallen_empire = no
 		has_active_tradition = tr_virtuality_finish
-		any_owned_colony = {
+		any_owned_planet = {
 			is_under_colonization = no
 			giga_exclude_planet_from_virtual_growth = no # EDITED HERE
 			free_jobs > 0
@@ -1393,7 +1393,7 @@ country_event = {
 	}
 
 	immediate = {
-		random_owned_colony = {
+		random_owned_planet = {
 			limit = {
 				is_under_colonization = no
 				giga_exclude_planet_from_virtual_growth = no # EDITED HERE
@@ -1409,7 +1409,7 @@ country_event = {
 					}
 				}
 			}
-			carrier_event = { id = cybernetics.2027 days = 1 }
+			planet_event = { id = cybernetics.2027 days = 1 }
 		}
 	}
 }
@@ -1419,7 +1419,7 @@ country_event = {
 ### on_building_complete, on_building_upgraded, on_building_demolished,
 ### on_building_downgraded, on_building_replaced
 ### on_district_complete, on_district_demolished
-carrier_event = {
+planet_event = {
 	id = cybernetics.2026
 	hide_window = yes
 
@@ -1437,13 +1437,13 @@ carrier_event = {
 	}
 
 	immediate = {
-		carrier_event = { id = cybernetics.2027 days = 1 }
+		planet_event = { id = cybernetics.2027 days = 1 }
 	}
 }
 
 ### Create the Unemployed
 ### Fired by cybernetics.2025 and cybernetics.2026
-carrier_event = {
+planet_event = {
 	id = cybernetics.2027
 	hide_window = yes
 

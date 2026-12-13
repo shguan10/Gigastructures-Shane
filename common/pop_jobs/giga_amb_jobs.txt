@@ -124,7 +124,7 @@ giga_megaengineer_drone = {
 		}
 		swap_type = {
 			trigger = {
-				owner? = { is_wilderness_empire = yes }
+				owner = { is_wilderness_empire = yes }
 			}
 			name = giga_megaengineer_drone_wilderness
 			desc = giga_megaengineer_drone_wilderness_desc
@@ -198,7 +198,7 @@ giga_megaengineering_overseer_drone = {
 		}
 		swap_type = {
 			trigger = {
-				owner? = { is_wilderness_empire = yes }
+				owner = { is_wilderness_empire = yes }
 			}
 			name = giga_megaengineering_overseer_drone_wilderness
 			desc = giga_megaengineering_overseer_drone_wilderness_desc
@@ -479,7 +479,7 @@ giga_supertensiles_extractor_drone = {
 		}
 		swap_type = {
 			trigger = {
-				owner? = { is_wilderness_empire = yes }
+				owner = { is_wilderness_empire = yes }
 			}
 			name = giga_supertensiles_extractor_drone_wilderness
 			desc = giga_supertensiles_extractor_drone_wilderness_desc

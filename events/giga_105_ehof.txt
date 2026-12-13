@@ -8,10 +8,10 @@ ship_event = {
 	hide_window = yes
 	is_triggered_only = yes
 	trigger = {
-		controller? = {
+		controller = {
 			is_same_value = solar_system.starbase.controller
 		}
-		solar_system? = {
+		solar_system = {
 			has_star_flag = ehof_megastructure_system@root.controller
 		}
 		fleet = {
@@ -159,10 +159,10 @@ fleet_event = {
 	hide_window = yes
 	is_triggered_only = yes
 	trigger = {
-		controller? = {
+		controller = {
 			is_same_value = solar_system.starbase.controller
 		}
-		solar_system? = {
+		solar_system = {
 			has_star_flag = ehof_megastructure_system@root.controller
 		}
 		can_use_ehof = yes
@@ -320,7 +320,7 @@ fleet_event = {
 		any_owned_ship = {
 			has_ship_flag = ehof_already_counted
 		}
-		solar_system? = {
+		solar_system = {
 			NOT = {
 				has_star_flag = ehof_megastructure_system@root.controller
 			}
@@ -1307,7 +1307,7 @@ country_event = {
 					is_capital_system = no
 					OR = {
 						NOT = { exists = owner }
-						owner? = {
+						owner = {
 							giga_is_standard_country_type = yes
 						}
 					}
@@ -1343,7 +1343,7 @@ country_event = {
 					is_capital_system = no
 					OR = {
 						NOT = { exists = owner }
-						owner? = {
+						owner = {
 							giga_is_standard_country_type = yes
 						}
 					}
@@ -1587,7 +1587,7 @@ fleet_event = {
 				OR = { #nomadic AI shouldn't inexplicably explode planets in player-owned systems
 					owner = { is_nomadic = no }
 					NOT = { exists = space_owner }
-					space_owner? = { is_ai = yes }
+					space_owner = { is_ai = yes }
 				}
 			}
 			fromfrom.planet = {
@@ -2052,8 +2052,8 @@ ship_event = {
 	hide_window = yes
 	is_triggered_only = yes
 	trigger = {
-		controller? = { ehof_default_country = yes }
-		from? = {
+		controller = { ehof_default_country = yes }
+		from = {
 			NOR = {
 				has_star_flag = empire_has_visited_anyone
 				has_star_flag = empire_has_visited@root.controller
@@ -2085,7 +2085,7 @@ country_event = {
 			any_fleet_in_system = {
 				can_use_ehof = yes
 				is_mobile = yes
-				controller? = {
+				controller = {
 					is_same_value = root
 				}
 			}
@@ -2131,7 +2131,7 @@ country_event = {
 				any_fleet_in_system = {
 					can_use_ehof = yes
 					is_mobile = yes
-					controller? = {
+					controller = {
 						is_same_value = root
 					}
 				}
@@ -2152,7 +2152,7 @@ fleet_event = {
 	is_triggered_only = yes
 
 	trigger = {
-		# owner? = {
+		# owner = {
 		# 	NOR = {
 		# 		has_country_flag = ehof_can_activate
 		# 		has_country_flag = ehof_can_deactivate
@@ -2168,7 +2168,7 @@ fleet_event = {
 			}
 		}
 		is_arkship_fleet = yes
-		starbase? = {
+		starbase = {
 			has_starbase_module = giga_arkship_ehof
 		}
 		from = { #from = system entered
@@ -2209,7 +2209,7 @@ fleet_event = {
 	is_triggered_only = yes
 
 	trigger = {
-		# owner? = {
+		# owner = {
 		# 	NOR = {
 		# 		has_country_flag = ehof_can_activate
 		# 		has_country_flag = ehof_can_deactivate
@@ -2224,7 +2224,7 @@ fleet_event = {
 				has_country_flag = ehof_activated
 			}
 		}
-		solar_system? = { #technically this could trigger in a hyperlane so it gets an "exists" check
+		solar_system = { #technically this could trigger in a hyperlane so it gets an "exists" check
 			giga_nomad_ehof_eligible_system = yes
 		}
 	}
@@ -2263,7 +2263,7 @@ fleet_event = {
 
 	trigger = {
 		is_arkship_fleet = yes
-		starbase? = {
+		starbase = {
 			has_starbase_module = giga_arkship_ehof
 		}
 		from = { #from = system departed
@@ -4579,7 +4579,7 @@ fleet_event = {
     immediate = { controller = { set_country_flag = primordial_pillar_encountered } }
 
     trigger = {
-		controller? = {
+		controller = {
 			NOR = {
 				has_country_flag = primordial_pillar_encountered
 				has_origin = origin_incohesive
@@ -4605,7 +4605,7 @@ fleet_event = {
     immediate = { controller = { set_country_flag = primordial_pillar_encountered } }
 
     trigger = {
-		controller? = {
+		controller = {
 			NOR = {
 				has_country_flag = primordial_pillar_encountered
 				has_origin = origin_incohesive
@@ -4628,7 +4628,7 @@ ship_event = {
 	is_triggered_only = yes
 
 	trigger = {
-		owner? = { NOT = { has_country_flag = explored_ruined_ehof } }
+		owner = { NOT = { has_country_flag = explored_ruined_ehof } }
 		solar_system = { has_megastructure = ehof_megastructure_ruined_origin }
 	}
 

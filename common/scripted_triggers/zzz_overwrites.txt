@@ -1,8 +1,8 @@
 # doesnt exist in vanilla
 planet_has_no_megastructure = {
 	NOR = {
-		has_carrier_flag = megastructure
-		has_carrier_flag = has_megastructure
+		has_planet_flag = megastructure
+		has_planet_flag = has_megastructure
 		solar_system = { has_star_flag = ring_world_built }
 		giga_habitable_structure = yes
 	}
@@ -2215,7 +2215,7 @@ uses_habitat_capitals = {
 		giga_uses_habitat_capitals = yes
 
 		#misc compat
-		has_carrier_flag = giga_habitat_capital_compat
+		has_planet_flag = giga_habitat_capital_compat
 	}
 }
 
@@ -2297,7 +2297,7 @@ farmer_is_angler_trigger = {
 		# Vanilla Trigger
 		AND = {
 			hidden_trigger = {
-				owner? = { is_anglers_empire = yes }
+				owner = { is_anglers_empire = yes }
 			}
 			is_wet = yes
 		}
@@ -2310,7 +2310,7 @@ artisan_is_pearl_diver_trigger = {
 		# Vanilla Trigger
 		AND = {
 			hidden_trigger = {
-				owner? = { is_anglers_empire = yes }
+				owner = { is_anglers_empire = yes }
 			}
 			is_wet = yes
 		}

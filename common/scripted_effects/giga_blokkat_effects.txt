@@ -22,7 +22,7 @@ blokkat_harvest_system = {
 				planet_event = { id = giga_qso.111 }
 			}
 			if = {
-				limit = { has_carrier_flag = machine_lair }
+				limit = { has_planet_flag = machine_lair }
 				planet_event = { id = giga_qso.113 }
 			}
 			if = {
@@ -37,7 +37,7 @@ blokkat_harvest_system = {
 			owner = { is_ai = no }
 		}
 		set_planet_flag = blokkat_dont_delete_yet
-		carrier_event = { id = giga_blokkat.1023 }
+		planet_event = { id = giga_blokkat.1023 }
 	}
 	if = {
 		limit = {
@@ -100,12 +100,12 @@ blokkat_harvest_system = {
 	}
 	every_system_planet = {
 		if = {
-			limit = { has_carrier_flag = megastructure }
-			remove_carrier_flag = megastructure
+			limit = { has_planet_flag = megastructure }
+			remove_planet_flag = megastructure
 		}
 		if = {
-			limit = { has_carrier_flag = has_megastructure }
-			remove_carrier_flag = has_megastructure
+			limit = { has_planet_flag = has_megastructure }
+			remove_planet_flag = has_megastructure
 		}
 	}
 	system_event = { id = giga_blokkat.7007 days = 30 }
@@ -177,7 +177,7 @@ blokkat_gather_stragglers = {
 	event_target:blokkat_country = {
 		every_owned_fleet = {
 			limit = {
-				solar_system? = { NOT = { is_same_value = event_target:current_blokkat_mothership_system } }
+				solar_system = { NOT = { is_same_value = event_target:current_blokkat_mothership_system } }
 				NOT = { has_fleet_flag = blokkat_scout_fleet }
 			}
 			every_owned_ship = {
@@ -220,9 +220,9 @@ blokkat_gather_stragglers = {
 
 blokkat_harvest_system_mothership = {
 	optimize_memory
-	every_system_planet_colony = {
+	every_system_colony = {
 		limit = { owner = { is_ai = no } }
-		carrier_event = { id = giga_blokkat.1023 }
+		planet_event = { id = giga_blokkat.1023 }
 		set_planet_flag = blokkat_dont_delete_yet
 	}
 	if = {
@@ -247,7 +247,7 @@ blokkat_harvest_system_mothership = {
 				planet_event = { id = giga_qso.111 }
 			}
 			if = {
-				limit = { has_carrier_flag = machine_lair }
+				limit = { has_planet_flag = machine_lair }
 				planet_event = { id = giga_qso.113 }
 			}
 			if = {
@@ -308,12 +308,12 @@ blokkat_harvest_system_mothership = {
 	}
 	every_system_planet = {
 		if = {
-			limit = { has_carrier_flag = megastructure }
-			remove_carrier_flag = megastructure
+			limit = { has_planet_flag = megastructure }
+			remove_planet_flag = megastructure
 		}
 		if = {
-			limit = { has_carrier_flag = has_megastructure }
-			remove_carrier_flag = has_megastructure
+			limit = { has_planet_flag = has_megastructure }
+			remove_planet_flag = has_megastructure
 		}
 	}
 	system_event = { id = giga_blokkat.7003 days = 30 }
@@ -2012,7 +2012,7 @@ blokkat_harvest_system_player = {
 			planet_event = { id = giga_qso.111 }
 		}
 		every_system_planet = {
-			limit = { has_carrier_flag = machine_lair }
+			limit = { has_planet_flag = machine_lair }
 			planet_event = { id = giga_qso.113 }
 		}
 		every_system_planet = {
@@ -2026,7 +2026,7 @@ blokkat_harvest_system_player = {
 			owner = { is_ai = no }
 		}
 		set_planet_flag = blokkat_dont_delete_yet
-		carrier_event = { id = giga_blokkat.1023 }
+		planet_event = { id = giga_blokkat.1023 }
 	}
 	if = {
 		limit = {
@@ -2081,12 +2081,12 @@ blokkat_harvest_system_player = {
 	set_asteroid_belt = { radius = 0 }
 	every_system_planet = {
 		if = {
-			limit = { has_carrier_flag = megastructure }
-			remove_carrier_flag = megastructure
+			limit = { has_planet_flag = megastructure }
+			remove_planet_flag = megastructure
 		}
 		if = {
-			limit = { has_carrier_flag = has_megastructure }
-			remove_carrier_flag = has_megastructure
+			limit = { has_planet_flag = has_megastructure }
+			remove_planet_flag = has_megastructure
 		}
 	}
 	system_event = { id = giga_blokkat.7007 days = 30 }

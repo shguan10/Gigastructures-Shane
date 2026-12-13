@@ -85,7 +85,7 @@ country_event = {
 					giga_planetary_computer = yes
 					set_planet_size = 20
 					set_planet_flag = giga_planetary_computer
-					set_carrier_flag = giga_rogue_ai_planetary_computer
+					set_planet_flag = giga_rogue_ai_planetary_computer
 					set_planet_flag = giga_planet_mega
 					create_fleet = {
 						name = "Firewall Protocol"
@@ -178,7 +178,7 @@ ship_event = {
 }
 
 #When PCC is colonised
-carrier_event = {
+planet_event = {
 	id = giga_flavor_systems.1100
 	title = "giga_flavor_systems.1100.name"
 	desc = "giga_flavor_systems.1100.desc"
@@ -189,12 +189,12 @@ carrier_event = {
 
 	trigger = {
 		is_planet_class = pc_giga_planetary_computer
-		has_carrier_flag = giga_rogue_ai_planetary_computer
-		NOT = { has_carrier_flag = giga_rogue_ai_planetary_computer_colonized }
+		has_planet_flag = giga_rogue_ai_planetary_computer
+		NOT = { has_planet_flag = giga_rogue_ai_planetary_computer_colonized }
 	}
 
 	immediate = {
-		set_carrier_flag = giga_rogue_ai_planetary_computer_colonized
+		set_planet_flag = giga_rogue_ai_planetary_computer_colonized
 		planet_event = { id = giga_flavor_systems.1103 days = 500 random = 360 }
 		planet_event = { id = giga_flavor_systems.1106 days = 30 }
 	}

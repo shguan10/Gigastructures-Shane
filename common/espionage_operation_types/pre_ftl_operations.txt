@@ -89,7 +89,7 @@ operation_increase_awareness = {
 						solar_system = {
 							any_starbase_in_system = {
 								is_waystation_starbase = yes
-								owner? = { is_same_value = root.owner }
+								owner = { is_same_value = root.owner }
 							}
 						}
 					}
@@ -113,7 +113,7 @@ operation_increase_awareness = {
 							solar_system = {
 								any_starbase_in_system = {
 									is_waystation_starbase = yes
-									owner? = { is_same_value = root.owner }
+									owner = { is_same_value = root.owner }
 								}
 							}
 						}
@@ -231,7 +231,7 @@ operation_spread_disinformation = {
 						solar_system = {
 							any_starbase_in_system = {
 								is_waystation_starbase = yes
-								owner? = { is_same_value = root.owner }
+								owner = { is_same_value = root.owner }
 							}
 						}
 					}
@@ -257,7 +257,7 @@ operation_spread_disinformation = {
 							solar_system = {
 								any_starbase_in_system = {
 									is_waystation_starbase = yes
-									owner? = { is_same_value = root.owner }
+									owner = { is_same_value = root.owner }
 								}
 							}
 						}
@@ -381,7 +381,7 @@ operation_plant_advanced_knowledge = {
 						solar_system = {
 							any_starbase_in_system = {
 								is_waystation_starbase = yes
-								owner? = { is_same_value = root.owner }
+								owner = { is_same_value = root.owner }
 							}
 						}
 					}
@@ -412,7 +412,7 @@ operation_plant_advanced_knowledge = {
 							solar_system = {
 								any_starbase_in_system = {
 									is_waystation_starbase = yes
-									owner? = { is_same_value = root.owner }
+									owner = { is_same_value = root.owner }
 								}
 							}
 						}
@@ -522,7 +522,7 @@ operation_indoctrinate_society = {
 						solar_system = {
 							any_starbase_in_system = {
 								is_waystation_starbase = yes
-								owner? = { is_same_value = root.owner }
+								owner = { is_same_value = root.owner }
 							}
 						}
 					}
@@ -561,7 +561,7 @@ operation_indoctrinate_society = {
 							solar_system = {
 								any_starbase_in_system = {
 									is_waystation_starbase = yes
-									owner? = { is_same_value = root.owner }
+									owner = { is_same_value = root.owner }
 								}
 							}
 						}
@@ -681,7 +681,7 @@ operation_infiltrate_government = {
 						solar_system = {
 							any_starbase_in_system = {
 								is_waystation_starbase = yes
-								owner? = { is_same_value = root.owner }
+								owner = { is_same_value = root.owner }
 							}
 						}
 					}
@@ -717,7 +717,7 @@ operation_infiltrate_government = {
 							solar_system = {
 								any_starbase_in_system = {
 									is_waystation_starbase = yes
-									owner? = { is_same_value = root.owner }
+									owner = { is_same_value = root.owner }
 								}
 							}
 						}
@@ -831,7 +831,7 @@ operation_infiltrate_hive = {
 						solar_system = {
 							any_starbase_in_system = {
 								is_waystation_starbase = yes
-								owner? = { is_same_value = root.owner }
+								owner = { is_same_value = root.owner }
 							}
 						}
 					}
@@ -866,7 +866,7 @@ operation_infiltrate_hive = {
 							solar_system = {
 								any_starbase_in_system = {
 									is_waystation_starbase = yes
-									owner? = { is_same_value = root.owner }
+									owner = { is_same_value = root.owner }
 								}
 							}
 						}
