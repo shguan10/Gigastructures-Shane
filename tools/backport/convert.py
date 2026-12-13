@@ -242,12 +242,13 @@ def restore_4_0_era_files():
 # With Giga loaded, Giga's wonder megastructures (zz_e_*.txt) replace Enigmatic's whatever the mod
 # order, and Giga caps them itself (menu setting, whose "repeatable" option is Giga's own repeatable
 # tech). Shane (2026-12-12): use Giga's version. So the wonder techs go back to vanilla's one-time
-# definitions, which load after Enigmatic's (its file is 00_megastructures.txt) and win by key, as
-# Giga's own zz_giga_tech_overwrites.txt does. Without Enigmatic they are plain vanilla.
+# definitions. Technologies are first-loaded-wins in 4.0.23 (error.log "Duplicate technology", and
+# the later definition's `potential` is a "Duplicate trigger"), so the file must sort before
+# Enigmatic's 00_megastructures.txt. Without Enigmatic they are plain vanilla.
 WONDER_TECHS = ["tech_science_nexus", "tech_sentry_array", "tech_strategic_coordination",
                 "tech_interstellar_assembly", "tech_mega_art", "tech_dyson_sphere",
                 "tech_matter_decompressor", "tech_mega_shipyard"]
-WONDER_TECHS_FILE = "common/technology/zzz_backport_enigmatic_wonder_techs.txt"
+WONDER_TECHS_FILE = "common/technology/000_backport_enigmatic_wonder_techs.txt"
 
 
 def write_wonder_techs():
