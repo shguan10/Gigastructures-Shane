@@ -257,7 +257,7 @@
     giga_is_volcanic = {
         optimize_memory
         OR = {
-            is_planet_class = pc_volcanic
+            always = no
         }
     }
 

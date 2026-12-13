@@ -18,11 +18,11 @@ has_psi_corps_tradition = { has_tradition = tr_psionics_psi_corps }
 has_defender_of_the_galaxy_ap = { has_ascension_perk = ap_defender_of_the_galaxy }
 has_any_chosen_one_leader_trait = { has_chosen_one_leader_trait = yes }
 has_covenant_with_end_of_the_cycle = { has_modifier = covenant_end_of_the_cycle }
-has_covenant_with_the_eater_of_worlds = { has_modifier = covenant_the_eater_of_worlds }
-has_covenant_with_the_instrument_of_desire = { has_modifier = covenant_the_instrument_of_desire }
+has_covenant_with_the_eater_of_worlds = { has_modifier = covenant_eater_of_worlds }
+has_covenant_with_the_instrument_of_desire = { has_modifier = covenant_instrument_of_desire }
 has_covenant_with_whisperers_in_the_void = { has_modifier = covenant_whisperers_in_the_void }
-has_covenant_with_the_composer_of_strands = { has_modifier = covenant_the_composer_of_strands }
-has_covenant_with_the_cradle_of_souls = { has_modifier = covenant_the_cradle_of_souls }
+has_covenant_with_the_composer_of_strands = { has_modifier = covenant_composer_of_strands }
+has_covenant_with_the_cradle_of_souls = { always = no }
 has_megacorp_dlc = { has_megacorp = yes }
 is_capital_or_nomadic_capital_system = { is_capital_system = yes }
 is_nomadic = { always = no }

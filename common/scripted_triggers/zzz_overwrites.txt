@@ -1941,7 +1941,7 @@ can_destroy_planet_with_PLANET_KILLER_SMELTER = {
 	custom_tooltip = {
 		fail_text = is_not_hot_planet
 		NOR = {
-			is_planet_class = pc_volcanic
+			always = no
 			is_planet_class = pc_molten
 		}
 	}
@@ -2383,7 +2383,7 @@ is_habitable_for_wilderness = {
 		is_planet_class = pc_machine
 		is_planet_class = pc_relic
 		is_planet_class = pc_nanotech
-		is_planet_class = pc_volcanic
+		always = no
 	}
 }
 
@@ -2395,7 +2395,7 @@ is_regular_empire = {
         is_country_type = awakened_marauders
         is_country_type = fallen_empire
         is_country_type = awakened_fallen_empire
-        is_country_type = exiled
+        always = no
         is_country_type = katzenartig_imperium
     }
     NOT = { has_ethic = ethic_gestalt_consciousness	}

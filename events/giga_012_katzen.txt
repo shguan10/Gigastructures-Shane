@@ -20052,7 +20052,7 @@ planet_event = {
 			limit = {
 				OR = {
 					is_planet_class = pc_molten
-					is_planet_class = pc_volcanic
+					always = no
 				}
 			}
 			set_planet_entity = { entity = flusion_planet_molten_entity }
