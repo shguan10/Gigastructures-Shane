@@ -1,32 +1,19 @@
 @tab_height = -42
-@fleet_info_area_h = 105
 
 guiTypes = {
-	## DEMOGRAPHICS SIZES ##
-	positionType = {
-		name = "demographics_species_size"
-		position = { x = 530 y = 59 }
-	}
-
-	positionType = {
-		name = "demographics_category_size"
-		position = { x = 530 y = 40 }
-	}
-	########################
-
 	positionType = {
 		name = "pop_category_base_size"
-		position = { x = 1129 y = 128 }
+		position = { x = 817 y = 128 }
 	}
 
 	positionType = {
 		name = "pop_category_base_collapsed_size"
-		position = { x = 1129 y = 35 }
+		position = { x = 817 y = 35 }
 	}
 
 	positionType = {
 		name = "pop_category_job_size"
-		position = { x = 1111 y = 118 }
+		position = { x = 799 y = 122 }
 	}
 
 	positionType = {
@@ -52,15 +39,6 @@ guiTypes = {
 	positionType = {
 		name = "pop_job_details_spacing"
 		position = { x = 0 y = 5 }		# only the y spacing is used
-	}
-
-	positionType = {
-		name = "orbiting_army_entry_ground_combat_size"
-		position = { x = 294 y = 55 }
-	}
-	positionType = {
-		name = "orbiting_army_entry_button_size_offset"
-		position = { x = 2 y = 2 }
 	}
 
 	### PLANET MODIFIERS
@@ -92,139 +70,11 @@ guiTypes = {
 	}
 
 	containerWindowType = {
-		name = "arkship_build_queue_entry"
-		size = { width = 300 height = 55 }
-
-		background = {
-			name = "planet_view_module_spaceport_buildqueue_entry_background"
-			spriteType = "GFX_dark_area_cut"
-			clicksound = "back_click"
-		}
-
-		instantTextBoxType = {
-			name = "title"
-			font = "cg_16b"
-			text = ""
-			position = { x = 7 y = 2 }
-			maxWidth = 190
-			maxHeight = 20
-			fixedSize = yes
-			format = left
-			alwaysTransparent = no
-		}
-
-		instantTextBoxType = {
-			name = "time"
-			font = "cg_16b"
-			text = ""
-			position = { x = 5 y = 19 }
-			maxWidth = 60
-			maxHeight = 20
-			fixedSize = yes
-			format = left
-		}
-
-		iconType = {
-			name = "progressbar"
-			spriteType = "GFX_queue_progressbar_260"
-			position = { x = 5 y = 39 }
-			alwaysTransparent = yes
-		}
-
-		instantTextBoxType = {
-			name = "name"
-			font = "cg_16b"
-			text = ""
-			position = { x = 68 y = 19 }
-			maxWidth = 140
-			maxHeight = 20
-			fixedSize = yes
-			format = left
-			alwaysTransparent = yes
-			text_color_code = "E"
-		}
-
-		buttonType = {
-			name = "background"
-			quadTextureSprite = "GFX_list_hover"
-			position = { x = -4 y = -4 }
-			clicksound = "click_outliner"
-			oversound = no_sound
-		}
-		buttonType = {
-			name = "cancel_button"
-			position = { x = -1 y = -1 }
-			size = { x = 295 y = 56 }
-			quadTextureSprite = "GFX_button_light"
-			clicksound = "back_click"
-		}
-
-		buttonType = {
-			name = "priority_upwards"
-			quadTextureSprite = "GFX_button_up"
-			position = { x = 265 y = 0 }
-			buttonFont = "cg_16b"
-			clicksound = "increment_click"
-		}
-
-		buttonType = {
-			name = "priority_downwards"
-			quadTextureSprite = "GFX_button_down"
-			position = { x = 265 y = 26 }
-			buttonFont = "cg_16b"
-			clicksound = "decrement_click"
-		}
-	}
-
-	containerWindowType = {
-		name = "arkship_side_view"
-		position = { x = 1165 y = 10 }
-		size = { width = 360 height = 630 }
-
-		background = {
-			name = "planet_view_spaceport_construction_panel_background"
-			quadTextureSprite = "GFX_plain_bg_tile"
-		}
-
-		instantTextBoxType = {
-			name = "title"
-			font = "malgun_goth_24"
-			text = "hello"
-			position = { x = 12 y = 12 }
-			maxWidth = 340
-			maxHeight = 20
-			fixedSize = yes
-			orientation = "UPPER_LEFT"
-			#text_color_code = "E"
-			format = CENTER
-		}
-
-		buttonType = {
-			name = "close"
-			quadTextureSprite = "GFX_close"
-			position = { x = -40 y = 2 }
-			orientation = upper_right
-			pdx_tooltip = "CLOSE_TITLE"
-			clicksound = "back_click"
-		}
-
-		smoothListboxType = {
-			name = "entries_list"
-			position = { x = 9 y = 53 }
-			size = { x = 340 y = 575 }
-			background = "GFX_tiles_dark_area_cut_8"
-
-			scrollbarType = "standardlistbox_slider"
-			spacing = 3
-		}
-	}
-
-	containerWindowType = {
 		name = "planet_view"
 		orientation = upper_left
-		size = { width = 1162 height = 680 }
+		size = { width = 850 height = 680 }
 		moveable = yes
-		position = { x = 100 y = 100 }
+		position = { x = 300 y = 200 }
 		clipping = no
 
 		if_scaled_resolution = {
@@ -246,8 +96,8 @@ guiTypes = {
 
 		containerWindowType = {
 			name = "planet_view_bg"
-			size = { width = 850 height = 631 }
-			position = { x = 0 y = -9 }
+			size = { width = 850 height = 613 }
+			position = { x = 0 y = 9 }
 
 			background = {
 				name = "planet_bg"
@@ -272,7 +122,8 @@ guiTypes = {
 				buttonType = {
 					name = "portrait"
 					spriteType = "GFX_portrait_planet"
-					position = { x = 45 y = -146 }  # Used to Move Planet Background
+					position = { x = 61 y = -140 }  # Used to Move Planet Background
+					scale = 1.40
 					alwaystransparent = yes
 					orientation = upper_left
 				}
@@ -303,7 +154,7 @@ guiTypes = {
 				position = { x = -14 y = -37 }
 				size = { width = 189 height = 116 }
 
-				background = {
+			    background = {
 					name = "leader_background"
 					spriteType = "GFX_tiled_window_transparent"
 					alwaysTransparent = yes
@@ -322,17 +173,6 @@ guiTypes = {
 				}
 			}
 
-			containerWindowType = {
-				name = "arkship_planet_top_bar"
-				position = { x = -14 y = -47 }
-
-				background = {
-					name = "arkship_planet_top_bar"
-					spriteType = "GFX_arkship_banner"
-					alwaystransparent = yes
-				}
-			}
-
 			buttonType = {
 				name = "flag"
 				quadTextureSprite = "GFX_empire_flag_64"
@@ -341,52 +181,6 @@ guiTypes = {
 		}
 
 		# Header
-
-		# Arkship Header Part
-		containerWindowType = {
-			name = "arkship_portrait_window"
-			size = { width = 840 height = 250 }
-			position = { x = 14 y = 47 }
-
-			containerWindowType = {
-				name = "arkship_blueprint_background"
-				size = { width = 850 height = 594 }
-				position = { x = -14 y = 0 }
-				clipping = yes
-
-				iconType = {
-					name = "blueprint"
-					spriteType = "GFX_arkship_blueprint_background"
-					alwaysTransparent = no
-					position = { x = 0 y = -40 }
-				}
-			}
-
-			iconType = {
-				name = "arkship_header_background"
-				spriteType = "GFX_arkship_planetview_header_civilian"
-				position = { x = -14 y = -37 }
-				alwaysTransparent = yes
-			}
-
-			containerWindowType = {
-				name = "planet_top_bar"
-				position = { x = -14 y = -47 }
-
-				background = {
-					name = "planet_top_bar"
-					spriteType = "GFX_arkship_banner"
-					alwaystransparent = yes
-				}
-			}
-
-			buttonType = {
-				name = "flag"
-				quadTextureSprite = "GFX_empire_flag_64"
-				position = { x = -11 y = -47 }
-			}
-		}
-
 		buttonType = {
 			name = "colony_rename_button"
 			quadTextureSprite = "gfx_transparency_button"
@@ -407,30 +201,10 @@ guiTypes = {
 			alwaysTransparent = yes
 		}
 
-		buttonType = {
-			name = "arkship_focus_on"
-			position = { x = 307 y = 10 }
-			quadTextureSprite = "GFX_button_open_fleet_arkship"
-			pdx_tooltip = "FOCUS_ON_FLEET"
-		}
-
-		# Constant side panel
-		containerWindowType = {
-			name = "side_bar_window_always_open"
-			position = { x = 850 y = 10 }
-			size = { width = 312 height = 631 }
-
-			background = {
-				name = "planet_view_spaceport_construction_panel_background"
-				quadTextureSprite = "GFX_plain_bg_tile"
-				alwaysTransparent = yes
-			}
-		}
-
 		# Header Buttons
 		containerWindowType = {
 			name = "header_actions"
-			position = { x = 877 y = 12 }
+			position = { x = 565 y = 12 }
 			size = { width = 283 height = 40 }
 
 			buttonType = {
@@ -442,20 +216,21 @@ guiTypes = {
 			}
 
 			buttonType = {
-				name = "previous_planet_extra_shortcut"
-				quadTextureSprite = "gfx_transparency_button"
-				position = { x = 93 y = 4 }
-				shortcut = "SHIFT+TAB"
-				clicksound = "click"
-			}
-
-			buttonType = {
 				name = "previous_planet"
 				quadTextureSprite = "GFX_button_left_solid"
 				position = { x = 124 y = 0 }
 				shortcut = "CTRL+TAB"
 				clicksound = "click"
 				pdx_tooltip = "PREV"
+			}
+
+			buttonType = {
+				name = "previous_planet_extra_shortcut"
+				quadTextureSprite = "gfx_transparency_button"
+				position = { x = 93 y = 4 }
+				shortcut = "SHIFT+TAB"
+				clicksound = "click"
+				alwaysTransparent = yes
 			}
 
 			buttonType = {
@@ -503,13 +278,13 @@ guiTypes = {
 
 		containerWindowType = {
 			name = "terraforming_in_progress"
-			position = { x = 667 y = 18 }
+			position = { x = 667 y = 50 }
 			size = { width = 175 height = 50 }
 
 			background = {
 				name = "bg"
 				spriteType = "GFX_dark_area_cut"
-				alpha = 1.8
+				alpha = 2
 			}
 
 			iconType = {
@@ -600,456 +375,6 @@ guiTypes = {
 			}
 		}
 
-		# Arkship
-		containerWindowType = {
-			name = "arkship_elements"
-
-			iconType = {
-				name = "arkship_stage_icon"
-				spriteType = "GFX_arkship_blueprint_civilian_tier_1"
-				position = { x = 150 y = 162}
-				scale = 1
-			}
-
-			containerWindowType = {
-				name = "arkship_header_info"
-				position = { x = 30 y = 64 }
-
-				instantTextBoxType = {
-					name = "arkship_level"
-					font = "malgun_goth_24"
-					position = { x = 0 y = 8 }
-					text = "ARKSHIP_CONTROLS_SHIP_SIZE"
-					maxWidth = 500
-					maxHeight = 20
-					fixedSize = yes
-					format = left
-				}
-
-				@status_y = 35
-				@status_y_pops = 26 # status_y -8
-				@status_text_width_large = 110
-				@status_text_width_medium = 100
-				@status_text_width_small = 65
-				@status_text_height = 15
-
-				instantTextBoxType = {
-					name = "hull_points"
-					position = { x = 0 y = @status_y }
-					font = "cg_16b"
-					text = "100%"
-					maxWidth = @status_text_width_small
-					maxHeight = @status_text_height
-					fixedSize = yes
-					format = left
-				}
-
-				instantTextBoxType = {
-					name = "armor_points"
-					position = { x = 70 y = @status_y }
-					font = "cg_16b"
-					text = "100%"
-					maxWidth = @status_text_width_small
-					maxHeight = @status_text_height
-					fixedSize = yes
-					format = left
-				}
-
-				instantTextBoxType = {
-					name = "shield_points"
-					position = { x = 140 y = @status_y }
-					font = "cg_16b"
-					text = "100%"
-					maxWidth = @status_text_width_small
-					maxHeight = @status_text_height
-					fixedSize = yes
-					format = left
-				}
-
-				containerWindowType = {
-					name = "arkship_pops"
-					size = { width = 120 height = 34 }
-					position = { x = 195 y = @status_y_pops }
-
-					iconType = {
-						name = "arkship_pops_icon"
-						spriteType = "GFX_pop"
-						position = { x = 15 y = 0 }
-						scale = 1.09
-						tooltip_mode_enabled = yes
-					}
-
-					instantTextBoxType = {
-						name = "arkship_pops_amount"
-						font = "cg_16b"
-						position = { x = 42 y = 8 }
-						text = "12"
-						maxWidth = 40
-						maxHeight = 20
-						fixedSize = yes
-						format = center
-					}
-				}
-
-				containerWindowType = {
-					name = "arkship_cloaking_values"
-					position = { x = 300 y = 33 }
-
-					iconType = {
-						name = "arkship_cloaking_detection"
-						spriteType = "GFX_cloaking_detection_icon"
-					}
-
-					iconType = {
-						name = "arkship_cloaking_level"
-						position = { x = 20 y = 0 }
-						spriteType = "GFX_cloaking_level_0"
-					}
-				}
-			}
-
-			containerWindowType = {
-				name = "arkship_right_panel"
-				position = { x = 855 y = 52 }
-				size = { width = 302 height = 294 }
-
-				background = {
-					name = "control_bg"
-					spriteType = "GFX_dark_area_cut"
-					alwaysTransparent = yes
-				}
-
-				iconType = {
-					name = "title_line"
-					spriteType = "GFX_line"
-					position = { x = 5 y = 20 }
-					scale = 0.8
-				}
-
-				instantTextBoxType = {
-					name = "ARKSHIP_CONTROLS"
-					font = "malgun_goth_24"
-					position = { x = 10 y = 1 }
-					text = "ARKSHIP_CONTROLS_CONTROLS"
-					maxWidth = 500
-					maxHeight = 20
-					fixedSize = yes
-					format = left
-					text_color_code = "E"
-				}
-
-				containerWindowType = {
-					name = "arkship_governor_window"
-					position = { x = 0 y = 38 }
-					size = { width = 150 height = 155 }
-					clipping = yes
-				}
-
-				containerWindowType = {
-					name = "arkship_leader_portrait_container"
-					position = { x = 150 y = 38 }
-					size = { width = 150 height = 155 }
-					clipping = yes
-				}
-
-				containerWindowType = {
-					name = "modifiers_info"
-					position = { x = 0 y = 200 }
-					size = { width = 302 height = 94 }
-
-					background = {
-						name = "orbitals_background"
-						spriteType = "GFX_darker_green_frame_area"
-						alwaysTransparent = yes
-					}
-
-					gridBoxType = {
-						name = "modifiers_grid"
-						position = { x = 18 y = 12 }
-						size = { width = -10 height = -10 }
-						format = "UPPER_LEFT"
-						slotsize = { width = 94 height = 30 }
-						add_horizontal = yes
-						max_slots_horizontal = 3
-					}
-
-					buttonType = {
-						name = "arkship_build_armies"
-						size = { x = 125 y = 32 }
-						position = { x = 18 y = 52 }
-						quadTextureSprite = "GFX_tiling_button_standard_seethrough"
-						buttonFont = "cg_16b"
-						clicksound = tab_click
-						text = "assault_army_plural"
-					}
-
-					buttonType = {
-						name = "arkship_build_ships"
-						size = { x = 125 y = 32 }
-						position = { x = 160 y = 52 }
-						quadTextureSprite = "GFX_tiling_button_standard_seethrough"
-						buttonFont = "cg_16b"
-						clicksound = tab_click
-						text = "PV_SHIPYARD"
-					}
-				}
-			}
-
-			containerWindowType = {
-				name = "arkship_build_queue_info"
-				position = { x = 855 y = 354 }
-				size = { width = 302 height = 283 }
-
-				buttonType = {
-					name = "summary_build_queue_title_background"
-					position = { x = 0 y = 4 }
-					spriteType = "GFX_dark_area"
-					size = { x = 300 y = 41 }
-					alwaysTransparent = yes
-				}
-
-				instantTextBoxType = {
-					name = "header"
-					font = "malgun_goth_24"
-					text = "QUEUE"
-					position = { x = 49 y = 12 }
-					maxWidth = 195
-					maxHeight = 20
-					fixedSize = yes
-					orientation = "UPPER_LEFT"
-					text_color_code = "E"
-					format = CENTER
-				}
-
-				containerWindowType = {
-					name = "build_queue_subwindow"
-					size = { width = 300 height = 237 }
-					position = { x = 0 y = 45 }
-
-					background = {
-						name = "build_queue_background"
-						spriteType = "GFX_tiles_frame"
-					}
-
-					smoothListBoxType = {
-						name = "arkship_build_queue_list"
-						position = { x = 4 y = 4 }
-						orientation = upper_left
-						size = { x = 294 y = 230 }
-						borderSize = { x = 0 y = 0 }
-						scrollbartype = "standardlistbox_slider"
-						autohide_scrollbar = no
-						spacing = 3
-					}
-				}
-			}
-
-			containerWindowType = {
-				name = "modules_header_container"
-				position = { x = 690 y = 165 }
-				size = { width = 116 height = 22 }
-
-				background = {
-					name = "modules_header_bg"
-					spriteType = "GFX_black_box_planet_view"
-				}
-
-				instantTextBoxType = {
-					name = "modules_header"
-					position = { x = -17 y = 2 }
-					font = "cg_16b"
-					text = "STARBASE_MODULES"
-					maxWidth = 150
-					maxHeight = @status_text_height
-					fixedSize = yes
-					format = center
-				}
-			}
-
-			gridBoxType = {
-				name = "arkship_modules_grid"
-				position = { x = 690 y = 190 }
-				size = { width = 800 height = 800 }
-				format = "UPPER_LEFT"
-				slotsize = { width = 58 height = 58 }
-				add_horizontal = yes
-				max_slots_horizontal = 2
-			}
-
-			containerWindowType = {
-				name = "spinal_header_container"
-				position = { x = 690 y = 385 }
-				size = { width = 116 height = 22 }
-
-				background = {
-					name = "spinal_header_bg"
-					spriteType = "GFX_black_box_planet_view"
-				}
-
-				instantTextBoxType = {
-					name = "spinal_mount_header"
-					position = { x = -17 y = 2 }
-					font = "cg_16b"
-					text = "ARKSHIP_SPINAL_MOUNT"
-					maxWidth = 150
-					maxHeight = @status_text_height
-					fixedSize = yes
-					format = center
-				}
-			}
-
-			gridBoxType = {
-				name = "arkship_spinal_mount_grid"
-				position = { x = 720 y = 410 }
-				size = { width = 800 height = 800 }
-				format = "UPPER_LEFT"
-				slotsize = { width = 58 height = 58 }
-				add_horizontal = yes
-				max_slots_horizontal = 1
-			}
-
-			containerWindowType = {
-				name = "systems_header_container"
-				position = { x = 40 y = 165 }
-				size = { width = 118 height = 22 }
-
-				background = {
-					name = "systems_header_bg"
-					spriteType = "GFX_black_box_planet_view"
-				}
-
-				instantTextBoxType = {
-					name = "systems_header"
-					position = { x = 0 y = 2 }
-					font = "cg_16b"
-					text = "SYSTEMS"
-					maxWidth = 116
-					maxHeight = @status_text_height
-					fixedSize = yes
-					format = center
-				}
-			}
-
-			gridBoxType = {
-				name = "arkship_buildings_grid"
-				position = { x = 40 y = 190 }
-				size = { width = 0 height = 0 }
-				format = "UPPER_LEFT"
-				slotsize = { width = 60 height = 60 }
-				add_horizontal = yes
-				max_slots_horizontal = 2
-			}
-
-			containerWindowType = {
-				name = "lower_systems_header_container"
-				position = { x = 366 y = 454 }
-				size = { width = 118 height = 22 }
-
-				background = {
-					name = "lower_systems_header_bg"
-					spriteType = "GFX_black_box_planet_view"
-				}
-
-				instantTextBoxType = {
-					name = "lower_systems_header"
-					position = { x = 0 y = 2 }
-					font = "cg_16b"
-					text = "SYSTEMS"
-					maxWidth = 116
-					maxHeight = @status_text_height
-					fixedSize = yes
-					format = center
-				}
-			}
-
-			gridBoxType = {
-				name = "arkship_lower_buildings_grid"
-				position = { x = 305 y = 480 }
-				size = { width = 0 height = 0 }
-				format = "UPPER_LEFT"
-				slotsize = { width = 60 height = 60 }
-				add_horizontal = yes
-				max_slots_horizontal = 4
-			}
-
-			instantTextBoxType = {
-				name = "view_contract_header"
-				position = { x = 675 y = 540 }
-				font = "cg_16b"
-				text = "ARKSHIP_CONTROLS_VIEW_CONTRACT_HEADER"
-				maxWidth = 150
-				maxHeight = @status_text_height
-				fixedSize = yes
-				format = center
-				text_color_code = "H"
-			}
-
-			buttonType = {
-				name = "view_contract"
-				size = { x = 120 y = 32 }
-				position = { x = 692 y = 562 }
-				quadTextureSprite = "GFX_tiling_button_standard_seethrough"
-				buttonFont = "cg_16b"
-				clicksound = tab_click
-				text = "ARKSHIP_CONTROLS_VIEW_CONTRACT"
-			}
-
-			buttonType = {
-				name = "arkship_upgrade"
-				size = { x = 100 y = 32 }
-				position = { x = 688 y = 80 }
-				quadTextureSprite = "GFX_tiling_button_standard_seethrough"
-				buttonFont = "cg_16b"
-				clicksound = tab_click
-				text = "STARBASE_UPGRADE"
-			}
-
-			buttonType = {
-				name = "arkship_inspect_ship"
-				quadTextureSprite = "GFX_fleetview_inspect_ship"
-				position = { x = 795 y = 77 }
-				Orientation = "UPPER_RIGHT"
-				buttonFont = "cg_16b"
-			}
-
-			# Arkship Fleet UI
-			instantTextBoxType = {
-				name = "fleet_status"
-				position = { x = 30 y = 540 }
-				font = "cg_16b"
-				text = "STATUS"
-				maxWidth = 150
-				maxHeight = @status_text_height
-				fixedSize = yes
-				format = left
-				text_color_code = "H"
-			}
-
-			instantTextBoxType = {
-				name = "arkship_orders_text"
-				orientation = LOWER_LEFT
-				position = { x = 30 y = 558 }
-				font = "cg_16b"
-				text = "ORDERS"
-				maxWidth = 460
-				maxHeight = 18
-				fixedSize = yes
-				format = left
-			}
-
-			instantTextBoxType = {
-				name = "arkship_activity_text"
-				position = { x = 30 y = 585 }
-				font = "cg_16b"
-				text = "ACTIVITY"
-				maxWidth = 220
-				maxHeight = 34
-				fixedSize = yes
-				format = left
-			}
-			# End Fleet UI
-		}
-
 		#<-------------------------- GOVERNOR --------------------------->
 		containerWindowType = {
 			name = "governor_window"
@@ -1069,7 +394,7 @@ guiTypes = {
 		containerWindowType = {
 			name = "planet_devastation"
 			size = { width = 175 height = 35 }
-			position = { x = 667 y = 70 }
+			position = { x = 667 y = 105 }
 
 			background = {
 				name = "background"
@@ -1123,6 +448,51 @@ guiTypes = {
 		# 	}
 		# }
 
+
+		containerWindowType = {
+			name = "planet_habitability_container"
+			position = { x = 667 y = 50 }
+			size = { width = 175 height = 50 }
+
+			background = {
+				name = "bg"
+				spriteType = "GFX_dark_area_cut"
+				alpha = 1.8
+			}
+
+			instantTextBoxType = {
+				name = "planet_class_text"
+				position = { x = -170 y = 7 }
+				font = "cg_16b"
+				text = "Type World"
+				maxWidth = 115
+				truncate = yes
+				multiline = no
+				format = right
+				orientation = UPPER_RIGHT
+			}
+
+			instantTextBoxType = {
+				name = "habitability"
+				position = { x = -185 y = 27 }
+				font = "cg_16b"
+				text = "Habitability: XXX%"
+				maxWidth = 130
+				fixedSize = yes
+				format = right
+				orientation = UPPER_RIGHT
+			}
+
+			iconType = {
+				name = "planet_class_icon"
+				position = { x = -40 y = 7 }
+				spriteType = "GFX_planet_type"
+				frame = 8
+				scale = 1
+				orientation = UPPER_RIGHT
+			}
+		}
+
 		#<------------------------------- Planet Info Panel --------------------------->
 		# Actions & Planet Info
 		containerWindowType = {
@@ -1166,45 +536,6 @@ guiTypes = {
 					name = "colonization_progress"
 					spriteType = "GFX_colonization_progressbar"
 					position = { x = 14 y = 40 }
-				}
-			}
-
-			containerWindowType = {
-				name = "decision_progress_window"
-				size = { width = 222 height = 107 }
-				position = { x = 300 y = -125 }
-
-				background = {
-					name = "decision_progress_bg"
-					spriteType = "GFX_dark_green_area_framed_cut"
-					alwaysTransparent = yes
-				}
-
-				instantTextBoxType = {
-					name = "decision_progress_label"
-					font = "malgun_goth_24"
-					text = "DECISION_PROGRESS"
-					position = { x = -25 y = 10}
-					maxWidth = 275
-					maxHeight = 24
-					Orientation = "UPPER_LEFT"
-					format = center
-				}
-
-				buttonType = {
-					name = "cancel_decisions_button"
-					position = { x = 41 y = 30 }
-					spriteType = "GFX_standard_button_dark_116_34"
-					buttonFont = "cg_16b"
-					text = "CANCEL"
-					font = "cg_16b"
-					oversound = mouse_over
-				}
-
-				iconType = {
-					name = "decision_progress"
-					spriteType = "GFX_colonization_progressbar"
-					position = { x = 14 y = 84 }
 				}
 			}
 
@@ -1383,8 +714,8 @@ guiTypes = {
 
 					iconType = {
 						name = "planet_unemployed_icon"
-						spriteType = "GFX_civilian"
-						position = { x = 4 y = 3 }
+						spriteType = "GFX_unemployed"
+						position = { x = 4 y = 2 }
 						tooltip_mode_enabled = yes
 					}
 
@@ -1405,28 +736,6 @@ guiTypes = {
 						size = { x = 200 y = 30 }
 						format = left
 					}
-				}
-			}
-
-			containerWindowType = {
-				name = "ideology_window"
-				position = { x = 696 y = 9 }
-				size = { width = 154 height = 50 }
-				clipping = no
-
-				iconType = {
-					name = "ideology_separator"
-					spriteType = "GFX_planet_info_separator"
-					position = { x = -14 y = 9 }
-				}
-
-				OverlappingElementsBoxType = {
-					name = "ideology_flags"
-					position = { x = 0 y = 0 }
-					size = { x = 150 y = 40 }
-					spacing = 2.0
-					format = left
-					first_on_top = yes
 				}
 			}
 		}
@@ -1504,72 +813,136 @@ guiTypes = {
 
 			containerWindowType = {
 				name = "colonizable_planet_window"
-				containerWindowType = {
-					name = "districts_header_bg"
-					size = { width = 841 height = 38 }
-					position = { x = 4 y = 53 }
-
-					background = {
-						name = "district_background"
-						spriteType = "GFX_dark_area"
-						alwaysTransparent = yes
-					}
-
 					containerWindowType = {
-						name = "districts_title"
-						size = { width = 274 height = 20 }
-						position = { x = -10 y = 0 }
+						name = "districts_header_bg"
+						size = { width = 841 height = 38 }
+						position = { x = 4 y = 53 }
 
-						instantTextBoxType = {
-							name = "districts_text"
-							font = "malgun_goth_24"
-							position = { x = 15 y = 5 }
-							text = "DISTRICTS_AND_BUILDINGS_TITLE"
-							maxWidth = 200
-							maxHeight = 20
-							fixedSize = yes
-							format = left
-							orientation = upper_left
-							alwaysTransparent = no
+						background = {
+							name = "district_background"
+							spriteType = "GFX_dark_area"
+							alwaysTransparent = yes
 						}
-					}
 
-					# Available District Cubes Container
-					containerWindowType = {
-						name = "available_districts_window"
-						size = { width = 250 height = 45 }
-						position = { x = 690 y = 10 }
+						containerWindowType = {
+							name = "districts_title"
+							size = { width = 274 height = 20 }
+							position = { x = -10 y = 0 }
 
-						gridBoxType = {
-							name = "available_districts_grid_box"
-							size = { width = 100 height = 20 }
-							position = { x = 0 y = 0 }
-							format = "UPPER_RIGHT"
-							slotsize = { width = 10 height = 10 }
-							max_slots_horizontal = 20
-							max_slots_vertical = 2
-							add_horizontal = no
+							instantTextBoxType = {
+								name = "districts_text"
+								font = "malgun_goth_24"
+								position = { x = 15 y = 5 }
+								text = "DISTRICTS_AND_BUILDINGS_TITLE"
+								maxWidth = 200
+								maxHeight = 20
+								fixedSize = yes
+								format = left
+								orientation = upper_left
+								alwaysTransparent = no
+							}
 						}
-					}
 
-					# Districts num
-					containerWindowType = {
-						name = "planet_num_districts"
-						size = { width = 70 height = 45 }
-						position = { x = 807 y = 10 }
+						# Planet Designation
+						containerWindowType = {
+							name = "designation_button_container"
+							position = { x = 550 y = -2 }
 
-						instantTextBoxType = {
-							name = "planet_districts_amount"
-							font = "cg_16b"
-							position = { x = 0 y = 0 }
-							text = "10"
-							maxWidth = 30
-							maxHeight = 40
-							fixedSize = yes
-							format = center
+							buttonType = {
+								position = { x = 52 y = 5 }
+								name = "designation_button"
+								quadTextureSprite = "GFX_button_dark_job"
+								size = { x = 200 y = 32 }
+							}
+
+							iconType = {
+								name = "designation_icon"
+								quadTextureSprite = "GFX_colony_type"
+								position = { x = 55 y = 6 }
+								alwaysTransparent = yes
+							}
+
+							instantTextBoxType = {
+								name = "designation_name"
+								font = "cg_16b"
+								text = ""
+								position = { x = 87 y = 10 }
+								maxWidth = 130
+								maxHeight = 20
+								fixedSize = yes
+								format = left
+								orientation = lower_left
+								vertical_alignment = center
+								alwaysTransparent = yes
+							}
+							buttonType = {
+								name = "automated_development_button"
+								position = { x = 223 y = 9 }
+								quadTextureSprite = "GFX_button_automation_small"
+							}
 						}
+
+						# Available District Cubes Container
+						containerWindowType = {
+							name = "available_districts_window"
+							size = { width = 250 height = 45 }
+							position = { x = 365 y = 10 }
+
+							gridBoxType = {
+								name = "available_districts_grid_box"
+								size = { width = 100 height = 20 }
+								position = { x = 0 y = 0 }
+								format = "UPPER_RIGHT"
+								slotsize = { width = 10 height = 10 }
+								max_slots_horizontal = 20
+								max_slots_vertical = 2
+								add_horizontal = no
+							}
+						}
+
+						# Districts num
+						containerWindowType = {
+							name = "planet_num_districts"
+							size = { width = 70 height = 45 }
+							position = { x = 482 y = 10 }
+
+							instantTextBoxType={
+								name = "planet_districts_amount"
+								font = "cg_16b"
+								position = { x = 0 y = 0 }
+								text = "10"
+								maxWidth = 30
+								maxHeight = 40
+								fixedSize = yes
+								format = center
+							}
+						}
+
+						containerWindowType = {
+							name = "planet_size_surface"
+							size = { width = 70 height = 45 }
+							position = { x = 512 y = 10 }
+
+							instantTextBoxType={
+								name = "planet_size_surface_text"
+								font = "cg_16b"
+								position = { x = 0 y = 0 }
+								text = "PLANET_SIZE_SHORT_TEXT"
+								maxWidth = 65
+								maxHeight = 40
+								fixedSize = yes
+							}
+						}
+
+						buttonType = {
+							name = "build_queue_button"
+							quadTextureSprite = "GFX_button_build_queue"
+							position = { x = 807 y = 4 }
+							clicksound = "click"
+							pdx_tooltip = "QUEUE_PLANETVIEW"
+						}
+
 					}
-				}
 
 
 				#<---------------------------- DISTRICTS ----------------------------->
@@ -1581,7 +954,7 @@ guiTypes = {
 					position = { x = 4 y = 93 }
 
 					# Main District Button
-					# uses planet_district_entry_width_N according to district type
+					# uses planet_district_entry_width_N according to district type 
 					gridBoxType = {
 						name = "main_districts_grid_box"
 						position = { x = 0 y = 0 }
@@ -1598,18 +971,17 @@ guiTypes = {
 					name = "districts_grid_window"
 					size = { width = 850 height = 173 } # GIGA EDIT width 830
 					position = { x = 4 y = 267 }
-
 					# GIGA EDIT additions
 					verticalScrollbar = right_vertical_slider
 					smooth_scrolling = yes
 					background = {
-						name = districts_window_background
-						spriteType = GFX_dark_area
+						name = "districts_window_background"
+						spriteType = "GFX_dark_area_cut"
 					}
 					# GIGA EDIT end
 
 					# Districts Buttons
-					# uses planet_district_entry_width_N according to district type
+					# uses planet_district_entry_width_N according to district type 
 					gridBoxType = {
 						name = "districts_grid_box"
 						position = { x = 0 y = 0 }
@@ -1648,18 +1020,18 @@ guiTypes = {
 
 			containerWindowType = {
 				name = "archaeological_site_window"
-				size = { width = 138 height = 44 }
-				position = { x = 700 y = -95 }
+				size = { width = 150 height = 50 }
+				position = { x = 690 y = -95 }
 
 				background = {
 					name = "terraforming_background"
 					spriteType = "GFX_dark_area_cut"
-					alpha = 1.8
+					alpha = 2
 				}
 
 				buttonType = {
 					name = "button"
-					position = { x = -2 y = -7 }
+					position = { x = 5 y = -5 }
 					spriteType = "GFX_standard_button_116_34"
 					buttonFont = "cg_16b"
 					text = "VIEW_SITE"
@@ -1782,298 +1154,195 @@ guiTypes = {
 					}
 				}
 			}
-
-			containerWindowType = {
-				name = "summary_side_window"
-				size = { width = 312 height = 631 }
-				position = { x = 850 y = -191 }
-
-				containerWindowType = {
-					name = "planet_summary"
-					size = { width = 302 height = 150 }
-					position = { x = 5 y = 43 }
-
-					background = {
-						name = "background"
-						spriteType = "GFX_planet_summary_bg"
-						alwaysTransparent = yes
-					}
-
-					iconType = {
-						name = "management_planet_class_icon"
-						position = { x = @[190 + 76/2]  y = @[15 + 76/2] } # GIGA edit x = 190 y = 15
-						spriteType = "GFX_planet_type_big_icons"
-						frame = 8
-						alwaysTransparent = no
-
-						centerPosition = yes # GIGA added
-					}
-
-					instantTextBoxType = {
-						name = "terraform_label"
-						font = "cg_16b"
-						text = "TERRAFORMING_IN_PROGRESS"
-						position = { x = 162 y = 30 }
-						maxWidth = 116
-						maxHeight = 50
-						format = center
-					}
-
-					instantTextBoxType = {
-						name = "header"
-						font = "malgun_goth_24"
-						text = "PLANET_SUMMARY_TITLE"
-						position = { x = 10 y = 5 }
-						text_color_code = "E"
-					}
-
-					instantTextBoxType = {
-						name = "management_planet_class_text"
-						font = "cg_16b"
-						text = "Type World"
-						position = { x = 10 y = 32 }
-						text_color_code = "E"
-					}
-
-					instantTextBoxType = {
-						name = "management_habitability"
-						font = "cg_16b"
-						text = "Habitability: XXX%"
-						position = { x = 10 y = 48 }
-					}
-
-					instantTextBoxType = {
-						name = "colonization_date"
-						font = "cg_16b"
-						position = { x = 10 y = 64 }
-						text = "Colonized: 01.01.22XX"
-					}
-
-					instantTextBoxType =  {
-						name = "planet_size"
-						font = "cg_16b"
-						position = { x = 10 y = 80 }
-						text = "Size: XX"
-					}
-
-					buttonType = {
-						name = "decisions_button"
-						position = { x = 15 y = 95 }
-						spriteType = "GFX_standard_button_dark_116_34"
-						buttonFont = "cg_16b"
-						text = "DECISIONS_TITLE"
-						font = "cg_16b"
-						oversound = mouse_over
-						navLeft = "change"
-						shortCut = "N"
-					}
-
-					buttonType = {
-						name = "terraform_button"
-						position = { x = 150 y = 95 }
-						spriteType = "GFX_standard_button_dark_116_34"
-						buttonFont = "cg_16b"
-						text = "TERRAFORM_TITLE"
-						font = "cg_16b"
-						oversound = mouse_over
-						navLeft = "change"
-						shortcut = "T"
-					}
-				}
-
-				containerWindowType = {
-					name = "designation_button_container"
-					position = { x = 5 y = 204 }
-
-					buttonType = {
-						position = { x = 0 y = 0 }
-						name = "designation_button"
-						quadTextureSprite = "GFX_button_dark_job"
-						size = { x = 302 y = 32 }
-					}
-
-					iconType = {
-						name = "designation_icon"
-						quadTextureSprite = "GFX_colony_type"
-						position = { x = 5 y = 1 }
-						alwaysTransparent = yes
-					}
-
-					instantTextBoxType = {
-						name = "designation_name"
-						font = "cg_16b"
-						text = "designation type"
-						position = { x = 37 y = 5 }
-						maxWidth = 130
-						maxHeight = 20
-						fixedSize = yes
-						format = left
-						orientation = lower_left
-						vertical_alignment = center
-						alwaysTransparent = yes
-					}
-
-					buttonType = {
-						name = "automated_development_button"
-						position = { x = 273 y = 4 }
-						quadTextureSprite = "GFX_button_automation_small"
-					}
-				}
-
-				containerWindowType = {
-					name = "summary_build_queue_window"
-					size = { width = 302 height = 342 }
-					position = { x = 5 y = 240 }
-
-					buttonType = {
-						name = "summary_build_queue_title_background"
-						position = { x = 0 y = 4 }
-						spriteType = "GFX_dark_area"
-						size = { x = 300 y = 41 }
-						alwaysTransparent = yes
-					}
-
-					instantTextBoxType = {
-						name = "header"
-						font = "malgun_goth_24"
-						text = "QUEUE"
-						position = { x = 49 y = 12 }
-						maxWidth = 195
-						maxHeight = 20
-						fixedSize = yes
-						orientation = "UPPER_LEFT"
-						text_color_code = "E"
-						format = CENTER
-					}
-
-					containerWindowType = {
-						name = "build_queue_subwindow"
-						size = { width = 300 height = 342 }
-						position = { x = 0 y = 45 }
-
-						background = {
-							name = "build_queue_background"
-							spriteType = "GFX_tiles_frame"
-						}
-
-						smoothListBoxType = {
-							name = "build_queue"
-							position = { x = 3 y = 4 }
-							orientation = upper_left
-							size = { x = 294 y = 334 }
-							borderSize = { x = 0 y = 0 }
-							scrollbartype = "standardlistbox_slider"
-						}
-					}
-				}
-			}
 		}
 
-		#<--------------------- Management Screen --------------------------->
+        #<--------------------- Management Screen --------------------------->
 
-		containerWindowType = {
-			name = "management_window"
-			size = { width = 500 height = 400 }
-			position = { x = 0 y = 200 }
+        containerWindowType = {
+            name = "management_window"
+            size = { width = 500 height = 400 }
+            position = { x = 0 y = 200 }
 
-			#<--------------------- Planet Features/Deposits --------------------------->
+		    #<--------------------- Planet Class --------------------------->
 
 			containerWindowType = {
-				name = "deposits_window"
-				position = { x = 5 y = 53 }
-				size = { width = 290 height = 383 }
-
-				containerWindowType = {
-					name = "deposits_summary_window"
-					size = { width = 290 height = 40 }
-					position = { x = 0 y = 0 }
-
-					background = {
-						name = "background"
-						spriteType = "GFX_dark_area_cut"
-					}
-
-					instantTextBoxType = {
-						name = "header"
-						font = "malgun_goth_24"
-						text = "DEPOSITS_TITLE"
-						position = { x = 10 y = 6 }
-						text_color_code = "E"
-					}
-
-					containerWindowType = {
-						name = "blocker_deposits_window"
-						size = { width = 100 height = 30 }
-						position = { x = 180 y = 10 }
-						iconType = {
-							name = "blocker_deposit_frame"
-							spriteType = "GFX_blocker_icon"
-							position = { x = -7 y = 0 }
-							scale = 1
-						}
-
-						instantTextBoxType = {
-							name = "blocker_deposit_num"
-							font = "cg_16b"
-							position = { x = 26 y = 1 }
-							text = "x5"
-							maxWidth = 35
-							maxHeight = 50
-							fixedSize = yes
-							format = left
-							orientation = upper_left
-						}
-					}
-
-					containerWindowType = {
-						name = "rare_deposits_window"
-						size = { width = 90 height = 30 }
-						position = { x = 225 y = 10 }
-
-						iconType = {
-							name = "blocker_deposit_frame"
-							spriteType = "GFX_resource_strategic_top_bar"
-							position = { x = 6 y = 0 }
-							scale = 1.1
-						}
-
-						instantTextBoxType = {
-							name = "blocker_deposit_num"
-							font = "cg_16b"
-							position = { x = 32 y = 1 }
-							text = "x5"
-							maxWidth = 35
-							maxHeight = 50
-							fixedSize = yes
-							format = left
-							orientation = upper_left
-						}
-					}
-				}
+				name = "planet_summary"
+                size = { width = 290 height = 107 }
+                position = { x = 10 y = 57 }
 
 				background = {
-					name = "designation_info_background"
-					spriteType = "GFX_dark_area"
-					alpha = 1.2
+					name = "background"
+					spriteType = "GFX_planet_summary_bg"
 					alwaysTransparent = yes
 				}
 
-				# Deposits
-				smoothListboxType = {
-					name = "deposits_list"
-					position = { x = 10 y = 45 }
-					background = ""
-					size = { x = 270 y = 333 }
-					scrollbarType = "standardlistbox_slider"
-					borderSize = { x = 0 y = 0 }
-					orientation = "UPPER_LEFT"
-					spacing = 4
+				iconType = {
+					name = "management_planet_class_icon"
+					position = { x = 190 y = 45 }
+					spriteType = "GFX_planet_type"
+					frame = 8
+					scale = 1.5
+					alwaysTransparent = no
 				}
+
+				instantTextBoxType={
+					name = "terraform_label"
+					font = "cg_16b"
+					text = "TERRAFORMING_IN_PROGRESS"
+					position = { x = 162 y = 60 }
+					maxWidth = 116
+					maxHeight = 50
+					format = center
+				}
+
+				buttonType = {
+					name = "terraform_button"
+					position = { x = 150 y = -4 }
+					spriteType = "GFX_standard_button_116_34"
+					buttonFont = "cg_16b"
+					text = "TERRAFORM_TITLE"
+					font = "cg_16b"
+					oversound = mouse_over
+					navLeft = "change"
+					shortcut = "T"
+				}
+
+				instantTextBoxType={
+					name = "header"
+					font = "malgun_goth_24"
+					text = "PLANET_SUMMARY_TITLE"
+					position = { x = 10 y = 5 }
+					text_color_code = "E"
+				}
+
+				instantTextBoxType = {
+					name = "management_planet_class_text"
+					font = "cg_16b"
+					text = "Type World"
+					position = { x = 10 y = 32 }
+					text_color_code = "E"
+				}
+
+				instantTextBoxType = {
+					name = "management_habitability"
+					font = "cg_16b"
+					text = "Habitability: XXX%"
+					position = { x = 10 y = 48 }
+				}
+
+				instantTextBoxType = {
+					name = "colonization_date"
+					font = "cg_16b"
+					position = { x = 10 y = 64 }
+					text = "Colonized: 01.01.22XX"
+				}
+
+				instantTextBoxType =  {
+					name = "planet_size"
+					font = "cg_16b"
+					position = { x = 10 y = 80 }
+					text = "Size: XX"
+				}
+			}
+
+            #<--------------------- Planet Features/Deposits --------------------------->
+
+            containerWindowType = {
+                name = "deposits_window"
+                position = { x = 10 y = 166 }
+                size = { width = 290 height = 270}
+
+				containerWindowType = {
+                    name = "deposits_summary_window"
+                    size = { width = 290 height = 40 }
+                    position = { x = 0 y = 0 }
+
+                    background = {
+                        name = "background"
+                        spriteType = "GFX_dark_area_cut"
+                    }
+
+                    instantTextBoxType = {
+                        name = "header"
+                        font = "malgun_goth_24"
+                        text = "DEPOSITS_TITLE"
+                        position = { x = 10 y = 6 }
+                        text_color_code = "E"
+                    }
+
+                    containerWindowType = {
+                        name = "blocker_deposits_window"
+                        size = { width = 100 height = 30 }
+                        position = { x = 180 y = 10 }
+                        iconType = {
+                            name = "blocker_deposit_frame"
+                            spriteType = "GFX_blocker_icon"
+                            position = { x = -7 y = 0 }
+                            scale = 1
+                        }
+
+                        instantTextBoxType = {
+                            name = "blocker_deposit_num"
+                            font = "cg_16b"
+                            position = { x = 26 y = 1 }
+                            text = "x5"
+                            maxWidth = 35
+                            maxHeight = 50
+                            fixedSize = yes
+                            format = left
+                            orientation = upper_left
+                        }
+                    }
+
+                    containerWindowType = {
+                        name = "rare_deposits_window"
+                        size = { width = 90 height = 30 }
+                        position = { x = 225 y = 10 }
+
+                        iconType = {
+                            name = "blocker_deposit_frame"
+                            spriteType = "GFX_resource_strategic_top_bar"
+                            position = { x = 6 y = 0 }
+                            scale = 1.1
+                        }
+
+                        instantTextBoxType = {
+                            name = "blocker_deposit_num"
+                            font = "cg_16b"
+                            position = { x = 32 y = 1 }
+                            text = "x5"
+                            maxWidth = 35
+                            maxHeight = 50
+                            fixedSize = yes
+                            format = left
+                            orientation = upper_left
+                        }
+                    }
+                }
+
+                background = {
+                    name = "designation_info_background"
+                    spriteType = "GFX_dark_area"
+					alpha = 1.2
+					alwaysTransparent = yes
+                }
+
+                # Deposits
+                smoothListboxType = {
+                    name = "deposits_list"
+                    position = { x = 10 y = 45 }
+                    background = ""
+                    size = { x = 270 y = 220 }
+                    scrollbarType = "standardlistbox_slider"
+                    borderSize = { x = 0 y = 0 }
+                    orientation = "UPPER_LEFT"
+                    spacing = 4
+                }
 
 				instantTextBoxType = {
 					name = "deposits_no_intel"
 					font = "cg_16b"
-					position = { x = 20 y = 120 }
+                    position = { x = 20 y = 120 }
 					text = "x5"
 					maxWidth = 250
 					maxHeight = 210
@@ -2084,361 +1353,209 @@ guiTypes = {
 				}
 			}
 
-			#<--------------------- Planet Demographics --------------------------->
+            #<--------------------- Planet Demographics --------------------------->
 
-			containerWindowType = {
-				name = "demographics_window"
-				position = { x = 300 y = 53 }
-				size = { width = 545 height = 383 }
+            containerWindowType = {
+                name = "demographics_window"
+                position = { x = 310 y = 57 }
+				size = { width = 250 height = 379 }
 
 				containerWindowType = {
-					name = "demographics_header_window"
-					size = { width = 545 height = 40 }
-					position = { x = 0 y = 0 }
+                    name = "demographics_summary_window"
+                    size = { width = 248 height = 40 }
+                    position = { x = 1 y = 1 }
 
-					background = {
-						name = "background"
-						spriteType = "GFX_dark_area_cut"
-					}
+                    background = {
+                        name = "background"
+                        spriteType = "GFX_species_tiles_dark_area"
+						alwaysTransparent = yes
+                    }
 
-					instantTextBoxType = {
-						name = "header"
-						font = "malgun_goth_24"
-						text = "CURRENT_POPULATION"
-						position = { x = 9 y = 9 }
-						text_color_code = "E"
-					}
-				}
+                    instantTextBoxType = {
+                        name = "header"
+                        font = "malgun_goth_24"
+                        text = "CURRENT_POPULATION"
+                        position = { x = 9 y = 9 }
+                        text_color_code = "E"
+                    }
+                }
 
-				background = {
-					name = "demographics_window_background"
-					spriteType = "GFX_dark_area"
+                background = {
+                    name = "demographics_window_background"
+                    spriteType = "GFX_dark_area"
 					alwaysTransparent = yes
 					alpha = 1.2
-				}
+                }
 
-				# Demographics
-				smoothListboxType = {
-					name = "demographics_list"
-					background = ""
-					position = { x = 5 y = 45 }
-					size = { x = 530 y = 333 }
-					scrollbarType = "standardlistbox_slider"
-					borderSize = { x = 0 y = 0 }
-					orientation = "UPPER_LEFT"
-					spacing = 5
-				}
-			}
-
-			#<--------------------- Side Window --------------------------->
-
-			containerWindowType = {
-				name = "management_side_window"
-				size = { width = 312 height = 631 }
-				position = { x = 850 y = -191 }
-
-				#<--------------------- Demographics summary --------------------------->
-
+				#Pop Growth
 				containerWindowType = {
-					name = "demographics_summary"
-					size = { width = 302 height = 195 }
-					position = { x = 5 y = 43 }
-
-					background = {
-						name = "upkeep_back"
-						spriteType = "GFX_button_job_tile"
-						alwaysTransparent = yes
-					}
-
-					instantTextBoxType = {
-						name = "header"
-						font = "malgun_goth_24"
-						text = "DEMOGRAPHICS_SUMMARY_TITLE"
-						position = { x = 10 y = 5 }
-						text_color_code = "E"
-						alwaysTransparent = yes
-					}
+					name = "pop_group_growth"
+					size = { width = 52 height = 12 }
+					position = { x = 185 y = 18 }
 
 					iconType = {
 						name = "pop_group_growth_icon"
 						spriteType = "GFX_growth_neutral"
-						position = { x = 240 y = 11 }
-						alwaysTransparent = yes
+						position = { x = 2 y = 0 }
 					}
 
 					instantTextBoxType = {
-						name = "total_growth"
+						name = "pop_group_growth"
 						font = "cg_16b"
-						position = { x = 0 y = 10 }
-						text = "+135"
-						maxWidth = 295
-						format = right
-					}
-
-					containerWindowType = {
-						name = "demographics_data"
-						size = { width = 285 height = 50 }
-						position = { x = 5 y = 32 }
-
-						containerWindowType = {
-							name = "growth_data"
-							size = { width = 95 height = 50 }
-							position = { x = 0 y = 0 }
-
-							background = {
-								name = "upkeep_back"
-								spriteType = "GFX_button_job_tile"
-							}
-
-							instantTextBoxType = {
-								name = "header"
-								font = "cg_16b"
-								position = { x = 0 y = 2 }
-								text = "GROWTH"
-								maxWidth = 95
-								format = center
-								alwaysTransparent = yes
-							}
-
-							iconType = {
-								name = "pop_group_growth_icon"
-								spriteType = "GFX_growth_neutral"
-								position = { x = 20 y = 25 }
-								alwaysTransparent = yes
-							}
-
-							instantTextBoxType = {
-								name = "value"
-								font = "cg_16b"
-								position = { x = 40 y = 24 }
-								text = "+135"
-								maxWidth = 55
-								alwaysTransparent = yes
-							}
-						}
-
-						containerWindowType = {
-							name = "migration_data"
-							size = { width = 95 height = 50 }
-							position = { x = 98 y = 0 }
-
-							background = {
-								name = "upkeep_back"
-								spriteType = "GFX_button_job_tile"
-							}
-
-							instantTextBoxType = {
-								name = "header"
-								font = "cg_16b"
-								position = { x = 0 y = 2 }
-								text = "PLANET_MIGRATION_TITLE"
-								maxWidth = 95
-								format = center
-								alwaysTransparent = yes
-							}
-
-							iconType = {
-								name = "pop_group_growth_icon"
-								spriteType = "GFX_migration_icon"
-								position = { x = 8 y = 19 }
-								alwaysTransparent = yes
-							}
-
-							instantTextBoxType = {
-								name = "value"
-								font = "cg_16b"
-								position = { x = 40 y = 24 }
-								text = "+135"
-								maxWidth = 55
-								alwaysTransparent = yes
-							}
-						}
-
-						containerWindowType = {
-							name = "assembly_data"
-							size = { width = 95 height = 50 }
-							position = { x = 196 y = 0 }
-
-							background = {
-								name = "upkeep_back"
-								spriteType = "GFX_button_job_tile"
-							}
-
-							instantTextBoxType = {
-								name = "header"
-								font = "cg_16b"
-								position = { x = 0 y = 2 }
-								text = "GROWTH_CAT_ASSEMBLY"
-								maxWidth = 95
-								format = center
-								alwaysTransparent = yes
-							}
-
-							iconType = {
-								name = "pop_group_growth_icon"
-								spriteType = "GFX_pop_assembly_icon"
-								position = { x = 8 y = 17 }
-								alwaysTransparent = yes
-							}
-
-							instantTextBoxType = {
-								name = "value"
-								font = "cg_16b"
-								position = { x = 40 y = 24 }
-								text = "+135"
-								maxWidth = 55
-								alwaysTransparent = yes
-							}
-						}
-					}
-
-					containerWindowType = {
-						name = "demographics_piechart_window"
-						position = { x = 0 y = 52 }
-						size = { width = 296 height = 145 }
-						moveable = no
-
-						iconType = {
-							name = "demographics_piechart"
-							spriteType = "GFX_species_piechart_default"
-							position = { x = 80 y = 35 }
-						}
-
-						iconType = {
-							name = "demographics_piechart_overlay"
-							spriteType = "GFX_pie_chart_overlay"
-							position = { x = 28 y = 33 }
-						}
-
-						iconType = {
-							name = "demographics_piechart_hover"
-							spriteType = "GFX_species_piechart_hover_colored"
-							position = { x = 80 y = 32 }
-						}
-
-						# uses strata_piechart_entry
-						smoothListboxType = {
-							name = "demographics_list"
-							position = { x = 148 y = 35 }
-							size = { x = 141 y = 103 }
-							scrollbartype = "standardlistbox_slider"
-							orientation = "UPPER_LEFT"
-						}
+						text = "+03"
+						position = { x = 22 y = 0 }
+						maxWidth = 40
+						maxHeight = 18
+						fixedSize = yes
+						format = left
 					}
 				}
 
-				#<--------------------- Sector Managment --------------------------->
+                # Demographicss
+                smoothListboxType = {
+                    name = "demographics_list"
+                    background = ""
+					position = { x = 10 y = 45 }
+                    size = { x = 230 y = 325 }
+                    scrollbarType = "standardlistbox_slider"
+                    borderSize = { x = 0 y = 0 }
+                    orientation = "UPPER_LEFT"
+                    spacing = 5
+                }
+            }
 
-				containerWindowType = {
-					name = "sector_info"
-					size = { width = 302 height = 64 }
-					position = { x = 5 y = 244 }
+            #<--------------------- Sector Managment --------------------------->
 
-					background = {
-						name = "sector_info_background"
-						spriteType = "GFX_dark_area"
-						alpha = 1.2
-						alwaysTransparent = yes
-					}
+            containerWindowType = {
+                name = "sector_info"
+                size = { width = 270 height = 64 }
+                position = { x = 570 y = 57 }
 
-					buttonType = {
-						name = "sector_action_button"
-						position = { x = 256 y = 13 }
-						size = { x = 35 y = 35 }
-						quadTextureSprite = "GFX_button_sector_new"
-					}
-
-					buttonType = {
-						name = "sector_edit_button"
-						position = { x = 222 y = 13 }
-						size = { x = 35 y = 35 }
-						quadTextureSprite = "GFX_edit_sectors"
-						pdx_tooltip = "EDIT_SECTOR_BUTTON"
-					}
-
-					instantTextBoxType = {
-						name = "sector_name"
-						font = "malgun_goth_24"
-						text = "SECTOR NAME"
-						position = { x = 28 y = 10 }
-						maxWidth = 200
-						maxHeight = 30
-						fixedSize = yes
-						format = left
-						orientation = upper_left
-						alwaysTransparent = yes
-						text_color_code = "E"
-					}
-
-					instantTextBoxType = {
-						name = "sector_type"
-						font = "cg_16b"
-						text = "SECTOR TYPE"
-						position = { x = 30 y = 36 }
-						maxWidth = 130
-						maxHeight = 30
-						fixedSize = yes
-						format = left
-						orientation = upper_left
-						alwaysTransparent = yes
-					}
-
-					buttonType = {
-						name = "open_sector_view"
-						spriteType = "GFX_sector_cap_icon"
-						position = { x = 4 y = 22 }
-						scale = 0.8
-						pdx_tooltip = "OPEN_EMPIRE_VIEW_SECTOR"
-					}
+				background = {
+					name = "sector_info_background"
+					spriteType = "GFX_dark_area"
+					alpha = 1.2
+					alwaysTransparent = yes
 				}
 
-				#<--------------------- Planetary Ascension --------------------------->
+                buttonType = {
+                    name = "sector_action_button"
+                    position = { x = 224 y = 13 }
+                    size = { x = 35 y = 35 }
+                    quadTextureSprite = "GFX_button_sector_new"
+                }
 
-				containerWindowType = {
-					name = "ascension_info"
-					size = { width = 302 height = 313 }
-					position = { x = 5 y = 310 }
+                buttonType = {
+                    name = "sector_edit_button"
+                    position = { x = 190 y = 13 }
+                    size = { x = 35 y = 35 }
+                    quadTextureSprite = "GFX_edit_sectors"
+                    pdx_tooltip = "EDIT_SECTOR_BUTTON"
+                }
 
-					background = {
-						name = "ascension_info_background"
-						spriteType = "GFX_planetary_ascension_bg"
-						alwaysTransparent = yes
-					}
+                instantTextBoxType = {
+                    name = "sector_name"
+                    font = "malgun_goth_24"
+                    text = "SECTOR NAME"
+                    position = { x = 28 y = 10 }
+                    maxWidth = 170
+                    maxHeight = 30
+                    fixedSize = yes
+                    format = left
+                    orientation = upper_left
+                    alwaysTransparent = yes
+                    text_color_code = "E"
+                }
 
-					buttonType = {
-						name = "upgrade_ascension_tier_button"
-						position = { x = 256 y = 8 }
-						quadTextureSprite = "GFX_button_upgrade_ascension_tier"
-					}
+                instantTextBoxType = {
+                    name = "sector_type"
+                    font = "cg_16b"
+                    text = "SECTOR TYPE"
+                    position = { x = 30 y = 36 }
+                    maxWidth = 100
+                    maxHeight = 30
+                    fixedSize = yes
+                    format = left
+                    orientation = upper_left
+                    alwaysTransparent = yes
+                }
 
-					iconType = {
-						name = "ascension_tier_icon"
-						quadTextureSprite = "GFX_ascension_tier"
-						position = { x = 12 y = 17 }
-						frame = 6
-					}
+                buttonType = {
+                    name = "open_sector_view"
+                    spriteType = "GFX_sector_cap_icon"
+                    position = { x = 4 y = 22 }
+                    scale = 0.8
+                    pdx_tooltip = "OPEN_EMPIRE_VIEW_SECTOR"
+                }
+            }
 
-					instantTextBoxType = {
-						name = "ascension_tier"
-						font = "malgun_goth_24"
-						text = ""
-						position = { x = 40 y = 15 }
-						maxWidth = 212
-						maxHeight = 30
-						fixedSize = yes
-						format = left
-					}
+			#<--------------------- Planetary Ascension --------------------------->
 
-					instantTextBoxType = {
-						name = "ascension_text"
-						font = "cg_16b"
-						text = "PLANET_ASCENSION_TEXT_NONE"
-						position = { x = 10 y = 50 }
-						maxWidth = 282
-						maxHeight = 165
-						fixedSize = yes
-						format = left
-					}
+			containerWindowType = {
+				name = "ascension_info"
+				size = { width = 270 height = 313 }
+				position = { x = 570 y = 123 }
+
+				background = {
+					name = "ascension_info_background"
+					spriteType = "GFX_planetary_ascension_bg"
+					alwaysTransparent = yes
+				}
+
+				buttonType = {
+					name = "upgrade_ascension_tier_button"
+					position = { x = 224 y = 8 }
+					quadTextureSprite = "GFX_button_upgrade_ascension_tier"
+				}
+
+				iconType = {
+					name = "ascension_tier_icon"
+					quadTextureSprite = "GFX_ascension_tier"
+					position = { x = 12 y = 17 }
+					frame = 6
+				}
+
+				instantTextBoxType = {
+					name = "ascension_tier"
+					font = "malgun_goth_24"
+					text = ""
+					position = { x = 40 y = 15 }
+					maxWidth = 180
+					maxHeight = 30
+					fixedSize = yes
+					format = left
+				}
+
+				instantTextBoxType = {
+					name = "ascension_text"
+					font = "cg_16b"
+					text = "PLANET_ASCENSION_TEXT_NONE"
+					position = { x = 10 y = 50 }
+					maxWidth = 250
+					maxHeight = 165
+					fixedSize = yes
+					format = left
+				}
+
+				iconType = {
+					name = "empire_header_line"
+					quadTextureSprite = "GFX_line_horizontal"
+					position = { x = 10 y = 220 }
+					alwaysTransparent = yes
+				}
+
+				buttonType = {
+					name = "decisions_button"
+					position = { x = 65 y = 240 }
+					spriteType = "GFX_standard_button_116_34"
+					buttonFont = "cg_16b"
+					text = "DECISIONS_TITLE"
+					font = "cg_16b"
+					#orientation = UPPER_RIGHT
+					oversound = mouse_over
+					navLeft = "change"
+					shortCut = "N"
+					pdx_tooltip = "DECISIONS_TOOLTIP"
 				}
 			}
 		}
@@ -2447,18 +1564,18 @@ guiTypes = {
 
 		containerWindowType = {
 			name = "population_window"
-			size = { width = 1123 height = 400 }
+			size = { width = 811 height = 400 }
 			position = { x = 1 y = 206 }
 
 			#Jobs Art BG Box  ------ 5 px all around for art pading
 			containerWindowType = {
 				name = "Jobs_BG"
-				size = { width = 1148 height = 380 }
-				position = { x = 3 y = 50 }
+				size = {width = 838 height = 389}
+				position = { x = 5 y = 45 }
 
 				background = {
 					name = "jobs_bg_art"
-					quadTextureSprite = "GFX_button_job_tile_gradient"
+					quadTextureSprite = "GFX_planet_bg_tile_frame"
 				}
 			}
 
@@ -2495,12 +1612,12 @@ guiTypes = {
 				instantTextBoxType = {
 					name = "job_desc_text"
 					font = "cg_16b"
-					position = { x = 120 y = 37 }
+					position = { x = 160 y = 40 }
 					text = "FAVORITE_JOB_DESC"
 					maxWidth = 320
 					maxHeight = 20
 					fixedSize = yes
-					format = left
+					format = right
 					orientation = upper_left
 					text_color_code = "E"
 				}
@@ -2508,7 +1625,7 @@ guiTypes = {
 
 			buttonType = {
 				name = "resettle_button"
-				position = { x = 842 y = 49 }
+				position = { x = 530 y = 49 }
 				spriteType = "GFX_standard_button_116_34"
 				buttonFont = "cg_16b"
 				text = "POP_ACTION_RESETTLE"
@@ -2520,8 +1637,8 @@ guiTypes = {
 
 			buttonType = {
 				name = "restore_jobs_button"
-				position = { x = 977 y = 60 }
-				size = { x = 160 y = 36 }
+				position = { x = 665 y = 60 }
+				size = { x = 160 y = 35 }
 				quadTextureSprite = "GFX_button_light"
 				buttonText = "Restore Jobs ( 10 )"
 				buttonFont = "cg_16b"
@@ -2533,86 +1650,112 @@ guiTypes = {
 				name = "pop_categories_list" # Uses planet_pop_category_entry
 				position = { x = 20 y = 100 }
 				background = ""
-				size = { x = 1123 y = 326 }
+				size = { x = 811 y = 326 }
 				scrollbarType = "standardlistbox_slider"
 				borderSize = { x = 0 y = 0 }
 				orientation = "UPPER_LEFT"
 				spacing = 6
 			}
 
-			containerWindowType = {
-				name = "strata_summary_side_window"
-				size = { width = 312 height = 631 }
-				position = { x = 849 y = -197 }
+			# Planet Amenities
+			#containerWindowType = {
+			#	name = "pops_tab_amenities_window"
+			#	size = { width = 76 height = 34 }
+			#	position = { x = 9 y = 350 }
 
-				containerWindowType = {
-					name = "strata_summary"
-					size = { width = 296 height = 200 }
-					position = { x = 5 y = 43 }
+			#	background = {
+			#		name = "background"
+			#		spriteType = "GFX_dark_area_cut"
+			#	}
 
-					background = {
-						name = "upkeep_back"
-						spriteType = "GFX_button_job_tile"
-						alwaysTransparent = yes
-					}
+			#	iconType = {
+			#		name = "planet_amenities_icon"
+			#		spriteType = "GFX_planet_view_planet_amenities"
+			#		position = { x = 8 y = 5 }
+			#		tooltip_mode_enabled = yes
+			#	}
 
-					instantTextBoxType = {
-						name = "header"
-						font = "malgun_goth_24"
-						text = "STRATA_SUMMARY_TITLE"
-						position = { x = 10 y = 5 }
-						text_color_code = "E"
-					}
+			#	iconType = {
+			#		name = "planet_amenities_no_happiness_icon"
+			#		spriteType = "GFX_planet_view_planet_amenities_no_happiness"
+			#		position = { x = 8 y = 5 }
+			#		tooltip_mode_enabled = yes
+			#	}
 
-					containerWindowType = {
-						name = "strata_piechart_window"
-						position = { x = 0 y = 35 }
-						size = { width = 296 height = 165 }
-						moveable = no
+			#	instantTextBoxType={
+			#		name = "planet_amenities_amount"
+			#		font = "cg_16b"
+			#		position = { x = 32 y = 9 }
+			#		text = "10"
+			#		maxWidth = 40
+			#		maxHeight = 20
+			#		fixedSize = yes
+			#		format = center
+			#	}
+			#}
 
-						instantTextBoxType = {
-							name = "job_types_amount"
-							font = "cg_16b"
-							text = "0 Job Types"
-							position = { x = 10 y = 0 }
-						}
+			# Planet Pops
+			#containerWindowType = {
+			#	name = "pops_tab_pops_window"
+			#	size = { width = 76 height = 34 }
+			#	position = { x = 88 y = 313 }
 
-						iconType = {
-							name = "strata_piechart"
-							spriteType = "GFX_species_piechart_default"
-							position = { x = 80 y = 35 }
-						}
+			#	background = {
+			#		name = "background"
+			#		spriteType = "GFX_dark_area_cut"
+			#	}
 
-						iconType = {
-							name = "strata_piechart_overlay"
-							spriteType = "GFX_pie_chart_overlay"
-							position = { x = 28 y = 33 }
-						}
+			#	iconType = {
+			#		name = "planet_pops_icon"
+			#		spriteType = "GFX_pop"
+			#		position = { x = 8 y = 1 }
+			#		scale = 1
+			#		tooltip_mode_enabled = yes
+			#	}
 
-						iconType = {
-							name = "strata_piechart_hover"
-							spriteType = "GFX_species_piechart_hover_colored"
-							position = { x = 80 y = 32 }
-						}
+			#	instantTextBoxType={
+			#		name = "planet_pops_amount"
+			#		font = "cg_16b"
+			#		position = { x = 32 y = 8 }
+			#		text = "12"
+			#		maxWidth = 40
+			#		maxHeight = 20
+			#		fixedSize = yes
+			#		format = center
+			#	}
+			#}
 
-						# uses strata_piechart_entry
-						smoothListboxType = {
-							name = "strata_list"
-							position = { x = 148 y = 10 }
-							size = { x = 141 y = 155 }
-							scrollbartype = "standardlistbox_slider"
-							orientation = "UPPER_LEFT"
-						}
-					}
-				}
-			}
+			# Planet Housing
+			#containerWindowType = {
+			#	name = "pops_tab_housing_window"
+			#	size = { width = 76 height = 34 }
+			#	position = { x = 88 y = 350 }
+
+			#	background = {
+			#		name = "background"
+			#		spriteType = "GFX_dark_area_cut"
+			#	}
+
+			#	iconType = {
+			#		name = "planet_housing_icon"
+			#		spriteType = "GFX_planet_view_planet_housing"
+			#		position = { x = 7 y = 5 }
+			#		tooltip_mode_enabled = yes
+			#	}
+
+			#	instantTextBoxType={
+			#		name = "planet_housing_amount"
+			#		font = "cg_16b"
+			#		position = { x = 32 y = 8 }
+			#		text = "10"
+			#		maxWidth = 40
+			#		maxHeight = 20
+			#		fixedSize = yes
+			#		format = center
+			#	}
+			#}
 		}
 
-		containerWindowType = {
-			name = "arkship_window"
-			size = { width = 500 height = 400 }
-			position = { x = 0 y = 200 }
-		}
 
 		# Armies -------------------- COMBAT SCREEN ------------------------->
 		containerWindowType = {
@@ -2630,11 +1773,11 @@ guiTypes = {
 					name = "defender_power"
 					font = "cg_16b"
 					text = "Defender Power: 15"
-					position = { x = 80 y = 155 }
+					position = { x = 240 y = 155 }
 					maxWidth = 200
 					maxHeight = 20
 					fixedSize = yes
-					format = right
+					format = left
 					orientation = upper_left
 					alwaysTransparent = yes
 				}
@@ -2710,7 +1853,7 @@ guiTypes = {
 					name = "defender_reserves"
 					font = "cg_16b"
 					text = "GROUND_COMBAT_RESERVES"
-					position = { x = 100 y = 170 }
+					position = { x = 100 y = 165 }
 					maxWidth = 200
 					maxHeight = 20
 					fixedSize = yes
@@ -2724,11 +1867,11 @@ guiTypes = {
 					name = "attacker_power"
 					font = "cg_16b"
 					text = "Attacker Power: 15"
-					position = { x = 440 y = 155 }
+					position = { x = 335 y = 155 }
 					maxWidth = 200
 					maxHeight = 20
 					fixedSize = yes
-					format = left
+					format = right
 					orientation = upper_left
 					alwaysTransparent = yes
 				}
@@ -2849,61 +1992,6 @@ guiTypes = {
 					orientation = upper_left
 					alwaysTransparent = yes
 				}
-
-				# Side window
-				containerWindowType = {
-					name = "combat_side_window"
-					size = { width = 312 height = 631 }
-					position = { x = 785 y = -191 }
-
-					# Orbiting armies
-					containerWindowType = {
-						name = "orbiting_armies_window"
-						size = { width = 302 height = 590 }
-						position = { x = 5 y = 40 }
-
-						buttonType = {
-							name = "orbiting_title_background"
-							position = { x = 0 y = 4 }
-							spriteType = "GFX_dark_area"
-							size = { x = 300 y = 41 }
-							alwaysTransparent = yes
-						}
-
-						instantTextBoxType = {
-							name = "header"
-							font = "malgun_goth_24"
-							text = "ORBITING_ARMIES"
-							position = { x = 49 y = 12 }
-							maxWidth = 195
-							maxHeight = 20
-							fixedSize = yes
-							orientation = "UPPER_LEFT"
-							text_color_code = "E"
-							format = CENTER
-						}
-
-						containerWindowType = {
-							name = "orbiting_armies"
-							size = { width = 300 height = 541 }
-							position = { x = 0 y = 45 }
-
-							background = {
-								name = "orbiting_list_background"
-								spriteType = "GFX_tiles_frame"
-							}
-
-							smoothListBoxType = {
-								name = "orbiting_armies_list"
-								position = { x = 3 y = 4 }
-								orientation = upper_left
-								size = { x = 294 y = 334 }
-								borderSize = { x = 0 y = 0 }
-								scrollbartype = "standardlistbox_slider"
-							}
-						}
-					}
-				}
 			}
 
 			containerWindowType = {
@@ -2911,10 +1999,62 @@ guiTypes = {
 				size = { width = 500 height = 400 }
 				position = { x = 0 y = 0 }
 
+				#Devastation Box
+				containerWindowType = {
+				name = "defenses_window"
+				size = { width = 204 height = 90 } #5 px padding for art
+				position = {x = 355 y = 50}
+
+					background = {
+						name = "devastation_bg"
+						quadTextureSprite = "GFX_planet_bg_tile_frame"
+					}
+
+					# Needs Code --- Arrow moves left to right according to percent of Devastation
+					#iconType = {
+					#	name = "devastation_progress_arrow"
+					#	spriteType = "GFX_devastation_arrow"
+					#	position = { x = 24 y = 68}
+					#	scale = 1
+					#}
+
+					instantTextBoxType = {
+						name = "title_text"
+						font = "malgun_goth_24"
+						position = { x = 75 y = 18 }
+						text = "DEVASTATION"
+						maxWidth = 210
+						maxHeight = 20
+						fixedSize = yes
+						format = left
+						orientation = upper_left
+
+					}
+
+					# Needs Code ---- Should display proper version of icon.
+					iconType = {
+						name = "devastation_icon_armies"
+						position = { x = 40 y = 19}
+						spriteType = "GFX_planet_devastation"
+						alwaysTransparent = yes
+						scale = 0.9
+					}
+
+				}
+
+				# Devastation Icon
+				iconType = {
+					name = "planet_devastation"
+					spriteType = "GFX_devastation_bar"
+					position = { x = 373 y = 90 }
+					frame = 1
+				}
+
+
 				#Armies Art BG Box  ------ 5 px all around for art pading
 				containerWindowType = {
 					name = "Armies_BG"
-					size = { width = 845 height = 390 }
+					size = {width = 350 height = 390}
 					position = { x = 5 y = 50 }
 
 					background = {
@@ -2951,512 +2091,434 @@ guiTypes = {
 						fixedSize = yes
 						format = left
 						orientation = upper_left
-						text_color_code = "E"
 					}
 				}
 
-				#Stats
-				containerWindowType = {
-					name = "armies_stats_window"
+				#Armies Buttons
+				buttonType = {
+					name = "recruit_button"
+					position = { x = 212 y = 49 }
+					spriteType = "GFX_standard_button_116_34"
+					buttonFont = "cg_16b"
+					text = "RECRUIT"
+					pdx_tooltip = "RECRUIT_INFO"
+					font = "cg_16b"
+					orientation = UPPER_LEFT
+					oversound = mouse_over
+					navLeft = "change"
+					shortcut = "B"
+				}
+
+				buttonType = {
+					name = "embark_all_button"
+					position = { x = 212 y = 88 }
+					spriteType = "GFX_standard_button_116_34"
+					buttonFont = "cg_16b"
+					text = "PLANET_VIEW_EMBARK_ALL"
+					pdx_tooltip = "PLANET_VIEW_EMBARK_INFO"
+					font = "cg_16b"
+					orientation = UPPER_LEFT
+					oversound = mouse_over
+					navLeft = "change"
+				}
+
+				#Broken
+				#Armies Strength Garrison & Assault
+				instantTextBoxType = {
+					name = "garrison_header"
+					font = "cg_16b"
+					text = "PLANET_VIEW_GARRISON"
 					position = { x = 20 y = 100 }
-					size = { width = 495 height = 80 }
+					maxWidth = 110
+					maxHeight = 40
+					fixedSize = yes
+					format = left
+					orientation = upper_left
+					#alwaysTransparent = yes
+					pdx_tooltip = "GARRISON_ARMY"
+				}
+				instantTextBoxType = {
+					name = "garrison_power"
+					font = "cg_16b"
+					text = "15"
+					position = { x = 20 y = 120 }
+					maxWidth = 110
+					maxHeight = 40
+					fixedSize = yes
+					format = left
+					orientation = upper_left
+					#alwaysTransparent = yes
+					pdx_tooltip = "GARRISON_ARMY"
+				}
+				instantTextBoxType = {
+					name = "garrison_assault_header"
+					font = "cg_16b"
+					text = "PLANET_VIEW_ASSAULT"
+					position = { x = 127 y = 100 }
+					maxWidth = 110
+					maxHeight = 40
+					fixedSize = yes
+					format = left
+					orientation = upper_left
+					#alwaysTransparent = yes
+					pdx_tooltip = "ASSAULT_ARMY"
+				}
 
-					# Army checkboxes
-					instantTextBoxType = {
-						name = "deploy_in_orbit_text"
-						font = "cg_16b"
-						text = "DEPLOY_IN_ORBIT"
-						position = { x = 210 y = 0 }
-						maxWidth = 255
-						maxHeight = 40
-						format = right
-						orientation = upper_left
-						pdx_tooltip = "DEPLOY_IN_ORBIT_DESC"
-					}
-					checkboxType = {
-						name = "deploy_in_orbit_checkbox"
-						quadTextureSprite = "GFX_checkbox_20_20_01"
-						position = { x = 470 y = -7 }
-						pdx_tooltip = "DEPLOY_IN_ORBIT_DESC"
-					}
-					instantTextBoxType = {
-						name = "include_in_army_builder_text"
-						font = "cg_16b"
-						text = "ARMY_BUILDER_CHECKBOX"
-						position = { x = 210 y = 20 }
-						maxWidth = 255
-						maxHeight = 40
-						format = right
-						orientation = upper_left
-						pdx_tooltip = "INCLUDE_IN_SECTOR_BUILDER_DESC"
-					}
-					checkboxType = {
-						name = "army_builder_checkbox"
-						quadTextureSprite = "GFX_checkbox_20_20_01"
-						position = { x = 470 y = 14 }
-						pdx_tooltip = "INCLUDE_IN_SECTOR_BUILDER_DESC"
-					}
+				instantTextBoxType = {
+					name = "garrison_assault_power"
+					font = "cg_16b"
+					text = "15"
+					position = { x = 127 y = 120 }
+					maxWidth = 110
+					maxHeight = 40
+					fixedSize = yes
+					format = left
+					orientation = upper_left
+					#alwaysTransparent = yes
+					pdx_tooltip = "ASSAULT_ARMY"
+				}
 
-					#Armies Strength Garrison & Assault
-					instantTextBoxType = {
-						name = "garrison_power"
-						font = "cg_16b"
-						text = "15"
-						position = { x = 0 y = 0 }
-						maxWidth = 200
-						maxHeight = 40
-						fixedSize = yes
-						format = left
-						orientation = upper_left
-						pdx_tooltip = "GARRISON_ARMY"
-					}
-					instantTextBoxType = {
-						name = "garrison_assault_power"
-						font = "cg_16b"
-						text = "15"
-						position = { x = 0 y = 20 }
-						maxWidth = 200
-						maxHeight = 40
-						fixedSize = yes
-						format = left
-						orientation = upper_left
-						pdx_tooltip = "ASSAULT_ARMY"
-					}
+				instantTextBoxType = {
+					name = "deploy_in_orbit_text"
+					font = "cg_16b"
+					text = "DEPLOY_IN_ORBIT"
+					position = { x = 10 y = 140 }
+					maxWidth = 300
+					maxHeight = 40
+					format = right
+					orientation = upper_left
+					pdx_tooltip = "DEPLOY_IN_ORBIT_DESC"
+				}
+
+				checkboxType = {
+					name = "deploy_in_orbit_checkbox"
+					quadTextureSprite = "GFX_checkbox_20_20_01"
+					position = { x = 315 y = 133 }
+					pdx_tooltip = "DEPLOY_IN_ORBIT_DESC"
+				}
+
+				instantTextBoxType = {
+					name = "include_in_army_builder_text"
+					font = "cg_16b"
+					text = "ARMY_BUILDER_CHECKBOX"
+					position = { x = 10 y = 168 }
+					maxWidth = 300
+					maxHeight = 40
+					format = right
+					orientation = upper_left
+					pdx_tooltip = "INCLUDE_IN_SECTOR_BUILDER_DESC"
+				}
+
+				checkboxType = {
+					name = "army_builder_checkbox"
+					quadTextureSprite = "GFX_checkbox_20_20_01"
+					position = { x = 315 y = 162 }
+					pdx_tooltip = "INCLUDE_IN_SECTOR_BUILDER_DESC"
 				}
 
 				#Armies List
 				containerWindowType = {
-					name = "armies_list_window"
-					position = { x = 20 y = 150 }
-					size = { width = 500 height = 250 }
+					name = "planet_armies"
+					size = { width = 320 height = 235 }
+					position = { x = 20 y = 193 }
 
-					# Armies List header
-					buttonType = {
-						name = "armies_count_background"
-						position = { x = 0 y = 0 }
-						spriteType = "GFX_dark_area"
-						size = { x = 496 y = 41 }
+					background = {
+						name = "build_queue_background"
+						spriteType = "GFX_tiles_frame"
+					}
+
+					instantTextBoxType = {
+						name = "no_armies"
+						font = "malgun_goth_24"
+						text = "NO_ARMIES"
+						position = { x = 0 y = 8 }
+						maxWidth = 280
+						maxHeight = 20
+						fixedSize = yes
+						format = center
+						orientation = upper_left
 						alwaysTransparent = yes
 					}
+
+					smoothListBoxType = {
+						name = "armies_list"
+						position = { x = 4 y = 5 }
+						size = { x = 312.5 y = 225 }
+						spacing = 4
+						scrollbartype = "standardlistbox_slider"
+						autohide_scrollbar = yes
+					}
+				}
+
+				# General
+				containerWindowType = {
+					name = "title_general"
+					size = { width = 180 height = 180 }
+					position = { x = 564 y = 30 }
+
+
+					iconType = {
+						name = "title_hex"
+						quadTextureSprite = "GFX_hex_bg"
+						position = { x = -13 y = 10 }
+					}
+
+					iconType = {
+						name = "title_line"
+						quadTextureSprite = "GFX_line_short"
+						position = { x = 0 y = 45 }
+					}
+
 					instantTextBoxType = {
-						name = "armies_count"
+						name = "title_text"
 						font = "malgun_goth_24"
-						text = "PLANET_VIEW_ARMIES_COUNT"
-						position = { x = 5 y = 8 }
-						maxWidth = 250
-						maxHeight = 40
+						position = { x = 05 y = 28 }
+						text = "GENERAL_TITLE"
+						maxWidth = 168
+						maxHeight = 20
 						fixedSize = yes
 						format = left
 						orientation = upper_left
-						text_color_code = "E"
-					}
-
-					#Armies Buttons
-					buttonType = {
-						name = "embark_all_button"
-						position = { x = 362 y = -8 }
-						spriteType = "GFX_standard_button_116_34"
-						buttonFont = "cg_16b"
-						text = "PLANET_VIEW_EMBARK_ALL"
-						pdx_tooltip = "PLANET_VIEW_EMBARK_INFO"
-						font = "cg_16b"
-						orientation = UPPER_LEFT
-						oversound = mouse_over
-						navLeft = "change"
-					}
-
-					#Armies List
-					containerWindowType = {
-						name = "planet_armies"
-						size = { width = 495 height = 235 }
-						position = { x = 0 y = 43 }
-
-						background = {
-							name = "build_queue_background"
-							spriteType = "GFX_tiles_frame"
-						}
-
-						instantTextBoxType = {
-							name = "no_armies"
-							font = "malgun_goth_24"
-							text = "NO_ARMIES"
-							position = { x = 0 y = 8 }
-							maxWidth = 420
-							maxHeight = 20
-							fixedSize = yes
-							format = center
-							orientation = upper_left
-							alwaysTransparent = yes
-						}
-
-						smoothListBoxType = {
-							name = "armies_list"
-							position = { x = 4 y = 5 }
-							size = { x = 487.5 y = 225 }
-							spacing = 4
-							scrollbartype = "standardlistbox_slider"
-							autohide_scrollbar = yes
-						}
 					}
 				}
 
-				#Recruitment List
 				containerWindowType = {
-					name = "recruitment_list_window"
-					position = { x = 520 y = 60 }
-					size = { width = 320 height = 380 }
+					name = "general_portrait_container"
+					position = { x = 569 y = 92 }
+					size = { width = 270 height = 100 }
 
-					# Recruitment List header
-					buttonType = {
-						name = "armies_count_background"
-						position = { x = 0 y = 0 }
+					background = {
+						name = "leader_background"
 						spriteType = "GFX_dark_area"
-						size = { x = 321 y = 41 }
 						alwaysTransparent = yes
 					}
+				}
+
+				# Army Build Queue
+				containerWindowType = {
+					name = "army_build_queue"
+					size = { width = 270 height = 229 }
+					position = { x = 569 y = 200 }
+
+					background = {
+						name = "build_queue_background"
+						spriteType = "GFX_tiles_frame"
+					}
+
 					instantTextBoxType = {
-						name = "recruit_header"
+						name = "no_constructions"
 						font = "malgun_goth_24"
-						text = "RECRUITMENT"
-						position = { x = 5 y = 8 }
-						maxWidth = 250
-						maxHeight = 40
+						text = "QUEUE"
+						position = { x = 0 y = 10 }
+						maxWidth = 270
+						maxHeight = 20
 						fixedSize = yes
-						format = left
+						format = center
 						orientation = upper_left
-						text_color_code = "E"
-					}
-
-					# Recruitment list
-					containerWindowType = {
-						name = "recruitment_window"
-						size = { width = 320 height = 325 }
-						position = { x = 0 y = 43 }
-
-						background = {
-							name = "build_queue_background"
-							spriteType = "GFX_tiles_frame"
-						}
-
-						# Armies
-						smoothListboxType = {
-							name = "recruitment_list"
-							position = { x = 4 y = 5 }
-							background = "GFX_tiles_dark_area_cut_8"
-							size = { x = 312.5 y = 315 }
-							scrollbarType = "standardlistbox_slider"
-							spacing = 6
-						}
-					}
-				}
-
-				# Side window
-				containerWindowType = {
-					name = "defenses_side_window"
-					size = { width = 312 height = 631 }
-					position = { x = 850 y = -191 }
-
-					# General
-					containerWindowType = {
-						name = "title_general"
-						size = { width = 180 height = 180 }
-						position = { x = 5 y = 14 }
-
-						iconType = {
-							name = "title_hex"
-							quadTextureSprite = "GFX_hex_bg"
-							position = { x = -13 y = 10 }
-							alwaysTransparent = yes
-						}
-
-						iconType = {
-							name = "title_line"
-							quadTextureSprite = "GFX_line_short"
-							position = { x = 0 y = 45 }
-						}
-
-						instantTextBoxType = {
-							name = "title_text"
-							font = "malgun_goth_24"
-							position = { x = 05 y = 28 }
-							text = "GENERAL_TITLE"
-							maxWidth = 168
-							maxHeight = 20
-							fixedSize = yes
-							format = left
-							orientation = upper_left
-						}
-					}
-
-					containerWindowType = {
-						name = "general_portrait_container"
-						position = { x = 5 y = 76 }
-						size = { width = 302 height = 100 }
-
-						background = {
-							name = "leader_background"
-							spriteType = "GFX_dark_area"
-							alwaysTransparent = yes
-						}
-					}
-
-					# Army Build Queue
-					containerWindowType = {
-						name = "army_build_queue_window"
-						size = { width = 302 height = 342 }
-						position = { x = 5 y = 240 }
-
-						buttonType = {
-							name = "army_build_queue_title_background"
-							position = { x = 0 y = 4 }
-							spriteType = "GFX_dark_area"
-							size = { x = 300 y = 41 }
-							alwaysTransparent = yes
-						}
-
-						instantTextBoxType = {
-							name = "header"
-							font = "malgun_goth_24"
-							text = "QUEUE"
-							position = { x = 49 y = 12 }
-							maxWidth = 195
-							maxHeight = 20
-							fixedSize = yes
-							orientation = "UPPER_LEFT"
-							text_color_code = "E"
-							format = CENTER
-						}
-
-						containerWindowType = {
-							name = "army_build_queue"
-							size = { width = 300 height = 342 }
-							position = { x = 0 y = 45 }
-
-							background = {
-								name = "build_queue_background"
-								spriteType = "GFX_tiles_frame"
-							}
-
-							smoothListBoxType = {
-								name = "build_queue"
-								position = { x = 3 y = 4 }
-								orientation = upper_left
-								size = { x = 294 y = 334 }
-								borderSize = { x = 0 y = 0 }
-								scrollbartype = "standardlistbox_slider"
-							}
-						}
-					}
-				}
-
-				# Orbiting Armies
-				containerWindowType = {
-					name = "orbiting_armies_window"
-					position = { x = 520 y = 60 }
-					size = { width = 320 height = 380 }
-
-					# Orbiting List header
-					buttonType = {
-						name = "armies_count_background"
-						position = { x = 0 y = 0 }
-						spriteType = "GFX_dark_area"
-						size = { x = 321 y = 41 }
 						alwaysTransparent = yes
 					}
+
+					smoothListBoxType = {
+						name = "build_queue"
+						position = { x = 3 y = 4 }
+						orientation = upper_left
+						size = { x = 263 y = 220 }
+						borderSize = { x = 0 y = 0 }
+						scrollbartype = "standardlistbox_slider"
+					}
+				}
+
+				# Orbiting Army
+				containerWindowType = {
+					name = "orbiting_armies"
+					size = { width = 200 height = 290 }
+					position = { x = 360 y = 140 }
+
+					background = {
+						name = "orbiting_armies_bg"
+						spriteType = "GFX_tiles_frame"
+					}
+
 					instantTextBoxType = {
 						name = "orbiting_title"
 						font = "malgun_goth_24"
 						text = "ORBITING_ARMIES"
-						position = { x = 5 y = 8 }
-						maxWidth = 250
-						maxHeight = 40
+						position = { x = 0 y = 10 }
+						maxWidth = 200
+						maxHeight = 20
+						fixedSize = yes
+						format = center
+						orientation = upper_left
+						alwaysTransparent = yes
+					}
+
+					iconType = {
+						name = "orbiting_icon"
+						spriteType = "GFX_tr_unyielding_bulwark_of_harmony"
+						position = { x = 15 y = 70 }
+					}
+
+					instantTextBoxType = {
+						name = "orbiting_army_name"
+						font = "cg_16b"
+						text = "2nd Invasion Army"
+						position = { x = 70 y = 73 }
+						maxWidth = 300
+						maxHeight = 20
 						fixedSize = yes
 						format = left
 						orientation = upper_left
-						text_color_code = "E"
+						alwaysTransparent = yes
 					}
 
-					# Orbiting list
-					containerWindowType = {
-						name = "orbiting_armies"
-						size = { width = 320 height = 325 }
-						position = { x = 0 y = 43 }
+					instantTextBoxType = {
+						name = "orbiting_power"
+						font = "cg_16b"
+						text = "Strength: ico 159"
+						position = { x = 70 y = 93 }
+						maxWidth = 300
+						maxHeight = 20
+						fixedSize = yes
+						format = left
+						orientation = upper_left
+						alwaysTransparent = yes
+					}
 
-						background = {
-							name = "build_queue_background"
-							spriteType = "GFX_tiles_frame"
-						}
-
-						# Armies
-						smoothListboxType = {
-							name = "orbiting_armies_list"
-							position = { x = 4 y = 5 }
-							background = "GFX_tiles_dark_area_cut_8"
-							size = { x = 312.5 y = 315 }
-							scrollbarType = "standardlistbox_slider"
-							spacing = 6
-						}
+					buttonType = {
+						name = "land_armies"
+						position = { x = 30 y = 200 }
+						spriteType = "GFX_standard_button_116_34"
+						buttonFont = "cg_16b"
+						text = "FLEETORDER_LAND_ARMIES_TITLE"
+						font = "cg_16b"
+						orientation = UPPER_LEFT
+						oversound = mouse_over
 					}
 				}
 			}
 		}
 
-		# Holdings tab / Corporate tab -------------------- HOLDINGS SCREEN ------------------------->
+		# Holdings tab / Corporate tab
 		containerWindowType = {
 			name = "corporate_window"
 			size = { width = 500 height = 400 }
-			position = { x = 0 y = 200 }
+			position = { x = -10 y = 195 }
 
 			containerWindowType = {
 				name = "holdings_container"
-				size = { width = 850 height = 380 }
-				position = { x = 0 y = 55 }
+				size = { width = 553 height = 380 }
+				position = { x = 20 y = 60 }
+				verticalScrollbar = "right_vertical_slider_s"
+
+				background = {
+					name = "background"
+					spriteType = "GFX_dark_area_cut"
+				}
 
 				smoothListBoxType = {
 					name = "holding_type_box"
 					orientation = upper_left
-					spacing = 5
-					size = { x = 841 y = 370 }
-					position = { x = 5 y = 0 }
-					scrollbartype = "standardlistbox_slider_horizontal"
-					horizontal = 1
+					spacing = 2
+					size = { x = 540 y = 370 }
+					scrollbartype = "standardlistbox_slider"
 				}
 			}
 
 			containerWindowType = {
-				name = "corporate_side_window"
-				size = { width = 312 height = 631 }
-				position = { x = 850 y = -191 }
+				name = "holdings_planet_owner_resources"
+				size = { width = 270 height = 170 }
+				position = { x = 580 y = 60 }
 
-				containerWindowType = {
-					name = "holdings_planet_owner_resources"
-					size = { width = 302 height = 190 }
-					position = { x = 5 y = 45 }
-
-					background = {
-						name = "output_background"
-						spriteType = "GFX_dark_area"
-						alwaysTransparent = yes
-					}
-
-					buttonType = {
-						name = "holdings_planet_owner_production_title_background"
-						position = { x = 0 y = 0 }
-						spriteType = "GFX_dark_area"
-						size = { x = 302 y = 28 }
-						alwaysTransparent = yes
-					}
-
-					iconType = {
-						name = "positive_icon"
-						spriteType = "GFX_growth_positive"
-						position = { x = 86 y = 7 }
-					}
-
-					instantTextBoxType = {
-						name = "holdings_planet_owner_production_output_title"
-						font = "cg_16b"
-						text = "PLANETARY_PRODUCTION"
-						position = { x = 107 y = 7 }
-						maxWidth = 274
-						maxHeight = 20
-						fixedSize = yes
-						alwaysTransparent = yes
-					}
-
-					instantTextBoxType = {
-						name = "holdings_planet_owner_production_output_amount"
-						font = "cg_16b"
-						position = { x = 12  y = 35 }
-						text = "" # produced resources set in code
-						maxWidth = 278
-						maxHeight = 60
-						format = center
-						scrollbartype = "standardtext_slider_small"
-					}
-
-					buttonType = {
-						name = "holdings_planet_owner_consumption_title_background"
-						position = { x = 0 y = 91 }
-						spriteType = "GFX_dark_area"
-						size = { x = 302 y = 28 }
-						alwaysTransparent = yes
-					}
-
-					iconType = {
-						name = "negative_icon"
-						spriteType = "GFX_growth_negative"
-						position = { x = 99 y = 98 }
-					}
-
-					instantTextBoxType = {
-						name = "holdings_planet_owner_consumption_output_title"
-						font = "cg_16b"
-						text = "PLANETARY_DEFICIT"
-						position = { x = 121 y = 96 }
-						maxWidth = 274
-						maxHeight = 20
-						fixedSize = no
-						alwaysTransparent = yes
-					}
-
-					instantTextBoxType = {
-						name = "holdings_planet_owner_consumption_output_amount"
-						font = "cg_16b"
-						position = { x = 12 y = 125 }
-						text = "" # consumed resources set in code
-						maxWidth = 278
-						maxHeight = 50
-						format = center
-						scrollbartype = "standardtext_slider_small"
-					}
+				background = {
+					name = "output_background"
+					spriteType = "GFX_dark_area_cut"
 				}
 
-				containerWindowType = {
-					name = "holdings_build_queue_window"
-					size = { width = 302 height = 342 }
-					position = { x = 5 y = 240 }
+				buttonType = {
+					name = "country_flag"
+					quadTextureSprite = "GFX_empire_flag_48"
+					position = { x = 5 y = 10  }
+				}
 
-					buttonType = {
-						name = "holdings_build_queue_title_background"
-						position = { x = 0 y = 4 }
-						spriteType = "GFX_dark_area"
-						size = { x = 300 y = 41 }
-						alwaysTransparent = yes
-					}
+				instantTextBoxType = {
+					name = "holdings_planet_owner_production_output_title"
+					font = "cg_16b"
+					text = "PRODUCTION"
+					position = { x = 66 y = 8 }
+					maxWidth = 80
+					maxHeight = 20
+					fixedSize = yes
+					format = center
+					orientation = upper_left
+					alwaysTransparent = yes
+				}
 
-					instantTextBoxType = {
-						name = "header"
-						font = "malgun_goth_24"
-						text = "QUEUE"
-						position = { x = 49 y = 12 }
-						maxWidth = 195
-						maxHeight = 20
-						fixedSize = yes
-						orientation = "UPPER_LEFT"
-						text_color_code = "E"
-						format = CENTER
-					}
+				instantTextBoxType = {
+					name = "holdings_planet_owner_production_output_amount"
+					font = "cg_16b"
+					position = { x = 66  y = 36 }
+					text = "10"
+					maxWidth = 80
+					maxHeight = 60
+					fixedSize = yes
+					format = left
+				}
 
-					containerWindowType = {
-						name = "holdings_build_queue"
-						size = { width = 300 height = 342 }
-						position = { x = 0 y = 45 }
+				instantTextBoxType = {
+					name = "holdings_planet_owner_consumption_output_title"
+					font = "cg_16b"
+					text = "DEFICIT"
+					position = { x = 156 y = 8 }
+					maxWidth = 86
+					maxHeight = 20
+					fixedSize = yes
+					format = center
+					orientation = upper_left
+					alwaysTransparent = yes
+				}
 
-						background = {
-							name = "build_queue_background"
-							spriteType = "GFX_tiles_frame"
-						}
+				instantTextBoxType = {
+					name = "holdings_planet_owner_consumption_output_amount"
+					font = "cg_16b"
+					position = { x = 156 y = 36 }
+					text = "10"
+					maxWidth = 86
+					maxHeight = 60
+					fixedSize = yes
+					format = left
+				}
+			}
 
-						smoothListBoxType = {
-							name = "build_queue"
-							position = { x = 3 y = 4 }
-							orientation = upper_left
-							size = { x = 294 y = 334 }
-							borderSize = { x = 0 y = 0 }
-							scrollbartype = "standardlistbox_slider"
-						}
-					}
+			containerWindowType = {
+				name = "holdings_build_queue"
+				size = { width = 270 height = 200 }
+				position = { x = 580 y = 240 }
+
+				background = {
+					name = "build_queue_background"
+					spriteType = "GFX_tiles_frame"
+				}
+
+				instantTextBoxType = {
+					name = "no_constructions"
+					font = "malgun_goth_24"
+					text = "QUEUE"
+					position = { x = 0 y = 6 }
+					maxWidth = 270
+					maxHeight = 20
+					fixedSize = yes
+					format = center
+					orientation = upper_left
+					alwaysTransparent = yes
+				}
+
+				smoothListBoxType = {
+					name = "build_queue"
+					position = { x = 3 y = 4 }
+					orientation = upper_left
+					size = { x = 263 y = 189 }
+					borderSize = { x = 0 y = 0 }
+					scrollbartype = "standardlistbox_slider"
 				}
 			}
 		}
@@ -3551,33 +2613,6 @@ guiTypes = {
 			pdx_tooltip = "POPULATION_BUTTON"
 		}
 
-		# Arkship Tab
-		buttonType = {
-			name = "arkship_tab"
-			quadTextureSprite = "GFX_tab_2_inactive"
-			position = { x = 381 y = @tab_height }
-			orientation = lower_left
-			buttonText = "ARKSHIP_CONTROLS"
-			buttonFont = "cg_16b"
-			clicksound = "tab_click"
-			shortcut = "v"
-			oversound = no_sound
-			pdx_tooltip = "ARKSHIP_CONTROLS_BUTTON"
-		}
-
-		buttonType = {
-			name = "arkship_tab_active"
-			quadTextureSprite = "GFX_tab_2_active"
-			position = { x = 381 y = @tab_height }
-			orientation = lower_left
-			buttonText = "ARKSHIP_CONTROLS"
-			buttonFont = "cg_16b"
-			clicksound = "tab_click"
-			shortcut = "v"
-			oversound = no_sound
-			pdx_tooltip = "ARKSHIP_CONTROLS_BUTTON"
-		}
-
 		# Ground Combat Tab
 		buttonType = {
 			name = "armies_tab"
@@ -3635,22 +2670,13 @@ guiTypes = {
 		containerWindowType = {
 			name = "side_bar_window"
 			size = { width = 312 height = 631 }
-			moveable = yes
-			respect_parent_boundaries = no
 
 			origo = center
 			orientation = center
-			show_position = { x = 740 y = -15 }
-			hide_position = { x = 752 y = -16 }
+			show_position = { x = 584 y = -15 }
+			hide_position = { x = 596 y = -16 }
 			animation_time = 0
 			animation_type = decelerated
-
-			# spawn side bar on top of side panel instead of to the right of it
-			if_scaled_resolution = {
-				max_width = 1500
-				show_position = { x = 425 y = -15 }
-				hide_position = { x = 437 y = -16 }
-			}
 
 			background = {
 				name = "planet_view_spaceport_construction_panel_background"
@@ -3933,7 +2959,7 @@ guiTypes = {
 						iconType = {
 							name = "district_overlay_icon"
 							spriteType = "GFX_district_unknown"
-							position = { x = 50  y = 1 }
+							position = { x = 45  y = 1 }
 							alwaysTransparent = yes
 						}
 
@@ -4191,7 +3217,6 @@ guiTypes = {
 					name = "pop_job_info"
 					position = { x = 8 y = 376 }
 					size = { width = 294 height = 248 }
-					margin = { top = 5 }
 
 					background = {
 						name = "pop_background"
@@ -4223,7 +3248,7 @@ guiTypes = {
 					}
 
 					instantTextBoxType = {
-						name = "pop_factions"
+						name = "pop_faction"
 						font = "cg_16b"
 						text = "Faction: Peaceful Progress Network"
 						position = { x = 5 y = 36 }
@@ -4235,22 +3260,10 @@ guiTypes = {
 					}
 
 					instantTextBoxType = {
-						name = "wanted_factions"
-						font = "cg_16b"
-						text = "Hoped Faction: Progressist"
-						position = { x = 5 y = 54 }
-						maxWidth = 282
-						maxHeight = 20
-						fixedSize = yes
-						orientation = "UPPER_LEFT"
-						format = left
-					}
-
-					instantTextBoxType = {
 						name = "happiness"
 						font = "cg_16b"
 						text = "Happiness: 50%"
-						position = { x = 5 y = 72 }
+						position = { x = 5 y = 54 }
 						maxWidth = 282
 						maxHeight = 20
 						fixedSize = yes
@@ -4262,7 +3275,7 @@ guiTypes = {
 						name = "political_power"
 						font = "cg_16b"
 						text = "Political Power: 0.5"
-						position = { x = 5 y = 90 }
+						position = { x = 5 y = 71 }
 						maxWidth = 282
 						maxHeight = 20
 						fixedSize = yes
@@ -4274,7 +3287,7 @@ guiTypes = {
 						name = "crime"
 						font = "cg_16b"
 						text = "Crime: 1.7"
-						position = { x = 5 y = 108 }
+						position = { x = 5 y = 89 }
 						maxWidth = 282
 						maxHeight = 20
 						fixedSize = yes
@@ -4286,7 +3299,7 @@ guiTypes = {
 						name = "empire_sprawl"
 						font = "cg_16b"
 						text = "Empire Sprawl: 1"
-						position = { x = 5 y = 126 }
+						position = { x = 5 y = 107 }
 						maxWidth = 282
 						maxHeight = 20
 						fixedSize = yes
@@ -4298,7 +3311,7 @@ guiTypes = {
 						name = "housing_needs"
 						font = "cg_16b"
 						text = "Housing Needs: 2"
-						position = { x = 5 y = 144 }
+						position = { x = 5 y = 125 }
 						maxWidth = 282
 						maxHeight = 20
 						fixedSize = yes
@@ -4310,7 +3323,7 @@ guiTypes = {
 						name = "amenities_usage"
 						font = "cg_16b"
 						text = "Amenities Usage: 2"
-						position = { x = 5 y = 162 }
+						position = { x = 5 y = 143 }
 						maxWidth = 282
 						maxHeight = 20
 						fixedSize = yes
@@ -4322,7 +3335,7 @@ guiTypes = {
 						name = "production"
 						font = "cg_16b"
 						text = "12 minerals"
-						position = { x = 5 y = 180 }
+						position = { x = 5 y = 161 }
 						maxWidth = 260
 						maxHeight = 20
 						fixedSize = yes
@@ -4335,7 +3348,31 @@ guiTypes = {
 						name = "upkeep"
 						font = "cg_16b"
 						text = "5 energy"
+						position = { x = 5 y = 179 }
+						maxWidth = 282
+						maxHeight = 20
+						fixedSize = yes
+						orientation = "UPPER_LEFT"
+						format = left
+					}
+
+					instantTextBoxType = {
+						name = "overlord_production"
+						font = "cg_16b"
+						text = "12 minerals"
 						position = { x = 5 y = 198 }
+						maxWidth = 282
+						maxHeight = 20
+						fixedSize = yes
+						orientation = "UPPER_LEFT"
+						format = left
+					}
+
+					instantTextBoxType = {
+						name = "overlord_upkeep"
+						font = "cg_16b"
+						text = "5 energy"
+						position = { x = 5 y = 215 }
 						maxWidth = 282
 						maxHeight = 20
 						fixedSize = yes
@@ -4508,11 +3545,11 @@ guiTypes = {
 				}
 
 				containerWindowType = {
-					name = "decision_scroll_horizontal_fade"
-					size = { width = 280 height = 32 }
-					position = { x = 4 y = 590 }
+					 name = "decision_scroll_horizontal_fade"
+					 size = { width = 280 height = 32 }
+					 position = { x = 4 y = 590 }
 
-					background = {
+				 	background = {
 						name = "decision_horizontal_fade"
 						spriteType = "GFX_horizontal_fade"
 						alwaysTransparent = yes
@@ -4575,11 +3612,11 @@ guiTypes = {
 				}
 
 				containerWindowType = {
-					name = "designation_scroll_horizontal_fade"
-					size = { width = 280 height = 32}
-					position = { x = 4 y = 590}
+					 name = "designation_scroll_horizontal_fade"
+					 size = { width = 280 height = 32}
+					 position = { x = 4 y = 590}
 
-					background = {
+				 	background = {
 						name = "designation_horizontal_fade"
 						spriteType = "GFX_horizontal_fade"
 						alwaysTransparent = yes
@@ -4675,6 +3712,33 @@ guiTypes = {
 				}
 			}
 
+			containerWindowType = {
+				name = "recruitment_window"
+
+				instantTextBoxType = {
+					name = "header"
+					font = "malgun_goth_24"
+					text = "RECRUITMENT"
+					position = { x = 45 y = 10 }
+					maxWidth = 195
+					maxHeight = 30
+					fixedSize = yes
+					orientation = "UPPER_LEFT"
+					text_color_code = "E"
+					format = CENTER
+				}
+
+				# Armies
+				smoothListboxType = {
+					name = "recruitment_list"
+					position = { x = 10 y = 50 }
+					background = "GFX_tiles_dark_area_cut_8"
+					size = { x = 287 y = 570 }
+					scrollbarType = "standardlistbox_slider"
+					spacing = 6
+				}
+			}
+
 			#<--------------------- Build Queue --------------------------->
 
 			containerWindowType = {
@@ -4733,7 +3797,7 @@ guiTypes = {
 
 	containerWindowType = {
 		name = "planet_view_workforce_entry" # Used by workforce_box
-		size = { width = 33 height = 24 }
+		size = { width = 24 height = 24 }
 		position = { x = 0 y = 0 }
 
 		buttonType = {
@@ -4873,7 +3937,7 @@ guiTypes = {
 		iconType = {
 			name = "district_overlay_icon"
 			spriteType = "GFX_district_unknown"
-			position = { x = 54 y = 43 }
+			position = { x = 50 y = 43 }
 			alwaysTransparent = yes
 		}
 
@@ -4903,7 +3967,7 @@ guiTypes = {
 			gridBoxType = {
 				name = "district_box_grid"
 				size = { width = 65 height = 45 }
-				position = { x = 0 y = 11 }
+				position = { x = 0 y = 18 }
 				format = "UPPER_LEFT"
 				slotsize = { width = 22 height = 10 }
 				max_slots_horizontal = 10
@@ -4921,13 +3985,13 @@ guiTypes = {
 			iconType = {
 				name = "cap_background"
 				spriteType = "GFX_district_any_big"
-				position = {x = 2 y = -14 }
+				position = {x = 2 y = -6 }
 			}
 
 			instantTextBoxType = {
 				name = "num_districts_text"
 				font = "cg_16b"
-				position = { x = -1 y = -8 }
+				position = { x = -1 y = 0 }
 				text = "10"
 				maxWidth = 52
 				maxHeight = 20
@@ -5512,9 +4576,9 @@ guiTypes = {
 		iconType = {
 			name = "zone_icon"
 			spriteType = "GFX_district_unknown"
-			position = { x = 0 y = 9 }
+			position = { x = 4 y = 13 }
 			alwaysTransparent = yes
-			scale = 0.5
+			scale = 0.8
 		}
 
 		#Buildings
@@ -5573,284 +4637,10 @@ guiTypes = {
 	}
 
 	containerWindowType = {
-		name = "demographics_species_entry" # Used by demographics_list
-		position = { x = 0 y = 0 }
-		size = { } # Uses demographics_species_size
-		clipping = yes
-
-		#Strata Button Header
-		containerWindowType = {
-			name = "species_info"
-			size = { width = 530 height = 59 }
-
-			background = {
-				name = "background"
-				quadTextureSprite = "GFX_button_light"
-				clicksound = "outliner_click_tab"
-			}
-
-			instantTextBoxType = {
-				name = "species_name"
-				font = "malgun_goth_24"
-				text = "Species"
-				position = { x = 95 y = 2 }
-				maxWidth = 200
-				maxHeight = 20
-				fixedSize = yes
-				format = left
-				alwaysTransparent = yes
-			}
-		}
-
-		containerWindowType = {
-			name = "collapse_arrow_window"
-			size = { width = 27 height = 59 }
-			position = { x = 0 y = 0 }
-
-			background = {
-				name = "background"
-				spriteType = "GFX_button_light"
-				alwaysTransparent = yes
-			}
-
-			buttonType = {
-				name = "collapsed_arrow"
-				spriteType = "GFX_header_arrow_vertical"
-				position = { x = 9 y = 18 }
-				alwaysTransparent = yes
-			}
-
-			buttonType = {
-				name = "open_arrow"
-				spriteType = "GFX_strata_header_arrow"
-				position = { x = 3 y = 25 }
-				alwaysTransparent = yes
-			}
-		}
-
-		containerWindowType = {
-			name = "portrait"
-			size = { width = 59 height = 58 }
-			position = { x = 29 y = 0 }
-			clipping = yes
-
-			background = {
-				name = "pop_background"
-				spriteType = "GFX_no_highlight_tile"
-				position = { x = 0 y = 0 }
-				oversound = "no_sound"
-				alwaysTransparent = yes
-			}
-
-			iconType = {
-				name = "portrait"
-				quadTextureSprite = "GFX_portrait_character"
-				position = { x = -20 y = 2 }
-				scale = 0.15
-				alwaysTransparent = yes
-			}
-
-			instantTextBoxType = {
-				name = "amount"
-				font = "cg_16b"
-				text = "5"
-				position = { x = 8 y = 34 }
-				maxWidth = 40
-				maxHeight = 20
-				fixedSize = yes
-				format = right
-				text = "100"
-				alwaysTransparent = yes
-			}
-
-			buttonType = {
-				name = "view_species"
-				size = { x = 59 y = 59 }
-				quadTextureSprite = "GFX_tiling_button_standard_seethrough"
-				buttonFont = "cg_16b"
-				clicksound = tab_click
-			}
-		}
-
-		containerWindowType = {
-			name = "species_growth"
-			size = { width = 52 height = 12 }
-			position = { x = 475 y = 23 }
-
-			iconType = {
-				name = "species_growth_icon"
-				spriteType = "GFX_growth_neutral"
-				position = { x = 2 y = 0 }
-			}
-
-			instantTextBoxType = {
-				name = "species_growth"
-				font = "cg_16b"
-				text = "+03"
-				position = { x = 18 y = 0 }
-				maxWidth = 32
-				maxHeight = 18
-				fixedSize = yes
-				format = center
-			}
-		}
-
-		#<----------------------------- Expanded Species ------------------------------>
-		containerWindowType = {
-			name = "species_categories"
-			position = { x = 10 y = 58 }
-			size = { width = 826 height = 210 }
-
-			smoothListboxType = {
-				name = "categories_list" # Uses planet_job_entry
-				position = { x = 0 y = 3 }
-				background = ""
-				size = { x = 520 y = 210 }
-				scrollbarType = "standardlistbox_slider"
-				borderSize = { x = 0 y = 0 }
-				orientation = "UPPER_LEFT"
-				spacing = 2
-				alwaysTransparent = yes
-			}
-		}
-	}
-
-	containerWindowType = {
-		name = "demographics_category_entry" # Used by categories_list
-		position = { x = 0 y = 0 }
-		size = { } # Uses demographics_category_size
-		clipping = yes
-
-		#Strata Button Header
-		containerWindowType = {
-			size = { width = 520 height = 40 }
-			name = "strata_info"
-
-			background = {
-				name = "collapsed_background"
-				quadTextureSprite = "GFX_button_light"
-				clicksound = "outliner_click_tab"
-			}
-
-			instantTextBoxType = {
-				name = "name"
-				font = "malgun_goth_24"
-				text = "Upper Class"
-				position = { x = 98 y = 2 }
-				maxWidth = 200
-				maxHeight = 20
-				fixedSize = yes
-				format = left
-				alwaysTransparent = yes
-			}
-		}
-
-		containerWindowType = {
-			name = "collapse_arrow_window"
-			size = { width = 27 height = 40 }
-			position = { x = 0 y = 0 }
-
-			background = {
-				name = "background"
-				spriteType = "GFX_button_light"
-				alwaysTransparent = yes
-			}
-
-			buttonType = {
-				name = "collapsed_arrow"
-				spriteType = "GFX_header_arrow_vertical"
-				position = { x = 9 y = 10 }
-				alwaysTransparent = yes
-			}
-
-			buttonType = {
-				name = "open_arrow"
-				spriteType = "GFX_strata_header_arrow"
-				position = { x = 3 y = 17 }
-				alwaysTransparent = yes
-			}
-		}
-
-		containerWindowType = {
-			size = { width = 60 height = 36	 }
-			position = { x = 30 y = 2 }
-			name = "strata_icon_window"
-
-			#needs new art
-			background = {
-				name = "strata_background"
-				spriteType = "GFX_dark_area_button"
-			}
-
-			iconType = {
-				name = "category_icon"
-				quadTextureSprite = "GFX_pop_category_unknown"
-				position = { x = 2 y = 6 }
-				scale = 0.8
-				alwaysTransparent = yes
-			}
-
-			instantTextBoxType = {
-				name = "amount"
-				font = "cg_16b"
-				position = { x = 18 y = 10 }
-				text = "12"
-				maxWidth = 44
-				maxHeight = 20
-				fixedSize = yes
-				format = center
-				alwaysTransparent = yes
-			}
-		}
-
-		containerWindowType = {
-			name = "category_growth"
-			size = { width = 52 height = 12 }
-			position = { x = 465 y = 17 }
-
-			iconType = {
-				name = "category_growth_icon"
-				spriteType = "GFX_growth_neutral"
-				position = { x = 2 y = 0 }
-			}
-
-			instantTextBoxType = {
-				name = "category_growth"
-				font = "cg_16b"
-				text = "+03"
-				position = { x = 18 y = 0 }
-				maxWidth = 32
-				maxHeight = 18
-				fixedSize = yes
-				format = center
-			}
-		}
-
-		#<----------------------------- Expanded Strata ------------------------------>
-		containerWindowType = {
-			name = "category_groups"
-			position = { x = 10 y = 40 }
-			size = { width = 510 height = 210 }
-
-			smoothListboxType = {
-				name = "groups_list" # Uses planet_demographics_pop_group_entry
-				position = { x = 0 y = 3 }
-				background = ""
-				size = { x = 510 y = 210 }
-				scrollbarType = "standardlistbox_slider"
-				borderSize = { x = 0 y = 0 }
-				orientation = "UPPER_LEFT"
-				spacing = 2
-				alwaysTransparent = yes
-			}
-		}
-	}
-
-	containerWindowType = {
-		name = "demographics_pop_group_entry" # Used by groups_list
-		position = { x = 0 y = 82 }
+		name = "planet_demographics_entry"
+		position = { x=0 y=82 }
 		moveable = no
-		size = { width = 510 height = 59 }
+		size = { width = 230 height = 59 }
 
 		background = {
 			name = "background"
@@ -5892,7 +4682,6 @@ guiTypes = {
 				alwaysTransparent = yes
 			}
 		}
-
 		instantTextBoxType = {
 			name = "pop_group_name"
 			font = "cg_16b"
@@ -5905,24 +4694,10 @@ guiTypes = {
 			format = left
 		}
 
-		overlappingElementsBoxType = {
-			name = "factions"
-			position = { x = 179 y = 15 }
-			size = { x = 110 y = 30 }
-			format = center
-		}
-
-		overlappingElementsBoxType = {
-			name = "ethics"
-			position = { x = 295 y = 15 }
-			size = { x = 150 y = 30 }
-			format = center
-		}
-
 		containerWindowType = {
 			name = "pop_group_growth"
 			size = { width = 52 height = 12 }
-			position = { x = 455 y = 23 }
+			position = { x = 175 y = 23 }
 
 			iconType = {
 				name = "pop_group_growth_icon"
@@ -6046,7 +4821,7 @@ guiTypes = {
 		}
 	}
 
-	containerWindowType = { #planet_decision_entry
+	containerWindowType = {
 		name = "planet_decision_entry"
 		position = { x = 0 y = 82 }
 		moveable = no
@@ -6060,8 +4835,28 @@ guiTypes = {
 		}
 
 		containerWindowType = {
+			name = "entry_bg_gradient"
+			size = { width = 283 height = 153 }
+			position = { x = 1 y = 23 }
+
+			background = {
+				name = "background"
+				spriteType = "GFX_diplomacy_textbox_positive"
+			}
+			background = {
+				name = "background"
+				spriteType = "GFX_dark_area_cut"
+			}
+
+			background = {
+				name = "background"
+				spriteType = "GFX_dark_area_cut"
+			}
+		}
+
+		containerWindowType = {
 			name = "decision_name"
-			size = { width = 285 height = 22 }
+			size = { width = 286 height = 22 }
 			position = { x = 0 y = 0 }
 
 			background = {
@@ -6086,15 +4881,10 @@ guiTypes = {
 
 		containerWindowType = {
 			name = "decision_effects"
-			size = { width = 229 height = 145 }
+			size = { width = 224 height = 140 }
 			position = { x = 56 y = 21 }
 
-			background = {
-				name = "background"
-				spriteType = "GFX_tiles_frame"
-			}
-
-			instantTextBoxType = {
+			instantTextBoxType={
 				name = "decision_effects"
 				font = "cg_16b"
 				text = "Decision effects go here"
@@ -6106,19 +4896,6 @@ guiTypes = {
 				alwaysTransparent = yes
 			}
 		}
-
-		containerWindowType = {
-			name = "entry_bg_gradient"
-			size = { width = 227 height = 143 }
-			position = { x = 57 y = 22 }
-
-			background = {
-				name = "background"
-				spriteType = "GFX_diplomacy_textbox_positive"
-				alpha = 0.4
-			}
-		}
-
 		containerWindowType = {
 			name = "decision_icon_and_cost_bg"
 			size = { width = 57 height = 145 }
@@ -6133,7 +4910,7 @@ guiTypes = {
 		iconType = {
 			name = "decision_icon"
 			spriteType = "GFX_decision_unknown"
-			position = { x = 6 y = 27 }
+			position = { x=6 y= 27 }
 			alwaysTransparent = yes
 		}
 		instantTextBoxType = {
@@ -6151,121 +4928,9 @@ guiTypes = {
 		buttonType = {
 			name = "button_decision"
 			quadTextureSprite = "GFX_button_light"
-			position = { x = -1 y = -1 }
+			position = { x = -2 y = -1 }
 			clicksound = "queuing_building"
-			size = { x = 287 y = 168 }
-		}
-	}
-
-	containerWindowType = { #planet_important_decision_entry
-		name = "planet_important_decision_entry"
-		position = { x = 0 y = 82 }
-		moveable = no
-		size = { width = 286 height = 166 }
-
-		background = {
-			name = "background"
-			spriteType = "GFX_tiles_frame"
-			clicksound = "confirm_click"
-			oversound = "mouse_over"
-		}
-
-		containerWindowType = {
-			name = "decision_name"
-			size = { width = 285 height = 22 }
-			position = { x = 0 y = 0 }
-
-			background = {
-				name = "background"
-				spriteType = "GFX_tiles_frame"
-			}
-
-			instantTextBoxType = {
-				name = "decision_name"
-				font = "cg_16b"
-				text = "Decision Name"
-				text_color_code = "H"
-				position = { x = 6 y = 1 }
-				maxWidth = 284
-				maxHeight = 20
-				fixedSize = yes
-				format = left
-				vertical_alignment = center
-				alwaysTransparent = yes
-			}
-		}
-
-		containerWindowType = {
-			name = "decision_effects"
-			size = { width = 229 height = 145 }
-			position = { x = 56 y = 21 }
-
-			background = {
-				name = "background"
-				spriteType = "GFX_imp_dec_background"
-			}
-
-			containerWindowType = {
-				name = "entry_bg_gradient"
-				size = { width = 227 height = 143 }
-				position = { x = 0 y = 0 }
-
-				background = {
-					name = "background"
-					spriteType = "GFX_diplomacy_textbox_positive"
-					alpha = 0.5
-				}
-			}
-
-			instantTextBoxType={
-				name = "decision_effects"
-				font = "cg_16b"
-				text = "Decision effects go here"
-				position = { x = 5 y = 5 }
-				maxWidth = 220
-				maxHeight = 150
-				fixedSize = yes
-				format = left
-				alwaysTransparent = yes
-			}
-		}
-
-		containerWindowType = {
-			name = "decision_icon_and_cost_bg"
-			size = { width = 57 height = 145 }
-			position = { x = 0 y = 21 }
-
-			background = {
-				name = "background"
-				spriteType = "GFX_imp_dec_frame"
-			}
-		}
-
-		iconType = {
-			name = "decision_icon"
-			spriteType = "GFX_decision_unknown"
-			position = { x=6 y= 27 }
-			alwaysTransparent = yes
-		}
-
-		instantTextBoxType = {
-			name = "decision_cost"
-			font = "cg_16b"
-			text = "5 minerals 1 apple"
-			position = { x = -3 y = 78 }
-			maxWidth = 60
-			maxHeight = 60
-			fixedSize = yes
-			format = center
-			alwaysTransparent = yes
-		}
-
-		buttonType = {
-			name = "button_decision"
-			quadTextureSprite = "GFX_button_important_decision"
-			position = { x = 0 y = 0 }
-			clicksound = "queuing_building"
-			size = { x = 285 y = 165 }
+			size = { x = 288 y = 168 }
 		}
 	}
 
@@ -6439,8 +5104,8 @@ guiTypes = {
 			position = {x = 1 y = 23}
 
 			background = {
-				name = "designation_icon_bg"
-				spriteType = "GFX_tiles_frame_light"
+					name = "designation_icon_bg"
+					spriteType = "GFX_tiles_frame_light"
 			}
 		}
 
@@ -6572,7 +5237,7 @@ guiTypes = {
 
 		containerWindowType = {
 			name = "pop_category_info"
-			size = { width = 1123 height = 128 }
+			size = { width = 811 height = 133 }
 
 			background = {
 				name = "pop_background"
@@ -6583,15 +5248,15 @@ guiTypes = {
 			overlappingElementsBoxType = {
 				name = "job_types_box" # Uses planet_job_type_entry
 				position = { x = 65 y = 42 }
-				size = { x = 892 y = 60 }
+				size = { x = 580 y = 60 }
 				format = left
 			}
 		}
 
 		containerWindowType = {
 			name = "pop_category_collapsed_production_info"
-			size = { width = 280 height = 100 }
-			position = { x = 835 y = 30 }
+			size = { width = 160 height = 100 }
+			position = { x = 645 y = 30 }
 
 			background = {
 				name = "production_background"
@@ -6601,8 +5266,8 @@ guiTypes = {
 
 			containerWindowType = {
 				name = "collapsed_upkeep_frame"
-				size = { width = 139 height = 90 }
-				position = { x = 0 y = 4 }
+				size = { width = 160 height = 49 }
+				position = { x = 0 y = 0 }
 
 				background = {
 					name = "upkeep_back"
@@ -6612,10 +5277,10 @@ guiTypes = {
 
 				instantTextBoxType = {
 					name = "collapsed_upkeep"
-					position = { x = 2 y = 2 }
+					position = { x = 4 y = 4 }
 					font = "cg_16b"
-					maxWidth = 133
-					maxHeight = 88
+					maxWidth = 150
+					maxHeight = 45
 					format = center
 					vertical_alignment = center
 					fixedSize = yes
@@ -6624,8 +5289,8 @@ guiTypes = {
 
 			containerWindowType = {
 				name = "collapsed_production_frame"
-				size = { width = 139 height = 90 }
-				position = { x = 138 y = 4 }
+				size = { width = 160 height = 49 }
+				position = { x = 0 y = 48 }
 
 				background = {
 					name = "production_back"
@@ -6635,10 +5300,10 @@ guiTypes = {
 
 				instantTextBoxType = {
 					name = "collapsed_production"
-					position = { x = 4 y = 2 }
+					position = { x = 4 y = 4 }
 					font = "cg_16b"
-					maxWidth = 133
-					maxHeight = 88
+					maxWidth = 150
+					maxHeight = 45
 					format = center
 					vertical_alignment = center
 					fixedSize = yes
@@ -6648,16 +5313,15 @@ guiTypes = {
 			iconType = {
 				name = "leads_to_arrows_test"
 				spriteType = "GFX_strata_arrow"
-				position = { x = -13 y = -16 }
+				position = { x = -12 y = -16 }
 				orientation = "CENTER"
 				alwaysTransparent = yes
-				rotation = 1.56
 			}
 		}
 
 		#Strata Button Header
 		containerWindowType = {
-			size = { width = 1123 height = 30 }
+			size = { width = 811 height = 30 }
 			name = "pop_category_collapsed_info"
 
 			background = {
@@ -6681,39 +5345,34 @@ guiTypes = {
 			buttonType = {
 				name = "strata_header_arrow"
 				spriteType = "GFX_strata_header_arrow"
-				position = { x = 1092 y = 8 }
+				position = { x = 780 y = 8 }
 			}
 		}
 
 		#<-------------------------------Strata Icon & Total Container --->
 		containerWindowType = {
-			size = { width = 62 height = 128}
-			position = {x = 0 y = 0}
+			size = { width = 61 height = 128 }
+			position = {x = 2 y = 2 }
 			name = "pop_strata_icon_total_container"
 
 			background = {
 				name = "unemployed_background"
-				spriteType = "GFX_dark_area_cut"
-				alpha = 3
-			}
-
-			buttonType = {
-				name = "strata_background_no_unemployment"
-				spriteType = "GFX_strata_backing_large_no_unemployment"
+				spriteType = "GFX_strata_unemployed_box"
 				clicksound = "outliner_click_tab"
+				position = { x = -2 y = -2 }
 			}
 
 			iconType = {
 				name = "category_icon"
 				quadTextureSprite = "GFX_pop_category_unknown"
-				position = { x = 12 y = 8 }
+				position = { x = 9 y = 5 }
 				scale = 1.25
 			}
 
 			instantTextBoxType={
 				name = "category_amount"
 				font = "cg_16b"
-				position = { x = 8 y = 44 }
+				position = { x = 5 y = 42 }
 				text = "12"
 				maxWidth = 44
 				maxHeight = 20
@@ -6753,18 +5412,53 @@ guiTypes = {
 			}
 		}
 
+		#Unemployed Container
+		containerWindowType = {
+			name = "unemployed_container"
+			size = { width = 53 height = 48 }
+			position = { x = 4 y = 62 }
+			clipping = no
+
+			#needs new art
+			background = {
+				name = "unemployed_background"
+				spriteType = "GFX_dark_area_button"
+				clicksound = "outliner_click_tab"
+				position = { x = 0 y = 10 }
+			}
+
+			iconType = {
+					name = "category_unemployed_icon"
+					spriteType = "GFX_unemployed"
+					position = { x = 16 y = 13 }
+					scale = 0.75
+					tooltip_mode_enabled = yes
+				}
+
+				instantTextBoxType={
+					name = "category_unemployed_amount"
+					font = "cg_16b"
+					position = { x = 4 y = 38 }
+					text = "222"
+					maxWidth = 45
+					maxHeight = 20
+					fixedSize = yes
+					format = center
+				}
+		}
+
 		#<----------------------------- Expanded Strata ------------------------------>
 		containerWindowType = {
 			name = "pop_category_jobs"
-			position = { x = 10 y = 30 }
-			size = { width = 826 height = 210 }
+			position = { x=10 y=30 }
+			size = { width = 514 height = 210 }
 
 			# Jobs Expanded
 			smoothListboxType = {
 				name = "jobs_list" # Uses planet_job_entry
 				position = { x = 0 y = 3 }
 				background = ""
-				size = { x = 1111 y = 210 }
+				size = { x = 799 y = 210 }
 				scrollbarType = "standardlistbox_slider"
 				borderSize = { x = 0 y = 0 }
 				orientation = "UPPER_LEFT"
@@ -6777,7 +5471,7 @@ guiTypes = {
 	containerWindowType = {
 		name = "planet_job_entry" # Used by jobs_list
 		position = { x = 0 y = 84 }
-		size = { width = 1111 height = 120 }  #Should approximate pop_category_job_size
+		size = { width = 799 height = 120 }  #Should approximate pop_category_job_size
 		clipping = yes
 
 		background = {
@@ -6788,7 +5482,7 @@ guiTypes = {
 
 		# Header Container
 		containerWindowType = {
-			size = { width = 728 height = 25 }
+			size = { width = 549 height = 25 }
 			position = { x = 86 y = 0 }
 			name = "planet_job_collapsed_info"
 
@@ -6826,7 +5520,7 @@ guiTypes = {
 		}
 
 		containerWindowType = {
-			size = { width = 1047 height = 120 }
+			size = { width = 735 height = 120 }
 			name = "planet_job_expanded_info"
 
 			containerWindowType = {
@@ -6872,8 +5566,8 @@ guiTypes = {
 
 			containerWindowType = {
 				name = "planet_job_production_info"
-				size = { width = 280 height = 120 }
-				position = { x = 825 y = 0 }
+				size = { width = 160 height = 120 }
+				position = { x = 635 y = 0 }
 
 				background = {
 					name = "background"
@@ -6882,8 +5576,8 @@ guiTypes = {
 
 				containerWindowType = {
 					name = "upkeep_frame"
-					size = { width = 139 height = 106 }
-					position = { x = 0 y = 4 }
+					size = { width = 160 height = 58 }
+					position = { x = 0 y = 3 }
 
 					background = {
 						name = "upkeep_back"
@@ -6893,10 +5587,10 @@ guiTypes = {
 
 					instantTextBoxType = {
 						name = "upkeep"
-						position = { x = 2 y = 2 }
+						position = { x = 4 y = 4 }
 						font = "cg_16b"
-						maxWidth = 133
-						maxHeight = 102
+						maxWidth = 150
+						maxHeight = 45
 						format = center
 						vertical_alignment = center
 						fixedSize = yes
@@ -6905,8 +5599,8 @@ guiTypes = {
 
 				containerWindowType = {
 					name = "production_frame"
-					size = { width = 139 height = 106 }
-					position = { x = 138 y = 4 }
+					size = { width = 160 height = 58 }
+					position = { x = 0 y = 60 }
 
 					background = {
 						name = "production_back"
@@ -6916,10 +5610,10 @@ guiTypes = {
 
 					instantTextBoxType = {
 						name = "production"
-						position = { x = 4 y = 2 }
+						position = { x = 4 y = 4 }
 						font = "cg_16b"
-						maxWidth = 133
-						maxHeight = 102
+						maxWidth = 150
+						maxHeight = 45
 						format = center
 						vertical_alignment = center
 						fixedSize = yes
@@ -6929,30 +5623,29 @@ guiTypes = {
 				iconType = {
 					name = "leads_to_arrows"
 					spriteType = "GFX_strata_arrow"
-					position = { x = -13 y = -13 }
+					position = { x = -12 y = -13 }
 					orientation = "CENTER"
 					alwaysTransparent = yes
-					rotation = 1.56
 				}
 			}
 
 			#Workforce area
 			containerWindowType = {
-				size = { width = 724 height = 30 }
+				size = { width = 544 height = 30 }
 				position = { x = 90 y = 28 }
 				name = "planet_job_workforce"
 				clipping = no
 
 				background = {
 					name = "background"
-					spriteType = "GFX_dark_area"
+					spriteType = "GFX_dark_area_cut"
 				}
 
 				gridBoxType = {
 					name = "workforce_box" # Uses planet_view_workforce_entry
 					position = { x = 4 y = -8 }
 					size = { width = 1 height = 18 }
-					slotsize = { width = 33 height = 24 }
+					slotsize = { width = 24 height = 24 }
 					max_slots_horizontal = 20 # Use this to tweak number of boxes.
 					max_slots_vertical = 1
 					add_horizontal = yes
@@ -6961,9 +5654,9 @@ guiTypes = {
 				# Offset clone of workforce box merely to offer a clickable grid
 				gridBoxType = {
 					name = "invisible_workforce_box" # Uses planet_view_workforce_entry
-					position = { x = -8 y = -14 }
+					position = { x = -8 y = -64 }
 					size = { width = 1 height = 18 }
-					slotsize = { width = 33 height = 30 }
+					slotsize = { width = 24 height = 80 }
 					max_slots_horizontal = 21 # Should be workforce_box + 1
 					max_slots_vertical = 1
 					add_horizontal = yes
@@ -6980,29 +5673,22 @@ guiTypes = {
 				buttonType = {
 					name = "job_workforce_increase"
 					quadTextureSprite = "GFX_job_prio_increase"
-					position = { x = 696 y = 5 }
+					position = { x = 516 y = 5 }
 					oversound = "no_sound"
 				}
 
 				buttonType = {
 					name = "job_workforce_decrease"
 					quadTextureSprite = "GFX_job_prio_decrease"
-					position = { x = 673 y = 5 }
+					position = { x = 493 y = 5 }
 					oversound = "no_sound"
-				}
-
-				buttonType = {
-					name = "job_automated_workforce_slider_setting"
-					spriteType = "GFX_district_automated_workforce_slider"
-					position = { x = 5 y = 14 } # Used as the position of the leftmost slot; updated dynamically.
-					centerPosition = yes
 				}
 
 				instantTextBoxType = {
 					name = "job_amount"
 					font = "cg_16b"
 					text = "9999/9999"
-					position = { x = 614 y = -23 }
+					position = { x = 434 y = -20 }
 					maxWidth = 100
 					maxHeight = 20
 					fixedSize = yes
@@ -7011,7 +5697,7 @@ guiTypes = {
 			}
 
 			containerWindowType = {
-				size = { width = 851 height = 30 }
+				size = { width = 539 height = 30 }
 				position = { x = 96 y = 61 }
 				name = "planet_job_popgroups"
 
@@ -7019,7 +5705,7 @@ guiTypes = {
 					name = "popgroups_box" # Uses planet_pop_entry
 					position = { x = 0 y = 0 }
 					slotSize = { width = 55 height = 55 }
-					max_slots_horizontal = 12
+					max_slots_horizontal = 9
 					max_slots_vertical = 1
 					add_horizontal = yes
 					format = "UPPER_LEFT"
@@ -7029,7 +5715,7 @@ guiTypes = {
 					name = "hidden_popgroups_amount"
 					font = "cg_16b"
 					text = "XXX"
-					position = { x = 658 y = 20 }
+					position = { x = 495 y = 20 }
 					maxWidth = 45
 					maxHeight = 20
 					format = center
@@ -7038,12 +5724,12 @@ guiTypes = {
 				buttonType = {
 					name = "expand_popgroups_arrow"
 					spriteType = "GFX_strata_header_arrow"
-					position = { x = 670 y = 40 }
+					position = { x = 507 y = 40 }
 				}
 			}
 
 			containerWindowType = {
-				size = { width = 851 height = 30 }
+				size = { width = 539 height = 30 }
 				position = { x = 96 y = 116 }
 				name = "planet_job_extended_popgroups"
 
@@ -7054,7 +5740,7 @@ guiTypes = {
 					name = "extended_popgroups_box" # Uses planet_pop_entry
 					position = { x = 0 y = 0 }
 					slotSize = { width = 55 height = 55 }
-					max_slots_horizontal = 12
+					max_slots_horizontal = 9
 					add_horizontal = yes
 					format = "UPPER_LEFT"
 				}
@@ -7660,10 +6346,10 @@ guiTypes = {
 
 			iconType = {
 				name = "zone_icon"
-				position = { x = 5  y = 5 }
+				position = { x = 15  y = 15 }
 				spriteType = "GFX_district_unknown"
 				alwaysTransparent = yes
-				scale = 1
+				scale = 1.5
 			}
 
 			background = {
@@ -7816,10 +6502,10 @@ guiTypes = {
 
 				iconType = {
 					name = "zone_icon"
-					position = { x = 5 y = 5 }
+					position = { x = 15  y = 15 }
 					spriteType = "GFX_district_unknown"
 					alwaysTransparent = yes
-					scale = 1
+					scale = 1.5
 				}
 
 				background = {
@@ -7846,7 +6532,7 @@ guiTypes = {
 	containerWindowType = {
 		name = "planet_recruitment_entry"
 		position = { x = 0 y = 8 }
-		size = { width = 310 height = 55 }
+		size = { width = 287 height = 65 }
 
 		background = {
 			name = "background"
@@ -7857,7 +6543,7 @@ guiTypes = {
 		buttonType = {
 			name = "recruit_button"
 			position = { x = -1 y = -1 }
-			size = { x = 312 y = 57 }
+			size = { x = 287 y = 67 }
 			quadTextureSprite = "GFX_button_light"
 			clicksound = "back_click"
 		}
@@ -7897,7 +6583,7 @@ guiTypes = {
 			name = "army_cost"
 			font = "cg_16b"
 			text = "50"
-			position = { x = 118 y = 20 }
+			position = { x = 95 y = 40 }
 			maxWidth = 180
 			maxHeight = 20
 			fixedSize = yes
@@ -7909,68 +6595,8 @@ guiTypes = {
 	}
 
 	containerWindowType = {
-		name = "orbiting_army_entry"
-		position = { x = 0 y = 8 }
-		# will be changed to @orbiting_army_entry_ground_combat_size when in ground combat view
-		size = { width = 310 height = 55 }
-
-		background = {
-			name = "background"
-			spriteType = "GFX_dark_area_cut"
-			clicksound = "queuing_army"
-		}
-
-		buttonType = {
-			name = "land_button"
-			position = { x = -1 y = -1 }
-			# will be changed to @orbiting_army_entry_ground_combat_size + @orbiting_army_entry_button_size_offset when in ground combat view
-			size = { x = 312 y = 57 }
-			quadTextureSprite = "GFX_button_light"
-			clicksound = "back_click"
-		}
-
-		iconType = {
-			name = "orbiting_icon"
-			spriteType = "GFX_tr_unyielding_bulwark_of_harmony"
-			position = { x = 5 y = 5 }
-		}
-
-		iconType = {
-			name = "landing_icon"
-			spriteType = "GFX_fleet_order_button_land_armies"
-			position = { x = 1 y = 1 }
-		}
-
-		instantTextBoxType = {
-			name = "orbiting_army_name"
-			font = "cg_16b"
-			text = "2nd Invasion Army"
-			position = { x = 55 y = 10 }
-			maxWidth = 300
-			maxHeight = 20
-			fixedSize = yes
-			format = left
-			orientation = upper_left
-			alwaysTransparent = yes
-		}
-
-		instantTextBoxType = {
-			name = "orbiting_power"
-			font = "cg_16b"
-			text = "Strength: ico 159"
-			position = { x = 55 y = 30 }
-			maxWidth = 300
-			maxHeight = 20
-			fixedSize = yes
-			format = left
-			orientation = upper_left
-			alwaysTransparent = yes
-		}
-	}
-
-	containerWindowType = {
 		name = "planet_army_entry"
-		size = { width = 485 height = 70 }
+		size = { width = 310 height = 70 }
 
 		background = {
 			name = "background"
@@ -8030,16 +6656,8 @@ guiTypes = {
 		}
 
 		buttonType = {
-			name = "disband_army"
-			position = { x = 400 y = 25 }
-			quadTextureSprite = "GFX_fleetview_delete"
-			buttonFont = "cg_16b"
-			clicksound = click_army_select
-		}
-
-		buttonType = {
 			name = "inspect_army"
-			position = { x = 440 y = 25 }
+			position = { x= 265 y = 25 }
 			quadTextureSprite = "GFX_fleetview_inspect_army"
 			buttonFont = "cg_16b"
 			clicksound = click_army_select
@@ -8098,7 +6716,7 @@ guiTypes = {
 	}
 
 	containerWindowType = {
-		name = "planet_build_queue_item_entry"
+		name = "planet_side_panel_build_queue_item_entry"
 		position = { x= 0 y= 0 }
 		size = { width = 300 height = 55 }
 
@@ -8128,8 +6746,8 @@ guiTypes = {
 			name = "time"
 			font = "cg_16b"
 			text = "Time left: 1 day"
-			position = { x = 5 y = 20 }
-			maxWidth = 60
+			position = { x = 5 y = 22 }
+			maxWidth = 80
 			maxHeight = 20
 			fixedSize = yes
 			format = left
@@ -8138,8 +6756,8 @@ guiTypes = {
 		instantTextBoxType = {
 			name = "name"
 			font = "cg_16b"
-			position = { x = 68 y = 20 }
-			maxWidth = 190
+			position = { x = 36 y = 18 }
+			maxWidth = 164
 			maxHeight = 20
 			fixedSize = yes
 			format = left
@@ -8180,6 +6798,88 @@ guiTypes = {
 	}
 
 	containerWindowType = {
+		name = "planet_build_queue_item_entry"
+		position = { x= 0 y= 0 }
+		size = { width = 265 height = 55 }
+
+		background = {
+			name = "background"
+			spriteType = "GFX_dark_area_cut"
+		}
+
+		iconType = {
+			name = "progressbar"
+			spriteType = "GFX_queue_progressbar_230"
+			position = { x = 5 y = 39 }
+			alwaysTransparent = yes
+		}
+
+		instantTextBoxType = {
+			name = "title"
+			font = "cg_16b"
+			position = { x = 4 y = 3 }
+			maxWidth = 263
+			maxHeight = 20
+			fixedSize = yes
+			format = left
+		}
+
+		instantTextBoxType = {
+			name = "time"
+			font = "cg_16b"
+			text = "Time left: 1 day"
+			position = { x = 5 y = 22 }
+			maxWidth = 80
+			maxHeight = 20
+			fixedSize = yes
+			format = left
+		}
+
+		instantTextBoxType = {
+			name = "name"
+			font = "cg_16b"
+			position = { x = 36 y = 18 }
+			maxWidth = 164
+			maxHeight = 20
+			fixedSize = yes
+			format = left
+			alwaysTransparent = yes
+			text_color_code = "E"
+		}
+
+		buttonType = {
+			name = "background"
+			quadTextureSprite = "GFX_list_hover"
+			position = { x = -4 y = -4 }
+			clicksound = "click_outliner"
+			oversound = no_sound
+		}
+		buttonType = {
+			name = "cancel_button"
+			position = { x=-1 y=-1 }
+			size = { x = 265 y = 57 }
+			quadTextureSprite = "GFX_button_light"
+			clicksound = "back_click"
+		}
+
+		buttonType = {
+			name = "priority_upwards"
+			quadTextureSprite = "GFX_button_up"
+			position = { x= 235 y = 0 }
+			buttonFont = "cg_16b"
+			clicksound = "increment_click"
+		}
+
+		buttonType = {
+			name = "priority_downwards"
+			quadTextureSprite = "GFX_button_down"
+			position = { x= 235 y = 26 }
+			buttonFont = "cg_16b"
+			clicksound = "decrement_click"
+		}
+	}
+
+	containerWindowType = {
 		name = "category_tab"
 		position = { x = 4 y = 0 }
 		size = { width = 52 height = 26 }
@@ -8203,38 +6903,19 @@ guiTypes = {
 	# Template for a type of Holding in the list (such as Corporate, Subject Holding...)
 	containerWindowType = {
 		name = "holding_type_entry"
-		size = { width = 417 height = 90 }
+		size = { width = 540 height = 90 }
 		position = { x = 0 y = 0 }
+		margin = { bottom = 20 }
 
-		background = {
-			name = "background"
-			spriteType = "GFX_dark_area_cut"
-		}
-
-		# Header
-		containerWindowType = {
-			name = "title_general"
-			size = { width = 180 height = 180 }
-			position = { x = 4 y = 0 }
-
-			iconType = {
-				name = "title_line"
-				quadTextureSprite = "GFX_line_short"
-				position = { x = 0 y = 17 }
-			}
-
-			instantTextBoxType = {
-				name = "holding_type_title"
-				font = "malgun_goth_24"
-				position = { x = 5 y = 0 }
-				text = "Corporate"
-				maxWidth = 168
-				maxHeight = 20
-				fixedSize = yes
-				format = left
-				orientation = upper_left
-				text_color_code = "E"
-			}
+		instantTextBoxType = {
+			name = "holding_type_title"
+			font = "cg_16b"
+			text = ""
+			position = { x = 4 y = 3 }
+			maxWidth = 200
+			maxHeight = 20
+			fixedSize = yes
+			format = left
 		}
 
 		containerWindowType = {
@@ -8254,15 +6935,15 @@ guiTypes = {
 
 		containerWindowType = {
 			name = "empty_text_container"
-			size = { width = 417 height = 350 }
-			position = { x = 0 y = 20 }
+			size = { width = 200 height = 20 }
+			position = { x = 140 y = 18 }
 
 			instantTextBoxType = {
 				name = "empty_text"
 				font = "cg_16b"
 				text = "Some text" # Changed in code
-				position = { x = 0 y = 150 }
-				maxWidth = 417
+				position = { x = 0 y = 0 }
+				maxWidth = 270
 				maxHeight = 20
 				fixedSize = yes
 				format = center
@@ -8273,167 +6954,137 @@ guiTypes = {
 	# Template for a collection of buildings for a certain country
 	containerWindowType = {
 		name = "holding_per_country_entry"
-		size = { width = 410 height = 350 }
-		position = { x = 0 y = 0 }
+		size = { width = 540 height = 100 }
+		position = { x = 9 y = 7 }
+
+		background = {
+			name = "background"
+			spriteType = "GFX_dark_area_cut"
+		}
 
 		containerWindowType = {
 			name = "contents"
-			size = { width = 410 height = 315 }
+			size = { width = 540 height = 70 }
 			position = { x = 0 y = 13 }
 
+			buttonType = {
+				name = "country_flag"
+				quadTextureSprite = "GFX_empire_flag_48"
+				position = { x = 5 y = 10  }
+			}
+
 			containerWindowType = {
-				name = "buildings_and_value"
-				size = { width = 407 height = 100 }
-				position = { x = 5 y = 0 }
+				name = "buildings_container"
+				size = { width = 245 height = 65 }
+				position = { x = 55 y = 5 }
 
-				background = {
-					name = "background"
-					spriteType = "GFX_dark_area_cut"
-				}
-
-				buttonType = {
-					name = "country_flag"
-					quadTextureSprite = "GFX_empire_flag_48"
-					position = { x = 15 y = 25  }
-				}
-
-				containerWindowType = {
-					name = "buildings_container"
+				gridBoxType = {
+					name = "buildings_box"
+					position = { x = 0 y = 0 }
 					size = { width = 245 height = 65 }
-					position = { x = 65 y = 20 }
+					format = "UPPER_LEFT"
+					slotsize = { width = 60 height = 60 }
+					add_horizontal = yes
+					max_slots_horizontal = 4
+					max_slots_vertical = 1
+				}
+			}
 
-					gridBoxType = {
-						name = "buildings_box"
-						position = { x = 0 y = 0 }
-						size = { width = 245 height = 65 }
-						format = "UPPER_LEFT"
-						slotsize = { width = 60 height = 60 }
-						add_horizontal = yes
-						max_slots_horizontal = 4
-						max_slots_vertical = 1
-					}
+			containerWindowType = {
+				name = "holdings_value_container"
+				size = { width = 270 height = 48 }
+				position = { x = 455 y = -14 }
+
+				iconType = {
+					name = "holdings_value_icon"
+					spriteType = "GFX_pink_box"
+					position = { x = 0 y = 0 }
 				}
 
-				containerWindowType = {
-					name = "holdings_value_container"
-					size = { width = 270 height = 48 }
-					position = { x = 320 y = 5 }
-
-					iconType = {
-						name = "holdings_value_icon"
-						spriteType = "GFX_pink_box"
-						position = { x = 0 y = 0 }
-					}
-
-					instantTextBoxType = {
-						name = "holdings_value_amount"
-						font = "malgun_goth_24"
-						position = { x = 20 y = 2 }
-						text = "5"
-						maxWidth = 50
-						maxHeight = 20
-						fixedSize = yes
-						format = right
-						orientation = upper_left
-					}
+				instantTextBoxType = {
+					name = "holdings_value_amount"
+					font = "malgun_goth_24"
+					position = { x = 20 y = 2 }
+					text = "5"
+					maxWidth = 50
+					maxHeight = 20
+					fixedSize = yes
+					format = right
+					orientation = upper_left
 				}
 			}
 
 			# Branch office output
 			containerWindowType = {
 				name = "holdings_resources"
-				size = { width = 410 height = 180 }
-				position = { x = 0 y = 110 }
+				size = { width = 160 height = 84 }
+				position = { x = 301 y = -8 }
 
-				containerWindowType = {
-					name = "holdings_output"
-					size = { width = 201 height = 180 }
-					position = { x = 5 y = 0 }
-
-					background = {
-						name = "background"
-						spriteType = "GFX_dark_area_cut"
-					}
-
-					instantTextBoxType = {
-						name = "holdings_production_output_title"
-						font = "cg_16b"
-						text = "PRODUCTION"
-						position = { x = 0 y = 2 }
-						maxWidth = 201
-						maxHeight = 20
-						fixedSize = yes
-						format = center
-						orientation = upper_left
-						alwaysTransparent = yes
-					}
-
-					instantTextBoxType = {
-						name = "holdings_production_output_amount"
-						font = "cg_16b"
-						position = { x = 2 y = 23 }
-						text = "10"
-						maxWidth = 197
-						maxHeight = 155
-						fixedSize = yes
-						format = center
-					}
+				instantTextBoxType = {
+					name = "holdings_production_output_title"
+					font = "cg_16b"
+					text = "PRODUCTION"
+					position = { x = 0 y = 0 }
+					maxWidth = 78
+					maxHeight = 20
+					fixedSize = yes
+					format = center
+					orientation = upper_left
+					alwaysTransparent = yes
 				}
 
-				containerWindowType = {
-					name = "holdings_input"
-					size = { width = 201 height = 180 }
-					position = { x = 211 y = 0 }
+				instantTextBoxType={
+					name = "holdings_production_output_amount"
+					font = "cg_16b"
+					position = { x = 0  y = 25 }
+					text = "10"
+					maxWidth = 72
+					maxHeight = 50
+					fixedSize = yes
+					format = center
+				}
 
-					background = {
-						name = "background"
-						spriteType = "GFX_dark_area_cut"
-					}
+				instantTextBoxType = {
+					name = "holdings_consumption_output_title"
+					font = "cg_16b"
+					text = "DEFICIT"
+					position = { x = 80 y = 0 }
+					maxWidth = 78
+					maxHeight = 20
+					fixedSize = yes
+					format = center
+					orientation = upper_left
+					alwaysTransparent = yes
+				}
 
-					instantTextBoxType = {
-						name = "holdings_consumption_output_title"
-						font = "cg_16b"
-						text = "DEFICIT"
-						position = { x = 0 y = 2 }
-						maxWidth = 201
-						maxHeight = 20
-						fixedSize = yes
-						format = center
-						orientation = upper_left
-						alwaysTransparent = yes
-					}
-
-					instantTextBoxType={
-						name = "holdings_consumption_output_amount"
-						font = "cg_16b"
-						position = { x = 2 y = 23 }
-						text = "10"
-						maxWidth = 197
-						maxHeight = 155
-						fixedSize = yes
-						format = center
-					}
+				instantTextBoxType={
+					name = "holdings_consumption_output_amount"
+					font = "cg_16b"
+					position = { x = 82 y = 25 }
+					text = "10"
+					maxWidth = 72
+					maxHeight = 50
+					fixedSize = yes
+					format = center
 				}
 			}
 
 			buttonType = {
-				name = "holdings_action_button"
-				quadTextureSprite = "GFX_standard_button_200_34_button"
-				position = { x = -110 y = -30 }
-				orientation = center_down
-				text = "CLOSE_BRANCH_OFFICE"
-				font = "cg_16b"
+				name = "close_branch_office_button"
+				quadTextureSprite = "GFX_button_close_branch_office"
+				position = { x = -50 y = 44 }
+				orientation = upper_right
 			}
 		}
 
 		buttonType = {
 			name = "establish_branch_office"
-			position = { x = -110 y = -50 }
+			position = { x = 150 y = 20 }
 			quadTextureSprite = "GFX_standard_button_200_34_button"
 			buttonFont = "cg_16b"
 			text = "ESTABLISH_BRANCH_OFFICE"
 			font = "cg_16b"
-			orientation = CENTER
+			orientation = UPPER_LEFT
 			oversound = mouse_over
 			navLeft = "change"
 			shortcut = "B"
@@ -8464,40 +7115,6 @@ guiTypes = {
 			position = { x = 0 y = 50 }
 			fixedSize = no
 			maxWidth = 290
-		}
-	}
-
-	# used by strata_list
-	containerWindowType = {
-		name = "strata_piechart_entry"
-		position = { x = 0 y = 0 }
-		size = { width = 148 height = 30 }
-		moveable = no
-
-		iconType = {
-			name = "strata_plupp"
-			spriteType = "GFX_species_plupp"
-			position = { x = 10 y = 10 }
-			alwaysTransparent = yes
-		}
-
-		instantTextBoxType = {
-			name = "name"
-			position = { x = 20 y = 5 }
-			font = "cg_16b"
-			text = "Worker"
-			maxWidth = 105
-			maxHeight = 16
-			fixedsize = yes
-			orientation = right
-			alwaysTransparent = yes
-		}
-
-		buttonType = {
-			name = "piechart_button"
-			quadTextureSprite = "GFX_button_light"
-			position = { x = 0 y = 0 }
-			size = { x = 140 y = 28 }
 		}
 	}
 }
