@@ -43,6 +43,9 @@ RENAMES = {
 LITERALS = [
     # A colony carried by a ship (nomad arkships) does not exist in 4.0.23.
     (re.compile(r"\bcarrier_is_type\s*=\s*ship\b"), "always = no"),
+    # Content keys 4.0.23 does not define: the `exiled` country type, the volcanic planet class.
+    (re.compile(r"\bis_country_type\s*=\s*exiled\b"), "always = no"),
+    (re.compile(r"\bis_planet_class\s*=\s*pc_volcanic\b"), "always = no"),
     # 4.x safe-navigation scope `owner? = {`: 4.0.23 only knows the plain link. Without the `?` a
     # missing scope is false in a trigger and a no-op in an effect, as with `?`, but logs an error.
     (re.compile(r"(?<![\w.?])((?:[A-Za-z_][\w]*\.)*[A-Za-z_][\w]*)\?(\s*=\s*\{)"), r"\1\2"),
@@ -72,9 +75,12 @@ STUBS = {
     "has_defender_of_the_galaxy_ap": "has_ascension_perk = ap_defender_of_the_galaxy",
     "has_any_chosen_one_leader_trait": "has_chosen_one_leader_trait = yes",
     # covenants
-    **{f"has_covenant_with_{p}": f"has_modifier = covenant_{p}" for p in (
-        "end_of_the_cycle", "the_eater_of_worlds", "the_instrument_of_desire",
-        "whisperers_in_the_void", "the_composer_of_strands", "the_cradle_of_souls")},
+    **{f"has_covenant_with_{p}": f"has_modifier = covenant_{m}" for p, m in (
+        ("end_of_the_cycle", "end_of_the_cycle"), ("the_eater_of_worlds", "eater_of_worlds"),
+        ("the_instrument_of_desire", "instrument_of_desire"),
+        ("whisperers_in_the_void", "whisperers_in_the_void"),
+        ("the_composer_of_strands", "composer_of_strands"))},
+    "has_covenant_with_the_cradle_of_souls": "always = no",  # no such patron in 4.0.23
     # DLCs
     "has_megacorp_dlc": "has_megacorp = yes",
     # systems
