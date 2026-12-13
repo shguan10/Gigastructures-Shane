@@ -30,25 +30,19 @@ RENAMES = {
     "every_owned_colony": "every_owned_planet",
     "any_owned_colony": "any_owned_planet",
     "random_owned_colony": "random_owned_planet",
-    "count_owned_colony": "count_owned_planet",
-    "ordered_owned_colony": "ordered_owned_planet",
     "every_controlled_colony": "every_controlled_planet",
     "every_system_planet_colony": "every_system_colony",
     "any_system_planet_colony": "any_system_colony",
-    "random_system_planet_colony": "random_system_colony",
     "count_system_planet_colony": "count_system_colony",
-    "ordered_system_planet_colony": "ordered_system_colony",
 }
 
 # --- 2. Literal replacements. -------------------------------------------------------------------
 LITERALS = [
     # A colony carried by a ship (nomad arkships) does not exist in 4.0.23.
     (re.compile(r"\bcarrier_is_type\s*=\s*ship\b"), "always = no"),
-    (re.compile(r"\bcarrier_is_type\s*=\s*planet\b"), "always = yes"),
     # 4.x safe-navigation scope `owner? = {`: 4.0.23 only knows the plain link. Without the `?` a
     # missing scope is false in a trigger and a no-op in an effect, as with `?`, but logs an error.
     (re.compile(r"(?<![\w.?])((?:[A-Za-z_][\w]*\.)*[A-Za-z_][\w]*)\?(\s*=\s*\{)"), r"\1\2"),
-    (re.compile(r"(?<=\.)([A-Za-z_]\w*)\?(?=\.)"), r"\1"),
     # The colony scope link (pop group -> its colony, starbase -> its colony) is the planet in 4.0.23.
     (re.compile(r"(?<![\w.])colony(\s*=\s*\{)"), r"planet\1"),
     (re.compile(r"(?<=\.)colony\b"), "planet"),
