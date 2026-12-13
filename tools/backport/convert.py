@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Convert upstream Gigastructures (written for Stellaris 4.6) so it loads on Stellaris 4.0.23.
 
-Usage: python3 -I tools/backport/convert.py <mod root>
+Usage: python3 -I tools/backport/convert.py <mod root> [<Stellaris 4.0.23 install>]
 
 Run it on a tree holding upstream's files unchanged (see tools/backport/README.md): it rewrites
 script in place and writes its own files, all marked BACKPORT. Each rule says which 4.0.23 fact it
@@ -14,6 +14,8 @@ import re
 import sys
 
 ROOT = sys.argv[1]
+GAME = sys.argv[2] if len(sys.argv) > 2 else os.path.expanduser(
+    "~/.local/share/Steam/steamapps/common/Stellaris")
 SCRIPT_DIRS = ("common", "events")
 MARK = "# BACKPORT 4.0.23"
 
@@ -90,6 +92,116 @@ STUBS = {
 }
 
 
+# --- 4. Whole-file copies of vanilla files. -------------------------------------------------------
+# Upstream's copy is 4.6 vanilla plus Giga's edits; a 4.6 layout crashes 4.0.23 (planet_view.gui
+# took the game down building CPlanetView). Each is rebuilt from the 4.0.23 install plus only Giga's
+# own edits, found by diffing upstream's copy against 4.0.23 and its history (Giga marks most of them
+# "GIGA EDIT"). Every edit asserts the vanilla text it changes.
+
+def edit(text, old, new, count=1):
+    n = text.count(old)
+    if n != count:
+        sys.exit(f"vanilla text changed: expected {count}x, found {n}x:\n{old}")
+    return text.replace(old, new)
+
+
+def rebuild_planet_view(vanilla, upstream):
+    # Giga's scrolling districts panel (first added 2025-09-17, d3182931b, on 4.0 vanilla). Its other
+    # edit, management_planet_class_icon's position, is for 4.6's big icons; 4.0.23 has another icon.
+    t = vanilla
+    t = edit(t, '\t\t\t\t\tname = "districts_grid_window"\n\t\t\t\t\tsize = { width = 830 height = 173 }\n'
+                '\t\t\t\t\tposition = { x = 4 y = 267 }\n',
+             '\t\t\t\t\tname = "districts_grid_window"\n'
+             '\t\t\t\t\tsize = { width = 850 height = 173 } # GIGA EDIT width 830\n'
+             '\t\t\t\t\tposition = { x = 4 y = 267 }\n'
+             '\t\t\t\t\t# GIGA EDIT additions\n'
+             '\t\t\t\t\tverticalScrollbar = right_vertical_slider\n'
+             '\t\t\t\t\tsmooth_scrolling = yes\n'
+             '\t\t\t\t\tbackground = {\n'
+             '\t\t\t\t\t\tname = "districts_window_background"\n'
+             '\t\t\t\t\t\tspriteType = "GFX_dark_area_cut"\n'
+             '\t\t\t\t\t}\n'
+             '\t\t\t\t\t# GIGA EDIT end\n')
+    t = edit(t, '\t\t\t\t\t\tname = "districts_grid_box"\n\t\t\t\t\t\tposition = { x = 0 y = 0 }\n'
+                '\t\t\t\t\t\tsize = { width = 830 height = 175 }\n\t\t\t\t\t\tformat = "UPPER_LEFT"\n'
+                '\t\t\t\t\t\tslotsize = { width = 281 height = 155 }\n\t\t\t\t\t\tadd_horizontal = yes\n'
+                '\t\t\t\t\t\tmax_slots_horizontal = 3\n\t\t\t\t\t\tmax_slots_vertical = 1\n',
+             '\t\t\t\t\t\tname = "districts_grid_box"\n\t\t\t\t\t\tposition = { x = 0 y = 0 }\n'
+             '\t\t\t\t\t\tsize = { width = 830 height = 1750 } # GIGA EDIT height 175\n'
+             '\t\t\t\t\t\tformat = "UPPER_LEFT"\n'
+             '\t\t\t\t\t\tslotsize = { width = 281 height = 175 } # GIGA EDIT height 155\n'
+             '\t\t\t\t\t\tadd_horizontal = yes\n\t\t\t\t\t\tmax_slots_horizontal = 3\n'
+             '\t\t\t\t\t\t#max_slots_vertical = 1 # GIGA EDIT commented\n')
+    if "districts_window_background" not in upstream:
+        sys.exit("upstream planet_view.gui no longer has Giga's districts scroll edit: recheck it")
+    return t
+
+
+def rebuild_pre_ftl_operations(vanilla, upstream):
+    # Giga gates every pre-FTL operation behind a country flag so its own versions can replace them
+    # (712a21f86), and drops the Utopia/First Contact requirement of the last one (4ef84a563). The
+    # waystation checks in upstream's copy are 4.6 vanilla.
+    head = upstream[:upstream.index("###### FILE CONTENT")] + "###### FILE CONTENT\n\n"
+    t = edit(vanilla, "\t\ttarget = {\n\t\t\tis_primitive = yes\n",
+             "\t\ttarget = {\n\t\t\tis_primitive = yes\n\t\t\tNOT = { has_country_flag = @espionage_flag }\n",
+             count=upstream.count("NOT = { has_country_flag = @espionage_flag }"))
+    t = edit(t, "\t\tOR = {\n\t\t\thas_utopia = yes\n\t\t\thas_first_contact_dlc = yes\n\t\t}\n", "")
+    return head + t
+
+
+def rebuild_social_classes(vanilla, upstream):
+    # Giga appends its robot-pop modifiers under "# GIGAS ADDITIONS"; everything above that in
+    # upstream's copy is 4.6 vanilla (pop_slave_happiness, pop_psionic_happiness: not 4.0.23 modifiers).
+    i = upstream.index("# GIGAS ADDITIONS")
+    return vanilla.rstrip("\n") + "\n\n" + upstream[i:]
+
+
+def rebuild_resource_group(vanilla, upstream):
+    # Giga adds its strategic resources to the list. Keep upstream's file, minus resources 4.0.23
+    # does not define (4.6's entropy_crystals).
+    known = strategic_resources(os.path.join(GAME, "common", "strategic_resources")) | \
+        strategic_resources(os.path.join(ROOT, "common", "strategic_resources"))
+    out = []
+    for line in upstream.splitlines(keepends=True):
+        w = line.strip()
+        if re.fullmatch(r"[a-z_]+", w) and w not in known:
+            continue
+        out.append(line)
+    return "".join(out)
+
+
+def strategic_resources(d):
+    names = set()
+    for f in os.listdir(d) if os.path.isdir(d) else ():
+        t, _ = read(os.path.join(d, f))
+        names.update(re.findall(r"^([a-z_]\w*)\s*=\s*\{", re.sub(r"#[^\n]*", "", t), re.M))
+    return names
+
+
+VANILLA_COPIES = {
+    "interface/planet_view.gui": rebuild_planet_view,
+    "common/espionage_operation_types/pre_ftl_operations.txt": rebuild_pre_ftl_operations,
+    "common/inline_scripts/pop_categories/social_classes_triggered_modifiers.txt": rebuild_social_classes,
+    "interface/resource_groups/sectors_other_resource_groups.txt": rebuild_resource_group,
+    "interface/resource_groups/topbar_other_resource_groups.txt": rebuild_resource_group,
+}
+
+
+def rebuild_vanilla_copies():
+    for rel, build in VANILLA_COPIES.items():
+        vanilla, _ = read(os.path.join(GAME, rel))
+        upstream, bom = read(os.path.join(ROOT, rel))
+        write(os.path.join(ROOT, rel), build(vanilla, upstream), bom)
+        print(f"  rebuilt {rel} from 4.0.23 vanilla")
+    # A new upstream vanilla copy needs its own rebuild rule.
+    for d in ("common", "events", "interface"):
+        for dp, _, fs in os.walk(os.path.join(ROOT, d)):
+            for f in fs:
+                rel = os.path.relpath(os.path.join(dp, f), ROOT)
+                if os.path.isfile(os.path.join(GAME, rel)) and rel not in VANILLA_COPIES:
+                    sys.exit(f"{rel} replaces a vanilla file and has no rebuild rule")
+
+
 def script_files():
     for d in SCRIPT_DIRS:
         for dp, _, fs in os.walk(os.path.join(ROOT, d)):
@@ -121,6 +233,11 @@ def defined_scripted_names(root):
 
 
 def main():
+    with open(os.path.join(GAME, "launcher-settings.json")) as fh:
+        version = re.search(r'"rawVersion":\s*"([^"]+)"', fh.read()).group(1)
+    if version != "v4.0.23":
+        sys.exit(f"{GAME} is Stellaris {version}, not v4.0.23")
+    rebuild_vanilla_copies()
     rename_re = re.compile(r"\b(" + "|".join(map(re.escape, RENAMES)) + r")\b")
     hits = {k: 0 for k in RENAMES}
     lit_hits = [0] * len(LITERALS)
