@@ -67,6 +67,21 @@ ship_design = {
 		component = { slot = "EXTRALARGE_GUN_10"	template = "GIGA_FLUSION_AUTOCANNON_02" }
 		component = { slot = "EXTRALARGE_GUN_11"	template = "GIGA_FLUSION_AUTOCANNON_02" }
 		component = { slot = "EXTRALARGE_GUN_12"	template = "GIGA_FLUSION_AUTOCANNON_02" }
+
+		component = { slot = "LARGE_UTILITY_1"	template = "LARGE_SHIELD_3" }
+		component = { slot = "LARGE_UTILITY_2"	template = "LARGE_SHIELD_3" }
+		component = { slot = "LARGE_UTILITY_3"	template = "LARGE_SHIELD_3" }
+		component = { slot = "LARGE_UTILITY_4"	template = "LARGE_SHIELD_3" }
+		component = { slot = "LARGE_UTILITY_5"	template = "LARGE_SHIELD_3" }
+		component = { slot = "LARGE_UTILITY_6"	template = "LARGE_SHIELD_3" }
+		component = { slot = "LARGE_UTILITY_7"	template = "KATZEN_STELLARITE_ARMOR" }
+		component = { slot = "LARGE_UTILITY_8"	template = "KATZEN_STELLARITE_ARMOR" }
+		component = { slot = "LARGE_UTILITY_9"	template = "KATZEN_STELLARITE_ARMOR" }
+		component = { slot = "LARGE_UTILITY_10"	template = "KATZEN_STELLARITE_ARMOR" }
+		component = { slot = "LARGE_UTILITY_11"	template = "KATZEN_STELLARITE_ARMOR" }
+		component = { slot = "LARGE_UTILITY_12"	template = "KATZEN_STELLARITE_ARMOR" }
+		component = { slot = "AUX_UTILITY_1"	template = "SHIELD_HARDENER_1" }
+		component = { slot = "AUX_UTILITY_2"	template = "FIRE_CONTROL_1" }
 	}
 
 	section = {
@@ -85,6 +100,21 @@ ship_design = {
 		component = { slot = "LARGE_GUN_11"		template = "KINETIC_ARTILLERY_2" }
 		component = { slot = "LARGE_GUN_12"		template = "KINETIC_ARTILLERY_2" }
 		component = { slot = "LARGE_GUN_13"		template = "KINETIC_ARTILLERY_2" }
+
+		component = { slot = "LARGE_UTILITY_1"	template = "LARGE_SHIELD_3" }
+		component = { slot = "LARGE_UTILITY_2"	template = "LARGE_SHIELD_3" }
+		component = { slot = "LARGE_UTILITY_3"	template = "LARGE_SHIELD_3" }
+		component = { slot = "LARGE_UTILITY_4"	template = "LARGE_SHIELD_3" }
+		component = { slot = "LARGE_UTILITY_5"	template = "LARGE_SHIELD_3" }
+		component = { slot = "LARGE_UTILITY_6"	template = "LARGE_SHIELD_3" }
+		component = { slot = "LARGE_UTILITY_7"	template = "KATZEN_STELLARITE_ARMOR" }
+		component = { slot = "LARGE_UTILITY_8"	template = "KATZEN_STELLARITE_ARMOR" }
+		component = { slot = "LARGE_UTILITY_9"	template = "KATZEN_STELLARITE_ARMOR" }
+		component = { slot = "LARGE_UTILITY_10"	template = "KATZEN_STELLARITE_ARMOR" }
+		component = { slot = "LARGE_UTILITY_11"	template = "KATZEN_STELLARITE_ARMOR" }
+		component = { slot = "LARGE_UTILITY_12"	template = "KATZEN_STELLARITE_ARMOR" }
+		component = { slot = "AUX_UTILITY_1"	template = "SHIELD_HARDENER_1" }
+		component = { slot = "AUX_UTILITY_2"	template = "FIRE_CONTROL_1" }
 	}
 
 	section = {
@@ -103,6 +133,21 @@ ship_design = {
 		component = { slot = "STRIKE_CRAFT_11"		template = "STRIKE_CRAFT_HANGAR_3" }
 		component = { slot = "STRIKE_CRAFT_12"		template = "STRIKE_CRAFT_HANGAR_3" }
 		component = { slot = "STRIKE_CRAFT_13"		template = "STRIKE_CRAFT_HANGAR_3" }
+
+		component = { slot = "LARGE_UTILITY_1"	template = "LARGE_SHIELD_3" }
+		component = { slot = "LARGE_UTILITY_2"	template = "LARGE_SHIELD_3" }
+		component = { slot = "LARGE_UTILITY_3"	template = "LARGE_SHIELD_3" }
+		component = { slot = "LARGE_UTILITY_4"	template = "LARGE_SHIELD_3" }
+		component = { slot = "LARGE_UTILITY_5"	template = "LARGE_SHIELD_3" }
+		component = { slot = "LARGE_UTILITY_6"	template = "LARGE_SHIELD_3" }
+		component = { slot = "LARGE_UTILITY_7"	template = "KATZEN_STELLARITE_ARMOR" }
+		component = { slot = "LARGE_UTILITY_8"	template = "KATZEN_STELLARITE_ARMOR" }
+		component = { slot = "LARGE_UTILITY_9"	template = "KATZEN_STELLARITE_ARMOR" }
+		component = { slot = "LARGE_UTILITY_10"	template = "KATZEN_STELLARITE_ARMOR" }
+		component = { slot = "LARGE_UTILITY_11"	template = "KATZEN_STELLARITE_ARMOR" }
+		component = { slot = "LARGE_UTILITY_12"	template = "KATZEN_STELLARITE_ARMOR" }
+		component = { slot = "AUX_UTILITY_1"	template = "SHIELD_HARDENER_1" }
+		component = { slot = "AUX_UTILITY_2"	template = "FIRE_CONTROL_1" }
 	}
 
 	section = {
@@ -121,6 +166,21 @@ ship_design = {
 		component = { slot = "PD_05"			template = "FLAK_BATTERY_3" }
 		component = { slot = "PD_06"			template = "FLAK_BATTERY_3" }
 		component = { slot = "PD_07"			template = "FLAK_BATTERY_3" }
+
+		component = { slot = "LARGE_UTILITY_1"	template = "LARGE_SHIELD_3" }
+		component = { slot = "LARGE_UTILITY_2"	template = "LARGE_SHIELD_3" }
+		component = { slot = "LARGE_UTILITY_3"	template = "LARGE_SHIELD_3" }
+		component = { slot = "LARGE_UTILITY_4"	template = "LARGE_SHIELD_3" }
+		component = { slot = "LARGE_UTILITY_5"	template = "LARGE_SHIELD_3" }
+		component = { slot = "LARGE_UTILITY_6"	template = "LARGE_SHIELD_3" }
+		component = { slot = "LARGE_UTILITY_7"	template = "KATZEN_STELLARITE_ARMOR" }
+		component = { slot = "LARGE_UTILITY_8"	template = "KATZEN_STELLARITE_ARMOR" }
+		component = { slot = "LARGE_UTILITY_9"	template = "KATZEN_STELLARITE_ARMOR" }
+		component = { slot = "LARGE_UTILITY_10"	template = "KATZEN_STELLARITE_ARMOR" }
+		component = { slot = "LARGE_UTILITY_11"	template = "KATZEN_STELLARITE_ARMOR" }
+		component = { slot = "LARGE_UTILITY_12"	template = "KATZEN_STELLARITE_ARMOR" }
+		component = { slot = "AUX_UTILITY_1"	template = "SHIELD_HARDENER_1" }
+		component = { slot = "AUX_UTILITY_2"	template = "FIRE_CONTROL_1" }
 	}
 
 	required_component = "GIGA_MOON_COMPUTER"
@@ -569,6 +629,17 @@ ship_design = {
 		component = { slot = "EXTRALARGE_GUN_07"	template = "GIGA_FLUSION_AUTOCANNON_02" }
 		component = { slot = "EXTRALARGE_GUN_08"	template = "GIGA_FLUSION_AUTOCANNON_02" }
 		component = { slot = "EXTRALARGE_GUN_09"	template = "GIGA_FLUSION_AUTOCANNON_02" }
+
+		component = { slot = "LARGE_UTILITY_1"	template = "LARGE_SHIELD_3" }
+		component = { slot = "LARGE_UTILITY_2"	template = "LARGE_SHIELD_3" }
+		component = { slot = "LARGE_UTILITY_3"	template = "LARGE_SHIELD_3" }
+		component = { slot = "LARGE_UTILITY_4"	template = "LARGE_SHIELD_3" }
+		component = { slot = "LARGE_UTILITY_5"	template = "LARGE_SHIELD_3" }
+		component = { slot = "LARGE_UTILITY_6"	template = "KATZEN_STELLARITE_ARMOR" }
+		component = { slot = "LARGE_UTILITY_7"	template = "KATZEN_STELLARITE_ARMOR" }
+		component = { slot = "LARGE_UTILITY_8"	template = "KATZEN_STELLARITE_ARMOR" }
+		component = { slot = "LARGE_UTILITY_9"	template = "KATZEN_STELLARITE_ARMOR" }
+		component = { slot = "LARGE_UTILITY_10"	template = "KATZEN_STELLARITE_ARMOR" }
 	}
 
 	section = {
@@ -584,6 +655,17 @@ ship_design = {
 		component = { slot = "LARGE_GUN_08"		template = "KINETIC_ARTILLERY_2" }
 		component = { slot = "LARGE_GUN_09"		template = "KINETIC_ARTILLERY_2" }
 		component = { slot = "LARGE_GUN_10"		template = "KINETIC_ARTILLERY_2" }
+
+		component = { slot = "LARGE_UTILITY_1"	template = "LARGE_SHIELD_3" }
+		component = { slot = "LARGE_UTILITY_2"	template = "LARGE_SHIELD_3" }
+		component = { slot = "LARGE_UTILITY_3"	template = "LARGE_SHIELD_3" }
+		component = { slot = "LARGE_UTILITY_4"	template = "LARGE_SHIELD_3" }
+		component = { slot = "LARGE_UTILITY_5"	template = "LARGE_SHIELD_3" }
+		component = { slot = "LARGE_UTILITY_6"	template = "KATZEN_STELLARITE_ARMOR" }
+		component = { slot = "LARGE_UTILITY_7"	template = "KATZEN_STELLARITE_ARMOR" }
+		component = { slot = "LARGE_UTILITY_8"	template = "KATZEN_STELLARITE_ARMOR" }
+		component = { slot = "LARGE_UTILITY_9"	template = "KATZEN_STELLARITE_ARMOR" }
+		component = { slot = "LARGE_UTILITY_10"	template = "KATZEN_STELLARITE_ARMOR" }
 	}
 
 	section = {
@@ -599,6 +681,20 @@ ship_design = {
 		component = { slot = "STRIKE_CRAFT_08"		template = "STRIKE_CRAFT_HANGAR_3" }
 		component = { slot = "STRIKE_CRAFT_09"		template = "STRIKE_CRAFT_HANGAR_3" }
 		component = { slot = "STRIKE_CRAFT_10"		template = "STRIKE_CRAFT_HANGAR_3" }
+
+		component = { slot = "LARGE_UTILITY_1"	template = "LARGE_SHIELD_3" }
+		component = { slot = "LARGE_UTILITY_2"	template = "LARGE_SHIELD_3" }
+		component = { slot = "LARGE_UTILITY_3"	template = "LARGE_SHIELD_3" }
+		component = { slot = "LARGE_UTILITY_4"	template = "LARGE_SHIELD_3" }
+		component = { slot = "LARGE_UTILITY_5"	template = "LARGE_SHIELD_3" }
+		component = { slot = "LARGE_UTILITY_6"	template = "KATZEN_STELLARITE_ARMOR" }
+		component = { slot = "LARGE_UTILITY_7"	template = "KATZEN_STELLARITE_ARMOR" }
+		component = { slot = "LARGE_UTILITY_8"	template = "KATZEN_STELLARITE_ARMOR" }
+		component = { slot = "LARGE_UTILITY_9"	template = "KATZEN_STELLARITE_ARMOR" }
+		component = { slot = "LARGE_UTILITY_10"	template = "KATZEN_STELLARITE_ARMOR" }
+		component = { slot = "AUX_UTILITY_1"	template = "SHIELD_HARDENER_1" }
+		component = { slot = "AUX_UTILITY_2"	template = "FIRE_CONTROL_1" }
+		component = { slot = "AUX_UTILITY_3"	template = "SHIELD_HARDENER_1" }
 	}
 
 	section = {
@@ -614,6 +710,26 @@ ship_design = {
 		component = { slot = "PD_03"			template = "FLAK_BATTERY_3" }
 		component = { slot = "PD_04"			template = "FLAK_BATTERY_3" }
 		component = { slot = "PD_05"			template = "FLAK_BATTERY_3" }
+
+		component = { slot = "PD_06"	template = "FLAK_BATTERY_3" }
+		component = { slot = "PD_07"	template = "FLAK_BATTERY_3" }
+		component = { slot = "PD_08"	template = "FLAK_BATTERY_3" }
+		component = { slot = "PD_09"	template = "FLAK_BATTERY_3" }
+		component = { slot = "PD_10"	template = "FLAK_BATTERY_3" }
+		component = { slot = "LARGE_UTILITY_1"	template = "LARGE_SHIELD_3" }
+		component = { slot = "LARGE_UTILITY_2"	template = "LARGE_SHIELD_3" }
+		component = { slot = "LARGE_UTILITY_3"	template = "LARGE_SHIELD_3" }
+		component = { slot = "LARGE_UTILITY_4"	template = "LARGE_SHIELD_3" }
+		component = { slot = "LARGE_UTILITY_5"	template = "LARGE_SHIELD_3" }
+		component = { slot = "LARGE_UTILITY_6"	template = "KATZEN_STELLARITE_ARMOR" }
+		component = { slot = "LARGE_UTILITY_7"	template = "KATZEN_STELLARITE_ARMOR" }
+		component = { slot = "LARGE_UTILITY_8"	template = "KATZEN_STELLARITE_ARMOR" }
+		component = { slot = "LARGE_UTILITY_9"	template = "KATZEN_STELLARITE_ARMOR" }
+		component = { slot = "LARGE_UTILITY_10"	template = "KATZEN_STELLARITE_ARMOR" }
+		component = { slot = "AUX_UTILITY_1"	template = "SHIELD_HARDENER_1" }
+		component = { slot = "AUX_UTILITY_2"	template = "FIRE_CONTROL_1" }
+		component = { slot = "AUX_UTILITY_3"	template = "SHIELD_HARDENER_1" }
+		component = { slot = "AUX_UTILITY_4"	template = "FIRE_CONTROL_1" }
 	}
 
 	required_component = "GIGA_MOON_COMPUTER"
