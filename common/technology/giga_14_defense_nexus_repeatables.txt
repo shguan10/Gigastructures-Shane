@@ -219,6 +219,11 @@ giga_tech_repeatable_defense_nexus_capacity_upgrade = {
 
 	weight_modifier = {
 		modifier = { factor = 0 not = { any_owned_megastructure = { is_megastructure_type = planetary_drive_yard_1_fortress } } }
+		modifier = {	# ENIGMATIC: sticky repeatable (tools/make_sticky_repeatables.py)
+			factor = 1000
+			is_ai = no
+			has_country_flag = enigmatic_sticky_giga_tech_repeatable_defense_nexus_capacity_upgrade
+		}
 	}
 
 	prereqfor_desc = {
@@ -227,6 +232,16 @@ giga_tech_repeatable_defense_nexus_capacity_upgrade = {
 
 	ai_weight = {
 		factor = @giga_aiweight_multiplier_questionable # this costs way too much
+		modifier = {	# ENIGMATIC: sticky repeatable (tools/make_sticky_repeatables.py)
+			add = 2000000
+			is_ai = no
+			has_country_flag = enigmatic_sticky_giga_tech_repeatable_defense_nexus_capacity_upgrade
+		}
+		modifier = {	# ENIGMATIC: sticky repeatable (tools/make_sticky_repeatables.py)
+			factor = 50
+			is_ai = no
+			has_country_flag = enigmatic_sticky_giga_tech_repeatable_defense_nexus_capacity_upgrade
+		}
 	}
 }
 

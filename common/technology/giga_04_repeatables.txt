@@ -22,7 +22,12 @@ giga_tech_repeatable_dimensional_storage = {
 	ai_weight = {
 		factor = @giga_aiweight_multiplier_weak # AI has enough trouble getting resources, do they really need more storage over other megas
 		modifier = {	# ENIGMATIC: sticky repeatable (tools/make_sticky_repeatables.py)
-			factor = 100000
+			add = 2000000
+			is_ai = no
+			has_country_flag = enigmatic_sticky_giga_tech_repeatable_dimensional_storage
+		}
+		modifier = {	# ENIGMATIC: sticky repeatable (tools/make_sticky_repeatables.py)
+			factor = 50
 			is_ai = no
 			has_country_flag = enigmatic_sticky_giga_tech_repeatable_dimensional_storage
 		}
@@ -56,10 +61,25 @@ giga_tech_repeatable_reduced_mega_building_time = {
 	weight = @giga_expensive_repeatable_weight
 	weight_modifier = {
 		factor = @repatableTechFactor
+		modifier = {	# ENIGMATIC: sticky repeatable (tools/make_sticky_repeatables.py)
+			factor = 1000
+			is_ai = no
+			has_country_flag = enigmatic_sticky_giga_tech_repeatable_reduced_mega_building_time
+		}
 	}
 	ai_weight = {
 		factor = @giga_aiweight_multiplier_strong # the AI needs build speed
 		factor = 0.5 # but not THAT much
+		modifier = {	# ENIGMATIC: sticky repeatable (tools/make_sticky_repeatables.py)
+			add = 2000000
+			is_ai = no
+			has_country_flag = enigmatic_sticky_giga_tech_repeatable_reduced_mega_building_time
+		}
+		modifier = {	# ENIGMATIC: sticky repeatable (tools/make_sticky_repeatables.py)
+			factor = 50
+			is_ai = no
+			has_country_flag = enigmatic_sticky_giga_tech_repeatable_reduced_mega_building_time
+		}
 	}
 
 	weight_groups = { repeatable }
