@@ -13,9 +13,19 @@ giga_tech_repeatable_dimensional_storage = {
 	weight = @repeatableTechWeight
 	weight_modifier = {
 		factor = @repatableTechFactor
+		modifier = {	# ENIGMATIC: sticky repeatable (tools/make_sticky_repeatables.py)
+			factor = 1000
+			is_ai = no
+			has_country_flag = enigmatic_sticky_giga_tech_repeatable_dimensional_storage
+		}
 	}
 	ai_weight = {
 		factor = @giga_aiweight_multiplier_weak # AI has enough trouble getting resources, do they really need more storage over other megas
+		modifier = {	# ENIGMATIC: sticky repeatable (tools/make_sticky_repeatables.py)
+			factor = 100000
+			is_ai = no
+			has_country_flag = enigmatic_sticky_giga_tech_repeatable_dimensional_storage
+		}
 	}
 
 	weight_groups = { repeatable }

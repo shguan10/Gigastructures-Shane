@@ -189,10 +189,20 @@ tech_frameworld_repeatable_outpost_output = {
 
 	weight_modifier = {
 		factor = @repatableTechFactor
+		modifier = {	# ENIGMATIC: sticky repeatable (tools/make_sticky_repeatables.py)
+			factor = 1000
+			is_ai = no
+			has_country_flag = enigmatic_sticky_tech_frameworld_repeatable_outpost_output
+		}
 	}
 
 	ai_weight = {
 		factor = @giga_aiweight_multiplier_weak
+		modifier = {	# ENIGMATIC: sticky repeatable (tools/make_sticky_repeatables.py)
+			factor = 100000
+			is_ai = no
+			has_country_flag = enigmatic_sticky_tech_frameworld_repeatable_outpost_output
+		}
 	}
 
 	weight_groups = {
