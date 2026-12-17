@@ -166,7 +166,19 @@ giga_tech_repeatable_asteroid_artillery_upgrade = {
 	levels = 20
 	prerequisites = { "giga_tech_asteroid_artillery_planetcraft_upgrade" }
 	weight = @giga_expensive_repeatable_weight
-	ai_weight = { factor = 1 }
+	ai_weight = {
+		factor = 1
+		modifier = {	# ENIGMATIC: sticky repeatable (tools/make_sticky_repeatables.py)
+			add = 2000000
+			is_ai = no
+			has_country_flag = enigmatic_sticky_giga_tech_repeatable_asteroid_artillery_upgrade
+		}
+		modifier = {	# ENIGMATIC: sticky repeatable (tools/make_sticky_repeatables.py)
+			factor = 50
+			is_ai = no
+			has_country_flag = enigmatic_sticky_giga_tech_repeatable_asteroid_artillery_upgrade
+		}
+	}
 	weight_groups = { repeatable }
 	mod_weight_if_group_picked = { repeatable = 0.01 }
 
@@ -178,6 +190,11 @@ giga_tech_repeatable_asteroid_artillery_upgrade = {
 					is_megastructure_type = asteroid_artillery_1
 				}
 			}
+		}
+		modifier = {	# ENIGMATIC: sticky repeatable (tools/make_sticky_repeatables.py)
+			factor = 1000
+			is_ai = no
+			has_country_flag = enigmatic_sticky_giga_tech_repeatable_asteroid_artillery_upgrade
 		}
 	}
 

@@ -59,12 +59,27 @@ giga_tech_repeatable_increased_katzen_damage = {
 			no_scope = { has_global_flag = katzenartig_imperium_defeated }
 		}
 		inline_script = technology/tech_weight_boni/militarist_tech_weight_bonus
+		modifier = {	# ENIGMATIC: sticky repeatable (tools/make_sticky_repeatables.py)
+			factor = 1000
+			is_ai = no
+			has_country_flag = enigmatic_sticky_giga_tech_repeatable_increased_katzen_damage
+		}
 	}
 
 	ai_weight = {
 		modifier = {
 			factor = 0
 			no_scope = { has_global_flag = katzenartig_imperium_defeated }
+		}
+		modifier = {	# ENIGMATIC: sticky repeatable (tools/make_sticky_repeatables.py)
+			add = 2000000
+			is_ai = no
+			has_country_flag = enigmatic_sticky_giga_tech_repeatable_increased_katzen_damage
+		}
+		modifier = {	# ENIGMATIC: sticky repeatable (tools/make_sticky_repeatables.py)
+			factor = 50
+			is_ai = no
+			has_country_flag = enigmatic_sticky_giga_tech_repeatable_increased_katzen_damage
 		}
 	}
 }
